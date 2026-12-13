@@ -16,9 +16,7 @@ import {
   Trophy,
   Users,
   Gem,
-  Boxes,
-  Compass,
-  Flame,
+  RefreshCw,
 } from "lucide-react";
 import { Button } from "@/components/ui/button";
 import { Card, CardContent, CardHeader, CardTitle } from "@/components/ui/card";
@@ -142,10 +140,14 @@ function TechHuntNavbar({
   isCheckpointMode,
   checkpointLabel,
   isSyncing,
+  onRefresh,
+  isRefreshing,
 }: {
   isCheckpointMode: boolean;
   checkpointLabel: string;
   isSyncing?: boolean;
+  onRefresh?: () => void;
+  isRefreshing?: boolean;
 }) {
   return (
     <header className="sticky top-0 z-40 border-b-2 border-[#16294a] bg-[#040918]/90 backdrop-blur">
@@ -190,6 +192,24 @@ function TechHuntNavbar({
               <Link href="#rules">Rules</Link>
             </Button>
           )}
+
+          {isCheckpointMode && onRefresh ? (
+            <Button
+              type="button"
+              onClick={onRefresh}
+              disabled={isRefreshing}
+              title="Refresh team status"
+              className={`${MC_BTN} h-8 gap-1.5 border-[#2c4d7d] bg-[#0a1428] px-2.5 text-[9px] uppercase tracking-[0.12em] text-[#b9e8ff] hover:bg-[#122444] disabled:opacity-50 sm:h-9 sm:px-3`}
+              style={{ fontFamily: UI }}
+            >
+              <RefreshCw
+                className={`h-3.5 w-3.5 ${isRefreshing ? "animate-spin" : ""}`}
+              />
+              <span className="hidden sm:inline">
+                {isRefreshing ? "Syncing" : "Refresh"}
+              </span>
+            </Button>
+          ) : null}
 
           <Button
             asChild
@@ -261,10 +281,12 @@ export default function TechHuntExperience({ route }: TechHuntExperienceProps) {
   const [challengeAnswer, setChallengeAnswer] = useState("");
   const [answerLoading, setAnswerLoading] = useState(false);
   const [cooldownSeconds, setCooldownSeconds] = useState(0);
+  const [syncing, setSyncing] = useState(false);
   const syncProgress = useCallback(
     async (syncEmail: string) => {
       if (!route || !syncEmail) return;
 
+      setSyncing(true);
       try {
         const res = await fetch(
           `/api/tech-hunt/verify?route=${encodeURIComponent(route)}&email=${encodeURIComponent(syncEmail)}&t=${Date.now()}`,
@@ -275,7 +297,9 @@ export default function TechHuntExperience({ route }: TechHuntExperienceProps) {
           setResponse(data);
         }
       } catch {
-        // ignore background sync failures; user can still verify manually
+        // ignore sync failures; the user can refresh manually
+      } finally {
+        setSyncing(false);
       }
     },
     [route],
@@ -303,36 +327,7 @@ export default function TechHuntExperience({ route }: TechHuntExperienceProps) {
       window.localStorage.removeItem(emailLockedStorageKey);
       setLocked(false);
     }
-  }, [isCheckpointMode, emailLockedStorageKey, emailStorageKey, route]);
-
-  useEffect(() => {
-    if (!isCheckpointMode || !rememberedEmail) return;
-
-    const refreshNow = () => {
-      void syncProgress(rememberedEmail);
-    };
-
-    const interval = setInterval(refreshNow, 3000); // sync every 3 seconds
-    const onVisibilityChange = () => {
-      if (!document.hidden) {
-        refreshNow();
-      }
-    };
-    const onFocus = () => {
-      refreshNow();
-    };
-
-    window.addEventListener("focus", onFocus);
-    document.addEventListener("visibilitychange", onVisibilityChange);
-
-    refreshNow();
-
-    return () => {
-      clearInterval(interval);
-      window.removeEventListener("focus", onFocus);
-      document.removeEventListener("visibilitychange", onVisibilityChange);
-    };
-  }, [isCheckpointMode, rememberedEmail, syncProgress]);
+  }, [isCheckpointMode, emailLockedStorageKey, emailStorageKey, route, syncProgress]);
 
   useEffect(() => {
     if (!response?.cooldownUntil) {
@@ -362,6 +357,12 @@ export default function TechHuntExperience({ route }: TechHuntExperienceProps) {
     if (!route) return "Signal awaiting";
     return route.replace(/-/g, " ").toUpperCase();
   }, [route]);
+
+  const handleRefresh = useCallback(() => {
+    const refreshEmail = rememberedEmail || email.trim();
+    if (!refreshEmail) return;
+    void syncProgress(refreshEmail);
+  }, [email, rememberedEmail, syncProgress]);
 
   const handleVerify = async (event: React.FormEvent<HTMLFormElement>) => {
     event.preventDefault();
@@ -402,7 +403,7 @@ export default function TechHuntExperience({ route }: TechHuntExperienceProps) {
         setLocked(true);
         void syncProgress(normalized);
       }
-    } catch (error) {
+    } catch {
       setResponse({
         success: false,
         status: "error",
@@ -742,7 +743,9 @@ export default function TechHuntExperience({ route }: TechHuntExperienceProps) {
       <TechHuntNavbar
         isCheckpointMode={isCheckpointMode}
         checkpointLabel={checkpointLabel}
-        isSyncing={!!rememberedEmail}
+        isSyncing={syncing}
+        onRefresh={handleRefresh}
+        isRefreshing={syncing}
       />
 
       <div className="relative mx-auto flex min-h-[calc(100vh-3.5rem)] max-w-2xl flex-col justify-center px-4 py-6 sm:min-h-[calc(100vh-4rem)] sm:px-6 lg:px-8">
@@ -848,11 +851,26 @@ export default function TechHuntExperience({ route }: TechHuntExperienceProps) {
             ) : null}
 
             <div className="border-2 border-[#1b2f52] bg-[#040a18] p-4">
-              <div className="flex items-center justify-between text-sm text-[#b9e8ff]">
+              <div className="flex flex-wrap items-center justify-between gap-2 text-sm text-[#b9e8ff]">
                 <span>Verification status</span>
-                <span>
-                  {verifiedCount}/{totalMembers || "?"} verified
-                </span>
+                <div className="flex items-center gap-2">
+                  <span className="text-[#93aacb]">
+                    {verifiedCount}/{totalMembers || "?"} verified
+                  </span>
+                  <button
+                    type="button"
+                    onClick={handleRefresh}
+                    disabled={syncing || (!rememberedEmail && !email.trim())}
+                    title="Refresh team status"
+                    className={`${MC_BTN} inline-flex items-center gap-1.5 border-[#2c4d7d] bg-[#0a1428] px-2 py-1 text-[9px] uppercase tracking-[0.1em] text-[#b9e8ff] hover:bg-[#122444] disabled:cursor-not-allowed disabled:opacity-40`}
+                    style={{ fontFamily: UI }}
+                  >
+                    <RefreshCw
+                      className={`h-3 w-3 ${syncing ? "animate-spin" : ""}`}
+                    />
+                    {syncing ? "Syncing" : "Refresh"}
+                  </button>
+                </div>
               </div>
               <div className="mt-3 h-2 overflow-hidden border border-[#22385f] bg-[#0a1428]">
                 <div
