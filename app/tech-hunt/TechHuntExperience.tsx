@@ -1138,7 +1138,7 @@ export default function TechHuntExperience({ route }: TechHuntExperienceProps) {
                     >
                       Next clue
                     </p>
-                    <p className="mt-2 text-base leading-8 text-[#d4fff2] sm:text-lg">
+                    <p className="mt-2 whitespace-pre-line text-base leading-8 text-[#d4fff2] sm:text-lg">
                       {response.clue || response.nextClue}
                     </p>
                   </div>

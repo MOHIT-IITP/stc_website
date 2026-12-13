@@ -35,12 +35,35 @@ const connectDB = async () => {
       bufferCommands: false,
     };
 
-    cached.promise = import('mongoose').then((mongoose) => {
-      return mongoose.default.connect(MONGODB_URI, opts).then((mongoose) => {
-        cached.conn = mongoose;
-        return mongoose;
-      });
-    });
+    cached.promise = (async () => {
+      const dns = await import("node:dns");
+      const servers = dns.getServers();
+      if (
+        servers.length === 0 ||
+        servers.every(
+          (s) => s === "127.0.0.1" || s === "::1" || s.startsWith("fe80:"),
+        )
+      ) {
+        dns.setServers(["8.8.8.8", "1.1.1.1"]);
+        dns.promises.setServers(["8.8.8.8", "1.1.1.1"]);
+      }
+
+      const mongoose = await import("mongoose");
+      try {
+        const connected = await mongoose.default.connect(MONGODB_URI, opts);
+        cached.conn = connected;
+        return connected;
+      } catch (err: any) {
+        if (err?.syscall === "querySrv" || err?.code === "ECONNREFUSED") {
+          dns.setServers(["8.8.8.8", "1.1.1.1"]);
+          dns.promises.setServers(["8.8.8.8", "1.1.1.1"]);
+          const connected = await mongoose.default.connect(MONGODB_URI, opts);
+          cached.conn = connected;
+          return connected;
+        }
+        throw err;
+      }
+    })();
   }
 
   try {

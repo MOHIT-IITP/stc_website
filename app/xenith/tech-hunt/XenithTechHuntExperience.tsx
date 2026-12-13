@@ -951,7 +951,7 @@ export default function XenithTechHuntExperience({ route }: XenithTechHuntExperi
                     <p className="text-xs uppercase tracking-[0.3em] text-[#ba9efe]/70">
                       Next clue
                     </p>
-                    <p className="mt-2 text-lg leading-8 text-[#ba9efe]">
+                    <p className="mt-2 whitespace-pre-line text-lg leading-8 text-[#ba9efe]">
                       {response.clue || response.nextClue}
                     </p>
                   </div>

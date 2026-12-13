@@ -159,43 +159,43 @@ export const TECH_HUNT_SEED_DATA = [
                 {
                     level: 1,
                     route: "admin-block",
-                    clue: "You have followed echoes, symbols, and forgotten routes. Now seek the structure that governs them all.",
+                    clue: "Every world has its players, but not every player governs the world. Seek the place where rules are established, permissions are granted, and the realm is kept in order.",
                     questionIndex: 14
                 },
                 {
                     level: 2,
                     route: "gymkhana",
-                    clue: "Where the campus gathers to move, perform, and compete, a quieter passage stretches toward lives already settled. Seek not the destination, but the road that leads beside it.",
+                    clue: "Here, experience cannot be stored in bottles, strength cannot be borrowed from potions, and victory cannot be crafted. Everything must be earned.",
                     questionIndex: 12
                 },
                 {
                     level: 3,
                     route: "aeroplane",
-                    clue: "Once entrusted to outrun the horizon, it now watches journeys it can no longer join. Seek the relic that remembers motion.",
+                    clue: "Beyond the limits of the Overworld,\nWhere even Elytra would envy its wings,\nLies a creation destined for the skies,\nYet imprisoned by the very ground beneath.",
                     questionIndex: 4
                 },
                 {
                     level: 4,
                     route: "asima",
-                    clue: "The First Seal hides where questions outnumber answers. Beneath bright panels and ordered rows, wisdom is spoken, forgotten, and reborn each hour.",
+                    clue: "As darkness settles across the Overworld,\nShelter awaits those who walk in Alex's footsteps.\nIn a sanctuary named after a master of molecules,\nMysteries linger beyond its walls.\nAnother discovery awaits those who read beginnings.",
                     questionIndex: 7
                 },
                 {
                     level: 5,
                     route: "oat",
-                    clue: "Not all chambers were built to contain people. Some were built to contain voices, performances, and worlds that exist only for a moment.",
+                    clue: "Not all worlds are built from blocks. Some are woven from voices, melodies, and stories that exist only until the final applause.",
                     questionIndex: 13
                 },
                 {
                     level: 6,
                     route: "phoenix-graffiti",
-                    clue: "Not every phoenix rises to the sky. Some remain trapped within walls.",
+                    clue: "Before the realm was frozen, it rose from ashes. Though a new world has emerged, the emblem of its former glory remains untouched, its wings forever etched into the Overworld.",
                     questionIndex: 1
                 },
                 {
                     level: 7,
                     route: "nescafe",
-                    clue: "The air here is never truly silent. Thoughts are exchanged faster than time itself, while exhaustion is quietly traded for another hour of life.",
+                    clue: "Its origin rests where feathered creatures dwell,\nYet its essence breaks the slumbering spell.\nNo bed is placed, no night is skipped,\nStill, weary adventurers refuse to sleep.",
                     questionIndex: 2
                 },
                 {
@@ -227,43 +227,43 @@ export const TECH_HUNT_SEED_DATA = [
                 {
                     level: 1,
                     route: "admin-block",
-                    clue: "You have followed echoes, symbols, and forgotten routes. Now seek the structure that governs them all.",
+                    clue: "Every world has its players, but not every player governs the world. Seek the place where rules are established, permissions are granted, and the realm is kept in order.",
                     questionIndex: 3
                 },
                 {
                     level: 2,
                     route: "asima",
-                    clue: "The First Seal hides where questions outnumber answers. Beneath bright panels and ordered rows, wisdom is spoken, forgotten, and reborn each hour.",
+                    clue: "As darkness settles across the Overworld,\nShelter awaits those who walk in Alex's footsteps.\nIn a sanctuary named after a master of molecules,\nMysteries linger beyond its walls.\nAnother discovery awaits those who read beginnings.",
                     questionIndex: 6
                 },
                 {
                     level: 3,
                     route: "nescafe",
-                    clue: "The air here is never truly silent. Thoughts are exchanged faster than time itself, while exhaustion is quietly traded for another hour of life.",
+                    clue: "Its origin rests where feathered creatures dwell,\nYet its essence breaks the slumbering spell.\nNo bed is placed, no night is skipped,\nStill, weary adventurers refuse to sleep.",
                     questionIndex: 11
                 },
                 {
                     level: 4,
                     route: "aeroplane",
-                    clue: "Once entrusted to outrun the horizon, it now watches journeys it can no longer join. Seek the relic that remembers motion.",
+                    clue: "Beyond the limits of the Overworld,\nWhere even Elytra would envy its wings,\nLies a creation destined for the skies,\nYet imprisoned by the very ground beneath.",
                     questionIndex: 9
                 },
                 {
                     level: 5,
                     route: "gymkhana",
-                    clue: "Where the campus gathers to move, perform, and compete, a quieter passage stretches toward lives already settled. Seek not the destination, but the road that leads beside it.",
+                    clue: "Here, experience cannot be stored in bottles, strength cannot be borrowed from potions, and victory cannot be crafted. Everything must be earned.",
                     questionIndex: 15
                 },
                 {
                     level: 6,
                     route: "phoenix-graffiti",
-                    clue: "Not every phoenix rises to the sky. Some remain trapped within walls.",
+                    clue: "Before the realm was frozen, it rose from ashes. Though a new world has emerged, the emblem of its former glory remains untouched, its wings forever etched into the Overworld.",
                     questionIndex: 10
                 },
                 {
                     level: 7,
                     route: "oat",
-                    clue: "Not all chambers were built to contain people. Some were built to contain voices, performances, and worlds that exist only for a moment.",
+                    clue: "Not all worlds are built from blocks. Some are woven from voices, melodies, and stories that exist only until the final applause.",
                     questionIndex: 8
                 },
                 {
@@ -295,43 +295,43 @@ export const TECH_HUNT_SEED_DATA = [
                 {
                     level: 1,
                     route: "admin-block",
-                    clue: "You have followed echoes, symbols, and forgotten routes. Now seek the structure that governs them all.",
+                    clue: "Every world has its players, but not every player governs the world. Seek the place where rules are established, permissions are granted, and the realm is kept in order.",
                     questionIndex: 5
                 },
                 {
                     level: 2,
                     route: "asima",
-                    clue: "The First Seal hides where questions outnumber answers. Beneath bright panels and ordered rows, wisdom is spoken, forgotten, and reborn each hour.",
+                    clue: "As darkness settles across the Overworld,\nShelter awaits those who walk in Alex's footsteps.\nIn a sanctuary named after a master of molecules,\nMysteries linger beyond its walls.\nAnother discovery awaits those who read beginnings.",
                     questionIndex: 13
                 },
                 {
                     level: 3,
                     route: "nescafe",
-                    clue: "The air here is never truly silent. Thoughts are exchanged faster than time itself, while exhaustion is quietly traded for another hour of life.",
+                    clue: "Its origin rests where feathered creatures dwell,\nYet its essence breaks the slumbering spell.\nNo bed is placed, no night is skipped,\nStill, weary adventurers refuse to sleep.",
                     questionIndex: 11
                 },
                 {
                     level: 4,
                     route: "oat",
-                    clue: "Not all chambers were built to contain people. Some were built to contain voices, performances, and worlds that exist only for a moment.",
+                    clue: "Not all worlds are built from blocks. Some are woven from voices, melodies, and stories that exist only until the final applause.",
                     questionIndex: 1
                 },
                 {
                     level: 5,
                     route: "aeroplane",
-                    clue: "Once entrusted to outrun the horizon, it now watches journeys it can no longer join. Seek the relic that remembers motion.",
+                    clue: "Beyond the limits of the Overworld,\nWhere even Elytra would envy its wings,\nLies a creation destined for the skies,\nYet imprisoned by the very ground beneath.",
                     questionIndex: 6
                 },
                 {
                     level: 6,
                     route: "phoenix-graffiti",
-                    clue: "Not every phoenix rises to the sky. Some remain trapped within walls.",
+                    clue: "Before the realm was frozen, it rose from ashes. Though a new world has emerged, the emblem of its former glory remains untouched, its wings forever etched into the Overworld.",
                     questionIndex: 15
                 },
                 {
                     level: 7,
                     route: "gymkhana",
-                    clue: "Where the campus gathers to move, perform, and compete, a quieter passage stretches toward lives already settled. Seek not the destination, but the road that leads beside it.",
+                    clue: "Here, experience cannot be stored in bottles, strength cannot be borrowed from potions, and victory cannot be crafted. Everything must be earned.",
                     questionIndex: 4
                 },
                 {
@@ -367,43 +367,43 @@ export const TECH_HUNT_SEED_DATA = [
                 {
                     level: 1,
                     route: "admin-block",
-                    clue: "You have followed echoes, symbols, and forgotten routes. Now seek the structure that governs them all.",
+                    clue: "Every world has its players, but not every player governs the world. Seek the place where rules are established, permissions are granted, and the realm is kept in order.",
                     questionIndex: 9
                 },
                 {
                     level: 2,
                     route: "oat",
-                    clue: "Not all chambers were built to contain people. Some were built to contain voices, performances, and worlds that exist only for a moment.",
+                    clue: "Not all worlds are built from blocks. Some are woven from voices, melodies, and stories that exist only until the final applause.",
                     questionIndex: 7
                 },
                 {
                     level: 3,
                     route: "asima",
-                    clue: "The First Seal hides where questions outnumber answers. Beneath bright panels and ordered rows, wisdom is spoken, forgotten, and reborn each hour.",
+                    clue: "As darkness settles across the Overworld,\nShelter awaits those who walk in Alex's footsteps.\nIn a sanctuary named after a master of molecules,\nMysteries linger beyond its walls.\nAnother discovery awaits those who read beginnings.",
                     questionIndex: 3
                 },
                 {
                     level: 4,
                     route: "phoenix-graffiti",
-                    clue: "Not every phoenix rises to the sky. Some remain trapped within walls.",
+                    clue: "Before the realm was frozen, it rose from ashes. Though a new world has emerged, the emblem of its former glory remains untouched, its wings forever etched into the Overworld.",
                     questionIndex: 8
                 },
                 {
                     level: 5,
                     route: "nescafe",
-                    clue: "The air here is never truly silent. Thoughts are exchanged faster than time itself, while exhaustion is quietly traded for another hour of life.",
+                    clue: "Its origin rests where feathered creatures dwell,\nYet its essence breaks the slumbering spell.\nNo bed is placed, no night is skipped,\nStill, weary adventurers refuse to sleep.",
                     questionIndex: 10
                 },
                 {
                     level: 6,
                     route: "aeroplane",
-                    clue: "Once entrusted to outrun the horizon, it now watches journeys it can no longer join. Seek the relic that remembers motion.",
+                    clue: "Beyond the limits of the Overworld,\nWhere even Elytra would envy its wings,\nLies a creation destined for the skies,\nYet imprisoned by the very ground beneath.",
                     questionIndex: 2
                 },
                 {
                     level: 7,
                     route: "gymkhana",
-                    clue: "Where the campus gathers to move, perform, and compete, a quieter passage stretches toward lives already settled. Seek not the destination, but the road that leads beside it.",
+                    clue: "Here, experience cannot be stored in bottles, strength cannot be borrowed from potions, and victory cannot be crafted. Everything must be earned.",
                     questionIndex: 1
                 },
                 {
@@ -439,43 +439,43 @@ export const TECH_HUNT_SEED_DATA = [
                 {
                     level: 1,
                     route: "admin-block",
-                    clue: "You have followed echoes, symbols, and forgotten routes. Now seek the structure that governs them all.",
+                    clue: "Every world has its players, but not every player governs the world. Seek the place where rules are established, permissions are granted, and the realm is kept in order.",
                     questionIndex: 8
                 },
                 {
                     level: 2,
                     route: "aeroplane",
-                    clue: "Once entrusted to outrun the horizon, it now watches journeys it can no longer join. Seek the relic that remembers motion.",
+                    clue: "Beyond the limits of the Overworld,\nWhere even Elytra would envy its wings,\nLies a creation destined for the skies,\nYet imprisoned by the very ground beneath.",
                     questionIndex: 14
                 },
                 {
                     level: 3,
                     route: "phoenix-graffiti",
-                    clue: "Not every phoenix rises to the sky. Some remain trapped within walls.",
+                    clue: "Before the realm was frozen, it rose from ashes. Though a new world has emerged, the emblem of its former glory remains untouched, its wings forever etched into the Overworld.",
                     questionIndex: 13
                 },
                 {
                     level: 4,
                     route: "asima",
-                    clue: "The First Seal hides where questions outnumber answers. Beneath bright panels and ordered rows, wisdom is spoken, forgotten, and reborn each hour.",
+                    clue: "As darkness settles across the Overworld,\nShelter awaits those who walk in Alex's footsteps.\nIn a sanctuary named after a master of molecules,\nMysteries linger beyond its walls.\nAnother discovery awaits those who read beginnings.",
                     questionIndex: 10
                 },
                 {
                     level: 5,
                     route: "gymkhana",
-                    clue: "Where the campus gathers to move, perform, and compete, a quieter passage stretches toward lives already settled. Seek not the destination, but the road that leads beside it.",
+                    clue: "Here, experience cannot be stored in bottles, strength cannot be borrowed from potions, and victory cannot be crafted. Everything must be earned.",
                     questionIndex: 7
                 },
                 {
                     level: 6,
                     route: "nescafe",
-                    clue: "The air here is never truly silent. Thoughts are exchanged faster than time itself, while exhaustion is quietly traded for another hour of life.",
+                    clue: "Its origin rests where feathered creatures dwell,\nYet its essence breaks the slumbering spell.\nNo bed is placed, no night is skipped,\nStill, weary adventurers refuse to sleep.",
                     questionIndex: 12
                 },
                 {
                     level: 7,
                     route: "oat",
-                    clue: "Not all chambers were built to contain people. Some were built to contain voices, performances, and worlds that exist only for a moment.",
+                    clue: "Not all worlds are built from blocks. Some are woven from voices, melodies, and stories that exist only until the final applause.",
                     questionIndex: 15
                 },
                 {
@@ -507,43 +507,43 @@ export const TECH_HUNT_SEED_DATA = [
                 {
                     level: 1,
                     route: "admin-block",
-                    clue: "You have followed echoes, symbols, and forgotten routes. Now seek the structure that governs them all.",
+                    clue: "Every world has its players, but not every player governs the world. Seek the place where rules are established, permissions are granted, and the realm is kept in order.",
                     questionIndex: 1
                 },
                 {
                     level: 2,
                     route: "aeroplane",
-                    clue: "Once entrusted to outrun the horizon, it now watches journeys it can no longer join. Seek the relic that remembers motion.",
+                    clue: "Beyond the limits of the Overworld,\nWhere even Elytra would envy its wings,\nLies a creation destined for the skies,\nYet imprisoned by the very ground beneath.",
                     questionIndex: 5
                 },
                 {
                     level: 3,
                     route: "oat",
-                    clue: "Not all chambers were built to contain people. Some were built to contain voices, performances, and worlds that exist only for a moment.",
+                    clue: "Not all worlds are built from blocks. Some are woven from voices, melodies, and stories that exist only until the final applause.",
                     questionIndex: 2
                 },
                 {
                     level: 4,
                     route: "gymkhana",
-                    clue: "Where the campus gathers to move, perform, and compete, a quieter passage stretches toward lives already settled. Seek not the destination, but the road that leads beside it.",
+                    clue: "Here, experience cannot be stored in bottles, strength cannot be borrowed from potions, and victory cannot be crafted. Everything must be earned.",
                     questionIndex: 6
                 },
                 {
                     level: 5,
                     route: "nescafe",
-                    clue: "The air here is never truly silent. Thoughts are exchanged faster than time itself, while exhaustion is quietly traded for another hour of life.",
+                    clue: "Its origin rests where feathered creatures dwell,\nYet its essence breaks the slumbering spell.\nNo bed is placed, no night is skipped,\nStill, weary adventurers refuse to sleep.",
                     questionIndex: 8
                 },
                 {
                     level: 6,
                     route: "asima",
-                    clue: "The First Seal hides where questions outnumber answers. Beneath bright panels and ordered rows, wisdom is spoken, forgotten, and reborn each hour.",
+                    clue: "As darkness settles across the Overworld,\nShelter awaits those who walk in Alex's footsteps.\nIn a sanctuary named after a master of molecules,\nMysteries linger beyond its walls.\nAnother discovery awaits those who read beginnings.",
                     questionIndex: 9
                 },
                 {
                     level: 7,
                     route: "phoenix-graffiti",
-                    clue: "Not every phoenix rises to the sky. Some remain trapped within walls.",
+                    clue: "Before the realm was frozen, it rose from ashes. Though a new world has emerged, the emblem of its former glory remains untouched, its wings forever etched into the Overworld.",
                     questionIndex: 11
                 },
                 {
@@ -583,43 +583,43 @@ export const TECH_HUNT_SEED_DATA = [
                 {
                     level: 1,
                     route: "admin-block",
-                    clue: "You have followed echoes, symbols, and forgotten routes. Now seek the structure that governs them all.",
+                    clue: "Every world has its players, but not every player governs the world. Seek the place where rules are established, permissions are granted, and the realm is kept in order.",
                     questionIndex: 10
                 },
                 {
                     level: 2,
                     route: "nescafe",
-                    clue: "The air here is never truly silent. Thoughts are exchanged faster than time itself, while exhaustion is quietly traded for another hour of life.",
+                    clue: "Its origin rests where feathered creatures dwell,\nYet its essence breaks the slumbering spell.\nNo bed is placed, no night is skipped,\nStill, weary adventurers refuse to sleep.",
                     questionIndex: 4
                 },
                 {
                     level: 3,
                     route: "phoenix-graffiti",
-                    clue: "Not every phoenix rises to the sky. Some remain trapped within walls.",
+                    clue: "Before the realm was frozen, it rose from ashes. Though a new world has emerged, the emblem of its former glory remains untouched, its wings forever etched into the Overworld.",
                     questionIndex: 7
                 },
                 {
                     level: 4,
                     route: "oat",
-                    clue: "Not all chambers were built to contain people. Some were built to contain voices, performances, and worlds that exist only for a moment.",
+                    clue: "Not all worlds are built from blocks. Some are woven from voices, melodies, and stories that exist only until the final applause.",
                     questionIndex: 15
                 },
                 {
                     level: 5,
                     route: "aeroplane",
-                    clue: "Once entrusted to outrun the horizon, it now watches journeys it can no longer join. Seek the relic that remembers motion.",
+                    clue: "Beyond the limits of the Overworld,\nWhere even Elytra would envy its wings,\nLies a creation destined for the skies,\nYet imprisoned by the very ground beneath.",
                     questionIndex: 2
                 },
                 {
                     level: 6,
                     route: "gymkhana",
-                    clue: "Where the campus gathers to move, perform, and compete, a quieter passage stretches toward lives already settled. Seek not the destination, but the road that leads beside it.",
+                    clue: "Here, experience cannot be stored in bottles, strength cannot be borrowed from potions, and victory cannot be crafted. Everything must be earned.",
                     questionIndex: 13
                 },
                 {
                     level: 7,
                     route: "asima",
-                    clue: "The First Seal hides where questions outnumber answers. Beneath bright panels and ordered rows, wisdom is spoken, forgotten, and reborn each hour.",
+                    clue: "As darkness settles across the Overworld,\nShelter awaits those who walk in Alex's footsteps.\nIn a sanctuary named after a master of molecules,\nMysteries linger beyond its walls.\nAnother discovery awaits those who read beginnings.",
                     questionIndex: 6
                 },
                 {
@@ -655,43 +655,43 @@ export const TECH_HUNT_SEED_DATA = [
                 {
                     level: 1,
                     route: "admin-block",
-                    clue: "You have followed echoes, symbols, and forgotten routes. Now seek the structure that governs them all.",
+                    clue: "Every world has its players, but not every player governs the world. Seek the place where rules are established, permissions are granted, and the realm is kept in order.",
                     questionIndex: 6
                 },
                 {
                     level: 2,
                     route: "phoenix-graffiti",
-                    clue: "Not every phoenix rises to the sky. Some remain trapped within walls.",
+                    clue: "Before the realm was frozen, it rose from ashes. Though a new world has emerged, the emblem of its former glory remains untouched, its wings forever etched into the Overworld.",
                     questionIndex: 2
                 },
                 {
                     level: 3,
                     route: "aeroplane",
-                    clue: "Once entrusted to outrun the horizon, it now watches journeys it can no longer join. Seek the relic that remembers motion.",
+                    clue: "Beyond the limits of the Overworld,\nWhere even Elytra would envy its wings,\nLies a creation destined for the skies,\nYet imprisoned by the very ground beneath.",
                     questionIndex: 1
                 },
                 {
                     level: 4,
                     route: "oat",
-                    clue: "Not all chambers were built to contain people. Some were built to contain voices, performances, and worlds that exist only for a moment.",
+                    clue: "Not all worlds are built from blocks. Some are woven from voices, melodies, and stories that exist only until the final applause.",
                     questionIndex: 12
                 },
                 {
                     level: 5,
                     route: "nescafe",
-                    clue: "The air here is never truly silent. Thoughts are exchanged faster than time itself, while exhaustion is quietly traded for another hour of life.",
+                    clue: "Its origin rests where feathered creatures dwell,\nYet its essence breaks the slumbering spell.\nNo bed is placed, no night is skipped,\nStill, weary adventurers refuse to sleep.",
                     questionIndex: 3
                 },
                 {
                     level: 6,
                     route: "asima",
-                    clue: "The First Seal hides where questions outnumber answers. Beneath bright panels and ordered rows, wisdom is spoken, forgotten, and reborn each hour.",
+                    clue: "As darkness settles across the Overworld,\nShelter awaits those who walk in Alex's footsteps.\nIn a sanctuary named after a master of molecules,\nMysteries linger beyond its walls.\nAnother discovery awaits those who read beginnings.",
                     questionIndex: 5
                 },
                 {
                     level: 7,
                     route: "gymkhana",
-                    clue: "Where the campus gathers to move, perform, and compete, a quieter passage stretches toward lives already settled. Seek not the destination, but the road that leads beside it.",
+                    clue: "Here, experience cannot be stored in bottles, strength cannot be borrowed from potions, and victory cannot be crafted. Everything must be earned.",
                     questionIndex: 14
                 },
                 {
@@ -731,43 +731,43 @@ export const TECH_HUNT_SEED_DATA = [
                 {
                     level: 1,
                     route: "admin-block",
-                    clue: "You have followed echoes, symbols, and forgotten routes. Now seek the structure that governs them all.",
+                    clue: "Every world has its players, but not every player governs the world. Seek the place where rules are established, permissions are granted, and the realm is kept in order.",
                     questionIndex: 10
                 },
                 {
                     level: 2,
                     route: "phoenix-graffiti",
-                    clue: "Not every phoenix rises to the sky. Some remain trapped within walls.",
+                    clue: "Before the realm was frozen, it rose from ashes. Though a new world has emerged, the emblem of its former glory remains untouched, its wings forever etched into the Overworld.",
                     questionIndex: 9
                 },
                 {
                     level: 3,
                     route: "oat",
-                    clue: "Not all chambers were built to contain people. Some were built to contain voices, performances, and worlds that exist only for a moment.",
+                    clue: "Not all worlds are built from blocks. Some are woven from voices, melodies, and stories that exist only until the final applause.",
                     questionIndex: 14
                 },
                 {
                     level: 4,
                     route: "gymkhana",
-                    clue: "Where the campus gathers to move, perform, and compete, a quieter passage stretches toward lives already settled. Seek not the destination, but the road that leads beside it.",
+                    clue: "Here, experience cannot be stored in bottles, strength cannot be borrowed from potions, and victory cannot be crafted. Everything must be earned.",
                     questionIndex: 5
                 },
                 {
                     level: 5,
                     route: "asima",
-                    clue: "The First Seal hides where questions outnumber answers. Beneath bright panels and ordered rows, wisdom is spoken, forgotten, and reborn each hour.",
+                    clue: "As darkness settles across the Overworld,\nShelter awaits those who walk in Alex's footsteps.\nIn a sanctuary named after a master of molecules,\nMysteries linger beyond its walls.\nAnother discovery awaits those who read beginnings.",
                     questionIndex: 4
                 },
                 {
                     level: 6,
                     route: "nescafe",
-                    clue: "The air here is never truly silent. Thoughts are exchanged faster than time itself, while exhaustion is quietly traded for another hour of life.",
+                    clue: "Its origin rests where feathered creatures dwell,\nYet its essence breaks the slumbering spell.\nNo bed is placed, no night is skipped,\nStill, weary adventurers refuse to sleep.",
                     questionIndex: 15
                 },
                 {
                     level: 7,
                     route: "aeroplane",
-                    clue: "Once entrusted to outrun the horizon, it now watches journeys it can no longer join. Seek the relic that remembers motion.",
+                    clue: "Beyond the limits of the Overworld,\nWhere even Elytra would envy its wings,\nLies a creation destined for the skies,\nYet imprisoned by the very ground beneath.",
                     questionIndex: 3
                 },
                 {
@@ -803,43 +803,43 @@ export const TECH_HUNT_SEED_DATA = [
                 {
                     level: 1,
                     route: "admin-block",
-                    clue: "You have followed echoes, symbols, and forgotten routes. Now seek the structure that governs them all.",
+                    clue: "Every world has its players, but not every player governs the world. Seek the place where rules are established, permissions are granted, and the realm is kept in order.",
                     questionIndex: 4
                 },
                 {
                     level: 2,
                     route: "gymkhana",
-                    clue: "Where the campus gathers to move, perform, and compete, a quieter passage stretches toward lives already settled. Seek not the destination, but the road that leads beside it.",
+                    clue: "Here, experience cannot be stored in bottles, strength cannot be borrowed from potions, and victory cannot be crafted. Everything must be earned.",
                     questionIndex: 11
                 },
                 {
                     level: 3,
                     route: "phoenix-graffiti",
-                    clue: "Not every phoenix rises to the sky. Some remain trapped within walls.",
+                    clue: "Before the realm was frozen, it rose from ashes. Though a new world has emerged, the emblem of its former glory remains untouched, its wings forever etched into the Overworld.",
                     questionIndex: 9
                 },
                 {
                     level: 4,
                     route: "oat",
-                    clue: "Not all chambers were built to contain people. Some were built to contain voices, performances, and worlds that exist only for a moment.",
+                    clue: "Not all worlds are built from blocks. Some are woven from voices, melodies, and stories that exist only until the final applause.",
                     questionIndex: 3
                 },
                 {
                     level: 5,
                     route: "nescafe",
-                    clue: "The air here is never truly silent. Thoughts are exchanged faster than time itself, while exhaustion is quietly traded for another hour of life.",
+                    clue: "Its origin rests where feathered creatures dwell,\nYet its essence breaks the slumbering spell.\nNo bed is placed, no night is skipped,\nStill, weary adventurers refuse to sleep.",
                     questionIndex: 14
                 },
                 {
                     level: 6,
                     route: "asima",
-                    clue: "The First Seal hides where questions outnumber answers. Beneath bright panels and ordered rows, wisdom is spoken, forgotten, and reborn each hour.",
+                    clue: "As darkness settles across the Overworld,\nShelter awaits those who walk in Alex's footsteps.\nIn a sanctuary named after a master of molecules,\nMysteries linger beyond its walls.\nAnother discovery awaits those who read beginnings.",
                     questionIndex: 8
                 },
                 {
                     level: 7,
                     route: "aeroplane",
-                    clue: "Once entrusted to outrun the horizon, it now watches journeys it can no longer join. Seek the relic that remembers motion.",
+                    clue: "Beyond the limits of the Overworld,\nWhere even Elytra would envy its wings,\nLies a creation destined for the skies,\nYet imprisoned by the very ground beneath.",
                     questionIndex: 12
                 },
                 {
@@ -879,43 +879,43 @@ export const TECH_HUNT_SEED_DATA = [
                 {
                     level: 1,
                     route: "admin-block",
-                    clue: "You have followed echoes, symbols, and forgotten routes. Now seek the structure that governs them all.",
+                    clue: "Every world has its players, but not every player governs the world. Seek the place where rules are established, permissions are granted, and the realm is kept in order.",
                     questionIndex: 7
                 },
                 {
                     level: 2,
                     route: "oat",
-                    clue: "Not all chambers were built to contain people. Some were built to contain voices, performances, and worlds that exist only for a moment.",
+                    clue: "Not all worlds are built from blocks. Some are woven from voices, melodies, and stories that exist only until the final applause.",
                     questionIndex: 10
                 },
                 {
                     level: 3,
                     route: "aeroplane",
-                    clue: "Once entrusted to outrun the horizon, it now watches journeys it can no longer join. Seek the relic that remembers motion.",
+                    clue: "Beyond the limits of the Overworld,\nWhere even Elytra would envy its wings,\nLies a creation destined for the skies,\nYet imprisoned by the very ground beneath.",
                     questionIndex: 15
                 },
                 {
                     level: 4,
                     route: "nescafe",
-                    clue: "The air here is never truly silent. Thoughts are exchanged faster than time itself, while exhaustion is quietly traded for another hour of life.",
+                    clue: "Its origin rests where feathered creatures dwell,\nYet its essence breaks the slumbering spell.\nNo bed is placed, no night is skipped,\nStill, weary adventurers refuse to sleep.",
                     questionIndex: 13
                 },
                 {
                     level: 5,
                     route: "gymkhana",
-                    clue: "Where the campus gathers to move, perform, and compete, a quieter passage stretches toward lives already settled. Seek not the destination, but the road that leads beside it.",
+                    clue: "Here, experience cannot be stored in bottles, strength cannot be borrowed from potions, and victory cannot be crafted. Everything must be earned.",
                     questionIndex: 12
                 },
                 {
                     level: 6,
                     route: "asima",
-                    clue: "The First Seal hides where questions outnumber answers. Beneath bright panels and ordered rows, wisdom is spoken, forgotten, and reborn each hour.",
+                    clue: "As darkness settles across the Overworld,\nShelter awaits those who walk in Alex's footsteps.\nIn a sanctuary named after a master of molecules,\nMysteries linger beyond its walls.\nAnother discovery awaits those who read beginnings.",
                     questionIndex: 11
                 },
                 {
                     level: 7,
                     route: "phoenix-graffiti",
-                    clue: "Not every phoenix rises to the sky. Some remain trapped within walls.",
+                    clue: "Before the realm was frozen, it rose from ashes. Though a new world has emerged, the emblem of its former glory remains untouched, its wings forever etched into the Overworld.",
                     questionIndex: 5
                 },
                 {
@@ -947,43 +947,43 @@ export const TECH_HUNT_SEED_DATA = [
                 {
                     level: 1,
                     route: "admin-block",
-                    clue: "You have followed echoes, symbols, and forgotten routes. Now seek the structure that governs them all.",
+                    clue: "Every world has its players, but not every player governs the world. Seek the place where rules are established, permissions are granted, and the realm is kept in order.",
                     questionIndex: 2
                 },
                 {
                     level: 2,
                     route: "phoenix-graffiti",
-                    clue: "Not every phoenix rises to the sky. Some remain trapped within walls.",
+                    clue: "Before the realm was frozen, it rose from ashes. Though a new world has emerged, the emblem of its former glory remains untouched, its wings forever etched into the Overworld.",
                     questionIndex: 8
                 },
                 {
                     level: 3,
                     route: "nescafe",
-                    clue: "The air here is never truly silent. Thoughts are exchanged faster than time itself, while exhaustion is quietly traded for another hour of life.",
+                    clue: "Its origin rests where feathered creatures dwell,\nYet its essence breaks the slumbering spell.\nNo bed is placed, no night is skipped,\nStill, weary adventurers refuse to sleep.",
                     questionIndex: 6
                 },
                 {
                     level: 4,
                     route: "gymkhana",
-                    clue: "Where the campus gathers to move, perform, and compete, a quieter passage stretches toward lives already settled. Seek not the destination, but the road that leads beside it.",
+                    clue: "Here, experience cannot be stored in bottles, strength cannot be borrowed from potions, and victory cannot be crafted. Everything must be earned.",
                     questionIndex: 4
                 },
                 {
                     level: 5,
                     route: "oat",
-                    clue: "Not all chambers were built to contain people. Some were built to contain voices, performances, and worlds that exist only for a moment.",
+                    clue: "Not all worlds are built from blocks. Some are woven from voices, melodies, and stories that exist only until the final applause.",
                     questionIndex: 11
                 },
                 {
                     level: 6,
                     route: "aeroplane",
-                    clue: "Once entrusted to outrun the horizon, it now watches journeys it can no longer join. Seek the relic that remembers motion.",
+                    clue: "Beyond the limits of the Overworld,\nWhere even Elytra would envy its wings,\nLies a creation destined for the skies,\nYet imprisoned by the very ground beneath.",
                     questionIndex: 14
                 },
                 {
                     level: 7,
                     route: "asima",
-                    clue: "The First Seal hides where questions outnumber answers. Beneath bright panels and ordered rows, wisdom is spoken, forgotten, and reborn each hour.",
+                    clue: "As darkness settles across the Overworld,\nShelter awaits those who walk in Alex's footsteps.\nIn a sanctuary named after a master of molecules,\nMysteries linger beyond its walls.\nAnother discovery awaits those who read beginnings.",
                     questionIndex: 9
                 },
                 {
@@ -1015,43 +1015,43 @@ export const TECH_HUNT_SEED_DATA = [
                 {
                     level: 1,
                     route: "admin-block",
-                    clue: "You have followed echoes, symbols, and forgotten routes. Now seek the structure that governs them all.",
+                    clue: "Every world has its players, but not every player governs the world. Seek the place where rules are established, permissions are granted, and the realm is kept in order.",
                     questionIndex: 5
                 },
                 {
                     level: 2,
                     route: "aeroplane",
-                    clue: "Once entrusted to outrun the horizon, it now watches journeys it can no longer join. Seek the relic that remembers motion.",
+                    clue: "Beyond the limits of the Overworld,\nWhere even Elytra would envy its wings,\nLies a creation destined for the skies,\nYet imprisoned by the very ground beneath.",
                     questionIndex: 3
                 },
                 {
                     level: 3,
                     route: "phoenix-graffiti",
-                    clue: "Not every phoenix rises to the sky. Some remain trapped within walls.",
+                    clue: "Before the realm was frozen, it rose from ashes. Though a new world has emerged, the emblem of its former glory remains untouched, its wings forever etched into the Overworld.",
                     questionIndex: 12
                 },
                 {
                     level: 4,
                     route: "oat",
-                    clue: "Not all chambers were built to contain people. Some were built to contain voices, performances, and worlds that exist only for a moment.",
+                    clue: "Not all worlds are built from blocks. Some are woven from voices, melodies, and stories that exist only until the final applause.",
                     questionIndex: 2
                 },
                 {
                     level: 5,
                     route: "gymkhana",
-                    clue: "Where the campus gathers to move, perform, and compete, a quieter passage stretches toward lives already settled. Seek not the destination, but the road that leads beside it.",
+                    clue: "Here, experience cannot be stored in bottles, strength cannot be borrowed from potions, and victory cannot be crafted. Everything must be earned.",
                     questionIndex: 1
                 },
                 {
                     level: 6,
                     route: "asima",
-                    clue: "The First Seal hides where questions outnumber answers. Beneath bright panels and ordered rows, wisdom is spoken, forgotten, and reborn each hour.",
+                    clue: "As darkness settles across the Overworld,\nShelter awaits those who walk in Alex's footsteps.\nIn a sanctuary named after a master of molecules,\nMysteries linger beyond its walls.\nAnother discovery awaits those who read beginnings.",
                     questionIndex: 7
                 },
                 {
                     level: 7,
                     route: "nescafe",
-                    clue: "The air here is never truly silent. Thoughts are exchanged faster than time itself, while exhaustion is quietly traded for another hour of life.",
+                    clue: "Its origin rests where feathered creatures dwell,\nYet its essence breaks the slumbering spell.\nNo bed is placed, no night is skipped,\nStill, weary adventurers refuse to sleep.",
                     questionIndex: 10
                 },
                 {
@@ -1083,43 +1083,43 @@ export const TECH_HUNT_SEED_DATA = [
                 {
                     level: 1,
                     route: "aeroplane",
-                    clue: "Once entrusted to outrun the horizon, it now watches journeys it can no longer join. Seek the relic that remembers motion.",
+                    clue: "Beyond the limits of the Overworld,\nWhere even Elytra would envy its wings,\nLies a creation destined for the skies,\nYet imprisoned by the very ground beneath.",
                     questionIndex: 13
                 },
                 {
                     level: 2,
                     route: "nescafe",
-                    clue: "The air here is never truly silent. Thoughts are exchanged faster than time itself, while exhaustion is quietly traded for another hour of life.",
+                    clue: "Its origin rests where feathered creatures dwell,\nYet its essence breaks the slumbering spell.\nNo bed is placed, no night is skipped,\nStill, weary adventurers refuse to sleep.",
                     questionIndex: 15
                 },
                 {
                     level: 3,
                     route: "asima",
-                    clue: "The First Seal hides where questions outnumber answers. Beneath bright panels and ordered rows, wisdom is spoken, forgotten, and reborn each hour.",
+                    clue: "As darkness settles across the Overworld,\nShelter awaits those who walk in Alex's footsteps.\nIn a sanctuary named after a master of molecules,\nMysteries linger beyond its walls.\nAnother discovery awaits those who read beginnings.",
                     questionIndex: 8
                 },
                 {
                     level: 4,
                     route: "phoenix-graffiti",
-                    clue: "Not every phoenix rises to the sky. Some remain trapped within walls.",
+                    clue: "Before the realm was frozen, it rose from ashes. Though a new world has emerged, the emblem of its former glory remains untouched, its wings forever etched into the Overworld.",
                     questionIndex: 12
                 },
                 {
                     level: 5,
                     route: "oat",
-                    clue: "Not all chambers were built to contain people. Some were built to contain voices, performances, and worlds that exist only for a moment.",
+                    clue: "Not all worlds are built from blocks. Some are woven from voices, melodies, and stories that exist only until the final applause.",
                     questionIndex: 4
                 },
                 {
                     level: 6,
                     route: "admin-block",
-                    clue: "You have followed echoes, symbols, and forgotten routes. Now seek the structure that governs them all.",
+                    clue: "Every world has its players, but not every player governs the world. Seek the place where rules are established, permissions are granted, and the realm is kept in order.",
                     questionIndex: 1
                 },
                 {
                     level: 7,
                     route: "gymkhana",
-                    clue: "Where the campus gathers to move, perform, and compete, a quieter passage stretches toward lives already settled. Seek not the destination, but the road that leads beside it.",
+                    clue: "Here, experience cannot be stored in bottles, strength cannot be borrowed from potions, and victory cannot be crafted. Everything must be earned.",
                     questionIndex: 6
                 },
                 {
@@ -1151,43 +1151,43 @@ export const TECH_HUNT_SEED_DATA = [
                 {
                     level: 1,
                     route: "aeroplane",
-                    clue: "Once entrusted to outrun the horizon, it now watches journeys it can no longer join. Seek the relic that remembers motion.",
+                    clue: "Beyond the limits of the Overworld,\nWhere even Elytra would envy its wings,\nLies a creation destined for the skies,\nYet imprisoned by the very ground beneath.",
                     questionIndex: 7
                 },
                 {
                     level: 2,
                     route: "admin-block",
-                    clue: "You have followed echoes, symbols, and forgotten routes. Now seek the structure that governs them all.",
+                    clue: "Every world has its players, but not every player governs the world. Seek the place where rules are established, permissions are granted, and the realm is kept in order.",
                     questionIndex: 13
                 },
                 {
                     level: 3,
                     route: "nescafe",
-                    clue: "The air here is never truly silent. Thoughts are exchanged faster than time itself, while exhaustion is quietly traded for another hour of life.",
+                    clue: "Its origin rests where feathered creatures dwell,\nYet its essence breaks the slumbering spell.\nNo bed is placed, no night is skipped,\nStill, weary adventurers refuse to sleep.",
                     questionIndex: 9
                 },
                 {
                     level: 4,
                     route: "oat",
-                    clue: "Not all chambers were built to contain people. Some were built to contain voices, performances, and worlds that exist only for a moment.",
+                    clue: "Not all worlds are built from blocks. Some are woven from voices, melodies, and stories that exist only until the final applause.",
                     questionIndex: 14
                 },
                 {
                     level: 5,
                     route: "asima",
-                    clue: "The First Seal hides where questions outnumber answers. Beneath bright panels and ordered rows, wisdom is spoken, forgotten, and reborn each hour.",
+                    clue: "As darkness settles across the Overworld,\nShelter awaits those who walk in Alex's footsteps.\nIn a sanctuary named after a master of molecules,\nMysteries linger beyond its walls.\nAnother discovery awaits those who read beginnings.",
                     questionIndex: 5
                 },
                 {
                     level: 6,
                     route: "gymkhana",
-                    clue: "Where the campus gathers to move, perform, and compete, a quieter passage stretches toward lives already settled. Seek not the destination, but the road that leads beside it.",
+                    clue: "Here, experience cannot be stored in bottles, strength cannot be borrowed from potions, and victory cannot be crafted. Everything must be earned.",
                     questionIndex: 3
                 },
                 {
                     level: 7,
                     route: "phoenix-graffiti",
-                    clue: "Not every phoenix rises to the sky. Some remain trapped within walls.",
+                    clue: "Before the realm was frozen, it rose from ashes. Though a new world has emerged, the emblem of its former glory remains untouched, its wings forever etched into the Overworld.",
                     questionIndex: 10
                 },
                 {
@@ -1219,43 +1219,43 @@ export const TECH_HUNT_SEED_DATA = [
                 {
                     level: 1,
                     route: "aeroplane",
-                    clue: "Once entrusted to outrun the horizon, it now watches journeys it can no longer join. Seek the relic that remembers motion.",
+                    clue: "Beyond the limits of the Overworld,\nWhere even Elytra would envy its wings,\nLies a creation destined for the skies,\nYet imprisoned by the very ground beneath.",
                     questionIndex: 11
                 },
                 {
                     level: 2,
                     route: "gymkhana",
-                    clue: "Where the campus gathers to move, perform, and compete, a quieter passage stretches toward lives already settled. Seek not the destination, but the road that leads beside it.",
+                    clue: "Here, experience cannot be stored in bottles, strength cannot be borrowed from potions, and victory cannot be crafted. Everything must be earned.",
                     questionIndex: 8
                 },
                 {
                     level: 3,
                     route: "nescafe",
-                    clue: "The air here is never truly silent. Thoughts are exchanged faster than time itself, while exhaustion is quietly traded for another hour of life.",
+                    clue: "Its origin rests where feathered creatures dwell,\nYet its essence breaks the slumbering spell.\nNo bed is placed, no night is skipped,\nStill, weary adventurers refuse to sleep.",
                     questionIndex: 7
                 },
                 {
                     level: 4,
                     route: "asima",
-                    clue: "The First Seal hides where questions outnumber answers. Beneath bright panels and ordered rows, wisdom is spoken, forgotten, and reborn each hour.",
+                    clue: "As darkness settles across the Overworld,\nShelter awaits those who walk in Alex's footsteps.\nIn a sanctuary named after a master of molecules,\nMysteries linger beyond its walls.\nAnother discovery awaits those who read beginnings.",
                     questionIndex: 14
                 },
                 {
                     level: 5,
                     route: "oat",
-                    clue: "Not all chambers were built to contain people. Some were built to contain voices, performances, and worlds that exist only for a moment.",
+                    clue: "Not all worlds are built from blocks. Some are woven from voices, melodies, and stories that exist only until the final applause.",
                     questionIndex: 1
                 },
                 {
                     level: 6,
                     route: "phoenix-graffiti",
-                    clue: "Not every phoenix rises to the sky. Some remain trapped within walls.",
+                    clue: "Before the realm was frozen, it rose from ashes. Though a new world has emerged, the emblem of its former glory remains untouched, its wings forever etched into the Overworld.",
                     questionIndex: 6
                 },
                 {
                     level: 7,
                     route: "admin-block",
-                    clue: "You have followed echoes, symbols, and forgotten routes. Now seek the structure that governs them all.",
+                    clue: "Every world has its players, but not every player governs the world. Seek the place where rules are established, permissions are granted, and the realm is kept in order.",
                     questionIndex: 13
                 },
                 {
@@ -1291,43 +1291,43 @@ export const TECH_HUNT_SEED_DATA = [
                 {
                     level: 1,
                     route: "aeroplane",
-                    clue: "Once entrusted to outrun the horizon, it now watches journeys it can no longer join. Seek the relic that remembers motion.",
+                    clue: "Beyond the limits of the Overworld,\nWhere even Elytra would envy its wings,\nLies a creation destined for the skies,\nYet imprisoned by the very ground beneath.",
                     questionIndex: 12
                 },
                 {
                     level: 2,
                     route: "oat",
-                    clue: "Not all chambers were built to contain people. Some were built to contain voices, performances, and worlds that exist only for a moment.",
+                    clue: "Not all worlds are built from blocks. Some are woven from voices, melodies, and stories that exist only until the final applause.",
                     questionIndex: 5
                 },
                 {
                     level: 3,
                     route: "admin-block",
-                    clue: "You have followed echoes, symbols, and forgotten routes. Now seek the structure that governs them all.",
+                    clue: "Every world has its players, but not every player governs the world. Seek the place where rules are established, permissions are granted, and the realm is kept in order.",
                     questionIndex: 15
                 },
                 {
                     level: 4,
                     route: "phoenix-graffiti",
-                    clue: "Not every phoenix rises to the sky. Some remain trapped within walls.",
+                    clue: "Before the realm was frozen, it rose from ashes. Though a new world has emerged, the emblem of its former glory remains untouched, its wings forever etched into the Overworld.",
                     questionIndex: 13
                 },
                 {
                     level: 5,
                     route: "gymkhana",
-                    clue: "Where the campus gathers to move, perform, and compete, a quieter passage stretches toward lives already settled. Seek not the destination, but the road that leads beside it.",
+                    clue: "Here, experience cannot be stored in bottles, strength cannot be borrowed from potions, and victory cannot be crafted. Everything must be earned.",
                     questionIndex: 9
                 },
                 {
                     level: 6,
                     route: "asima",
-                    clue: "The First Seal hides where questions outnumber answers. Beneath bright panels and ordered rows, wisdom is spoken, forgotten, and reborn each hour.",
+                    clue: "As darkness settles across the Overworld,\nShelter awaits those who walk in Alex's footsteps.\nIn a sanctuary named after a master of molecules,\nMysteries linger beyond its walls.\nAnother discovery awaits those who read beginnings.",
                     questionIndex: 4
                 },
                 {
                     level: 7,
                     route: "nescafe",
-                    clue: "The air here is never truly silent. Thoughts are exchanged faster than time itself, while exhaustion is quietly traded for another hour of life.",
+                    clue: "Its origin rests where feathered creatures dwell,\nYet its essence breaks the slumbering spell.\nNo bed is placed, no night is skipped,\nStill, weary adventurers refuse to sleep.",
                     questionIndex: 2
                 },
                 {
@@ -1359,43 +1359,43 @@ export const TECH_HUNT_SEED_DATA = [
                 {
                     level: 1,
                     route: "aeroplane",
-                    clue: "Once entrusted to outrun the horizon, it now watches journeys it can no longer join. Seek the relic that remembers motion.",
+                    clue: "Beyond the limits of the Overworld,\nWhere even Elytra would envy its wings,\nLies a creation destined for the skies,\nYet imprisoned by the very ground beneath.",
                     questionIndex: 8
                 },
                 {
                     level: 2,
                     route: "oat",
-                    clue: "Not all chambers were built to contain people. Some were built to contain voices, performances, and worlds that exist only for a moment.",
+                    clue: "Not all worlds are built from blocks. Some are woven from voices, melodies, and stories that exist only until the final applause.",
                     questionIndex: 6
                 },
                 {
                     level: 3,
                     route: "phoenix-graffiti",
-                    clue: "Not every phoenix rises to the sky. Some remain trapped within walls.",
+                    clue: "Before the realm was frozen, it rose from ashes. Though a new world has emerged, the emblem of its former glory remains untouched, its wings forever etched into the Overworld.",
                     questionIndex: 1
                 },
                 {
                     level: 4,
                     route: "gymkhana",
-                    clue: "Where the campus gathers to move, perform, and compete, a quieter passage stretches toward lives already settled. Seek not the destination, but the road that leads beside it.",
+                    clue: "Here, experience cannot be stored in bottles, strength cannot be borrowed from potions, and victory cannot be crafted. Everything must be earned.",
                     questionIndex: 10
                 },
                 {
                     level: 5,
                     route: "nescafe",
-                    clue: "The air here is never truly silent. Thoughts are exchanged faster than time itself, while exhaustion is quietly traded for another hour of life.",
+                    clue: "Its origin rests where feathered creatures dwell,\nYet its essence breaks the slumbering spell.\nNo bed is placed, no night is skipped,\nStill, weary adventurers refuse to sleep.",
                     questionIndex: 14
                 },
                 {
                     level: 6,
                     route: "asima",
-                    clue: "The First Seal hides where questions outnumber answers. Beneath bright panels and ordered rows, wisdom is spoken, forgotten, and reborn each hour.",
+                    clue: "As darkness settles across the Overworld,\nShelter awaits those who walk in Alex's footsteps.\nIn a sanctuary named after a master of molecules,\nMysteries linger beyond its walls.\nAnother discovery awaits those who read beginnings.",
                     questionIndex: 3
                 },
                 {
                     level: 7,
                     route: "admin-block",
-                    clue: "You have followed echoes, symbols, and forgotten routes. Now seek the structure that governs them all.",
+                    clue: "Every world has its players, but not every player governs the world. Seek the place where rules are established, permissions are granted, and the realm is kept in order.",
                     questionIndex: 9
                 },
                 {
@@ -1435,43 +1435,43 @@ export const TECH_HUNT_SEED_DATA = [
                 {
                     level: 1,
                     route: "aeroplane",
-                    clue: "Once entrusted to outrun the horizon, it now watches journeys it can no longer join. Seek the relic that remembers motion.",
+                    clue: "Beyond the limits of the Overworld,\nWhere even Elytra would envy its wings,\nLies a creation destined for the skies,\nYet imprisoned by the very ground beneath.",
                     questionIndex: 15
                 },
                 {
                     level: 2,
                     route: "admin-block",
-                    clue: "You have followed echoes, symbols, and forgotten routes. Now seek the structure that governs them all.",
+                    clue: "Every world has its players, but not every player governs the world. Seek the place where rules are established, permissions are granted, and the realm is kept in order.",
                     questionIndex: 11
                 },
                 {
                     level: 3,
                     route: "phoenix-graffiti",
-                    clue: "Not every phoenix rises to the sky. Some remain trapped within walls.",
+                    clue: "Before the realm was frozen, it rose from ashes. Though a new world has emerged, the emblem of its former glory remains untouched, its wings forever etched into the Overworld.",
                     questionIndex: 4
                 },
                 {
                     level: 4,
                     route: "asima",
-                    clue: "The First Seal hides where questions outnumber answers. Beneath bright panels and ordered rows, wisdom is spoken, forgotten, and reborn each hour.",
+                    clue: "As darkness settles across the Overworld,\nShelter awaits those who walk in Alex's footsteps.\nIn a sanctuary named after a master of molecules,\nMysteries linger beyond its walls.\nAnother discovery awaits those who read beginnings.",
                     questionIndex: 2
                 },
                 {
                     level: 5,
                     route: "nescafe",
-                    clue: "The air here is never truly silent. Thoughts are exchanged faster than time itself, while exhaustion is quietly traded for another hour of life.",
+                    clue: "Its origin rests where feathered creatures dwell,\nYet its essence breaks the slumbering spell.\nNo bed is placed, no night is skipped,\nStill, weary adventurers refuse to sleep.",
                     questionIndex: 7
                 },
                 {
                     level: 6,
                     route: "gymkhana",
-                    clue: "Where the campus gathers to move, perform, and compete, a quieter passage stretches toward lives already settled. Seek not the destination, but the road that leads beside it.",
+                    clue: "Here, experience cannot be stored in bottles, strength cannot be borrowed from potions, and victory cannot be crafted. Everything must be earned.",
                     questionIndex: 9
                 },
                 {
                     level: 7,
                     route: "oat",
-                    clue: "Not all chambers were built to contain people. Some were built to contain voices, performances, and worlds that exist only for a moment.",
+                    clue: "Not all worlds are built from blocks. Some are woven from voices, melodies, and stories that exist only until the final applause.",
                     questionIndex: 12
                 },
                 {
@@ -1503,43 +1503,43 @@ export const TECH_HUNT_SEED_DATA = [
                 {
                     level: 1,
                     route: "aeroplane",
-                    clue: "Once entrusted to outrun the horizon, it now watches journeys it can no longer join. Seek the relic that remembers motion.",
+                    clue: "Beyond the limits of the Overworld,\nWhere even Elytra would envy its wings,\nLies a creation destined for the skies,\nYet imprisoned by the very ground beneath.",
                     questionIndex: 1
                 },
                 {
                     level: 2,
                     route: "gymkhana",
-                    clue: "Where the campus gathers to move, perform, and compete, a quieter passage stretches toward lives already settled. Seek not the destination, but the road that leads beside it.",
+                    clue: "Here, experience cannot be stored in bottles, strength cannot be borrowed from potions, and victory cannot be crafted. Everything must be earned.",
                     questionIndex: 4
                 },
                 {
                     level: 3,
                     route: "asima",
-                    clue: "The First Seal hides where questions outnumber answers. Beneath bright panels and ordered rows, wisdom is spoken, forgotten, and reborn each hour.",
+                    clue: "As darkness settles across the Overworld,\nShelter awaits those who walk in Alex's footsteps.\nIn a sanctuary named after a master of molecules,\nMysteries linger beyond its walls.\nAnother discovery awaits those who read beginnings.",
                     questionIndex: 10
                 },
                 {
                     level: 4,
                     route: "phoenix-graffiti",
-                    clue: "Not every phoenix rises to the sky. Some remain trapped within walls.",
+                    clue: "Before the realm was frozen, it rose from ashes. Though a new world has emerged, the emblem of its former glory remains untouched, its wings forever etched into the Overworld.",
                     questionIndex: 3
                 },
                 {
                     level: 5,
                     route: "admin-block",
-                    clue: "You have followed echoes, symbols, and forgotten routes. Now seek the structure that governs them all.",
+                    clue: "Every world has its players, but not every player governs the world. Seek the place where rules are established, permissions are granted, and the realm is kept in order.",
                     questionIndex: 8
                 },
                 {
                     level: 6,
                     route: "nescafe",
-                    clue: "The air here is never truly silent. Thoughts are exchanged faster than time itself, while exhaustion is quietly traded for another hour of life.",
+                    clue: "Its origin rests where feathered creatures dwell,\nYet its essence breaks the slumbering spell.\nNo bed is placed, no night is skipped,\nStill, weary adventurers refuse to sleep.",
                     questionIndex: 12
                 },
                 {
                     level: 7,
                     route: "oat",
-                    clue: "Not all chambers were built to contain people. Some were built to contain voices, performances, and worlds that exist only for a moment.",
+                    clue: "Not all worlds are built from blocks. Some are woven from voices, melodies, and stories that exist only until the final applause.",
                     questionIndex: 7
                 },
                 {
@@ -1571,43 +1571,43 @@ export const TECH_HUNT_SEED_DATA = [
                 {
                     level: 1,
                     route: "aeroplane",
-                    clue: "Once entrusted to outrun the horizon, it now watches journeys it can no longer join. Seek the relic that remembers motion.",
+                    clue: "Beyond the limits of the Overworld,\nWhere even Elytra would envy its wings,\nLies a creation destined for the skies,\nYet imprisoned by the very ground beneath.",
                     questionIndex: 6
                 },
                 {
                     level: 2,
                     route: "phoenix-graffiti",
-                    clue: "Not every phoenix rises to the sky. Some remain trapped within walls.",
+                    clue: "Before the realm was frozen, it rose from ashes. Though a new world has emerged, the emblem of its former glory remains untouched, its wings forever etched into the Overworld.",
                     questionIndex: 14
                 },
                 {
                     level: 3,
                     route: "oat",
-                    clue: "Not all chambers were built to contain people. Some were built to contain voices, performances, and worlds that exist only for a moment.",
+                    clue: "Not all worlds are built from blocks. Some are woven from voices, melodies, and stories that exist only until the final applause.",
                     questionIndex: 5
                 },
                 {
                     level: 4,
                     route: "gymkhana",
-                    clue: "Where the campus gathers to move, perform, and compete, a quieter passage stretches toward lives already settled. Seek not the destination, but the road that leads beside it.",
+                    clue: "Here, experience cannot be stored in bottles, strength cannot be borrowed from potions, and victory cannot be crafted. Everything must be earned.",
                     questionIndex: 11
                 },
                 {
                     level: 5,
                     route: "nescafe",
-                    clue: "The air here is never truly silent. Thoughts are exchanged faster than time itself, while exhaustion is quietly traded for another hour of life.",
+                    clue: "Its origin rests where feathered creatures dwell,\nYet its essence breaks the slumbering spell.\nNo bed is placed, no night is skipped,\nStill, weary adventurers refuse to sleep.",
                     questionIndex: 3
                 },
                 {
                     level: 6,
                     route: "admin-block",
-                    clue: "You have followed echoes, symbols, and forgotten routes. Now seek the structure that governs them all.",
+                    clue: "Every world has its players, but not every player governs the world. Seek the place where rules are established, permissions are granted, and the realm is kept in order.",
                     questionIndex: 2
                 },
                 {
                     level: 7,
                     route: "asima",
-                    clue: "The First Seal hides where questions outnumber answers. Beneath bright panels and ordered rows, wisdom is spoken, forgotten, and reborn each hour.",
+                    clue: "As darkness settles across the Overworld,\nShelter awaits those who walk in Alex's footsteps.\nIn a sanctuary named after a master of molecules,\nMysteries linger beyond its walls.\nAnother discovery awaits those who read beginnings.",
                     questionIndex: 15
                 },
                 {
@@ -1639,43 +1639,43 @@ export const TECH_HUNT_SEED_DATA = [
                 {
                     level: 1,
                     route: "aeroplane",
-                    clue: "Once entrusted to outrun the horizon, it now watches journeys it can no longer join. Seek the relic that remembers motion.",
+                    clue: "Beyond the limits of the Overworld,\nWhere even Elytra would envy its wings,\nLies a creation destined for the skies,\nYet imprisoned by the very ground beneath.",
                     questionIndex: 13
                 },
                 {
                     level: 2,
                     route: "nescafe",
-                    clue: "The air here is never truly silent. Thoughts are exchanged faster than time itself, while exhaustion is quietly traded for another hour of life.",
+                    clue: "Its origin rests where feathered creatures dwell,\nYet its essence breaks the slumbering spell.\nNo bed is placed, no night is skipped,\nStill, weary adventurers refuse to sleep.",
                     questionIndex: 9
                 },
                 {
                     level: 3,
                     route: "phoenix-graffiti",
-                    clue: "Not every phoenix rises to the sky. Some remain trapped within walls.",
+                    clue: "Before the realm was frozen, it rose from ashes. Though a new world has emerged, the emblem of its former glory remains untouched, its wings forever etched into the Overworld.",
                     questionIndex: 5
                 },
                 {
                     level: 4,
                     route: "gymkhana",
-                    clue: "Where the campus gathers to move, perform, and compete, a quieter passage stretches toward lives already settled. Seek not the destination, but the road that leads beside it.",
+                    clue: "Here, experience cannot be stored in bottles, strength cannot be borrowed from potions, and victory cannot be crafted. Everything must be earned.",
                     questionIndex: 15
                 },
                 {
                     level: 5,
                     route: "asima",
-                    clue: "The First Seal hides where questions outnumber answers. Beneath bright panels and ordered rows, wisdom is spoken, forgotten, and reborn each hour.",
+                    clue: "As darkness settles across the Overworld,\nShelter awaits those who walk in Alex's footsteps.\nIn a sanctuary named after a master of molecules,\nMysteries linger beyond its walls.\nAnother discovery awaits those who read beginnings.",
                     questionIndex: 11
                 },
                 {
                     level: 6,
                     route: "admin-block",
-                    clue: "You have followed echoes, symbols, and forgotten routes. Now seek the structure that governs them all.",
+                    clue: "Every world has its players, but not every player governs the world. Seek the place where rules are established, permissions are granted, and the realm is kept in order.",
                     questionIndex: 6
                 },
                 {
                     level: 7,
                     route: "oat",
-                    clue: "Not all chambers were built to contain people. Some were built to contain voices, performances, and worlds that exist only for a moment.",
+                    clue: "Not all worlds are built from blocks. Some are woven from voices, melodies, and stories that exist only until the final applause.",
                     questionIndex: 8
                 },
                 {
@@ -1707,43 +1707,43 @@ export const TECH_HUNT_SEED_DATA = [
                 {
                     level: 1,
                     route: "aeroplane",
-                    clue: "Once entrusted to outrun the horizon, it now watches journeys it can no longer join. Seek the relic that remembers motion.",
+                    clue: "Beyond the limits of the Overworld,\nWhere even Elytra would envy its wings,\nLies a creation destined for the skies,\nYet imprisoned by the very ground beneath.",
                     questionIndex: 4
                 },
                 {
                     level: 2,
                     route: "nescafe",
-                    clue: "The air here is never truly silent. Thoughts are exchanged faster than time itself, while exhaustion is quietly traded for another hour of life.",
+                    clue: "Its origin rests where feathered creatures dwell,\nYet its essence breaks the slumbering spell.\nNo bed is placed, no night is skipped,\nStill, weary adventurers refuse to sleep.",
                     questionIndex: 1
                 },
                 {
                     level: 3,
                     route: "oat",
-                    clue: "Not all chambers were built to contain people. Some were built to contain voices, performances, and worlds that exist only for a moment.",
+                    clue: "Not all worlds are built from blocks. Some are woven from voices, melodies, and stories that exist only until the final applause.",
                     questionIndex: 14
                 },
                 {
                     level: 4,
                     route: "phoenix-graffiti",
-                    clue: "Not every phoenix rises to the sky. Some remain trapped within walls.",
+                    clue: "Before the realm was frozen, it rose from ashes. Though a new world has emerged, the emblem of its former glory remains untouched, its wings forever etched into the Overworld.",
                     questionIndex: 7
                 },
                 {
                     level: 5,
                     route: "admin-block",
-                    clue: "You have followed echoes, symbols, and forgotten routes. Now seek the structure that governs them all.",
+                    clue: "Every world has its players, but not every player governs the world. Seek the place where rules are established, permissions are granted, and the realm is kept in order.",
                     questionIndex: 12
                 },
                 {
                     level: 6,
                     route: "gymkhana",
-                    clue: "Where the campus gathers to move, perform, and compete, a quieter passage stretches toward lives already settled. Seek not the destination, but the road that leads beside it.",
+                    clue: "Here, experience cannot be stored in bottles, strength cannot be borrowed from potions, and victory cannot be crafted. Everything must be earned.",
                     questionIndex: 5
                 },
                 {
                     level: 7,
                     route: "asima",
-                    clue: "The First Seal hides where questions outnumber answers. Beneath bright panels and ordered rows, wisdom is spoken, forgotten, and reborn each hour.",
+                    clue: "As darkness settles across the Overworld,\nShelter awaits those who walk in Alex's footsteps.\nIn a sanctuary named after a master of molecules,\nMysteries linger beyond its walls.\nAnother discovery awaits those who read beginnings.",
                     questionIndex: 13
                 },
                 {
@@ -1775,43 +1775,43 @@ export const TECH_HUNT_SEED_DATA = [
                 {
                     level: 1,
                     route: "aeroplane",
-                    clue: "Once entrusted to outrun the horizon, it now watches journeys it can no longer join. Seek the relic that remembers motion.",
+                    clue: "Beyond the limits of the Overworld,\nWhere even Elytra would envy its wings,\nLies a creation destined for the skies,\nYet imprisoned by the very ground beneath.",
                     questionIndex: 9
                 },
                 {
                     level: 2,
                     route: "phoenix-graffiti",
-                    clue: "Not every phoenix rises to the sky. Some remain trapped within walls.",
+                    clue: "Before the realm was frozen, it rose from ashes. Though a new world has emerged, the emblem of its former glory remains untouched, its wings forever etched into the Overworld.",
                     questionIndex: 2
                 },
                 {
                     level: 3,
                     route: "oat",
-                    clue: "Not all chambers were built to contain people. Some were built to contain voices, performances, and worlds that exist only for a moment.",
+                    clue: "Not all worlds are built from blocks. Some are woven from voices, melodies, and stories that exist only until the final applause.",
                     questionIndex: 3
                 },
                 {
                     level: 4,
                     route: "asima",
-                    clue: "The First Seal hides where questions outnumber answers. Beneath bright panels and ordered rows, wisdom is spoken, forgotten, and reborn each hour.",
+                    clue: "As darkness settles across the Overworld,\nShelter awaits those who walk in Alex's footsteps.\nIn a sanctuary named after a master of molecules,\nMysteries linger beyond its walls.\nAnother discovery awaits those who read beginnings.",
                     questionIndex: 1
                 },
                 {
                     level: 5,
                     route: "admin-block",
-                    clue: "You have followed echoes, symbols, and forgotten routes. Now seek the structure that governs them all.",
+                    clue: "Every world has its players, but not every player governs the world. Seek the place where rules are established, permissions are granted, and the realm is kept in order.",
                     questionIndex: 10
                 },
                 {
                     level: 6,
                     route: "nescafe",
-                    clue: "The air here is never truly silent. Thoughts are exchanged faster than time itself, while exhaustion is quietly traded for another hour of life.",
+                    clue: "Its origin rests where feathered creatures dwell,\nYet its essence breaks the slumbering spell.\nNo bed is placed, no night is skipped,\nStill, weary adventurers refuse to sleep.",
                     questionIndex: 8
                 },
                 {
                     level: 7,
                     route: "gymkhana",
-                    clue: "Where the campus gathers to move, perform, and compete, a quieter passage stretches toward lives already settled. Seek not the destination, but the road that leads beside it.",
+                    clue: "Here, experience cannot be stored in bottles, strength cannot be borrowed from potions, and victory cannot be crafted. Everything must be earned.",
                     questionIndex: 14
                 },
                 {
@@ -1843,43 +1843,43 @@ export const TECH_HUNT_SEED_DATA = [
                 {
                     level: 1,
                     route: "aeroplane",
-                    clue: "Once entrusted to outrun the horizon, it now watches journeys it can no longer join. Seek the relic that remembers motion.",
+                    clue: "Beyond the limits of the Overworld,\nWhere even Elytra would envy its wings,\nLies a creation destined for the skies,\nYet imprisoned by the very ground beneath.",
                     questionIndex: 15
                 },
                 {
                     level: 2,
                     route: "nescafe",
-                    clue: "The air here is never truly silent. Thoughts are exchanged faster than time itself, while exhaustion is quietly traded for another hour of life.",
+                    clue: "Its origin rests where feathered creatures dwell,\nYet its essence breaks the slumbering spell.\nNo bed is placed, no night is skipped,\nStill, weary adventurers refuse to sleep.",
                     questionIndex: 1
                 },
                 {
                     level: 3,
                     route: "gymkhana",
-                    clue: "Where the campus gathers to move, perform, and compete, a quieter passage stretches toward lives already settled. Seek not the destination, but the road that leads beside it.",
+                    clue: "Here, experience cannot be stored in bottles, strength cannot be borrowed from potions, and victory cannot be crafted. Everything must be earned.",
                     questionIndex: 5
                 },
                 {
                     level: 4,
                     route: "asima",
-                    clue: "The First Seal hides where questions outnumber answers. Beneath bright panels and ordered rows, wisdom is spoken, forgotten, and reborn each hour.",
+                    clue: "As darkness settles across the Overworld,\nShelter awaits those who walk in Alex's footsteps.\nIn a sanctuary named after a master of molecules,\nMysteries linger beyond its walls.\nAnother discovery awaits those who read beginnings.",
                     questionIndex: 12
                 },
                 {
                     level: 5,
                     route: "oat",
-                    clue: "Not all chambers were built to contain people. Some were built to contain voices, performances, and worlds that exist only for a moment.",
+                    clue: "Not all worlds are built from blocks. Some are woven from voices, melodies, and stories that exist only until the final applause.",
                     questionIndex: 13
                 },
                 {
                     level: 6,
                     route: "phoenix-graffiti",
-                    clue: "Not every phoenix rises to the sky. Some remain trapped within walls.",
+                    clue: "Before the realm was frozen, it rose from ashes. Though a new world has emerged, the emblem of its former glory remains untouched, its wings forever etched into the Overworld.",
                     questionIndex: 14
                 },
                 {
                     level: 7,
                     route: "admin-block",
-                    clue: "You have followed echoes, symbols, and forgotten routes. Now seek the structure that governs them all.",
+                    clue: "Every world has its players, but not every player governs the world. Seek the place where rules are established, permissions are granted, and the realm is kept in order.",
                     questionIndex: 4
                 },
                 {
@@ -1915,43 +1915,43 @@ export const TECH_HUNT_SEED_DATA = [
                 {
                     level: 1,
                     route: "aeroplane",
-                    clue: "Once entrusted to outrun the horizon, it now watches journeys it can no longer join. Seek the relic that remembers motion.",
+                    clue: "Beyond the limits of the Overworld,\nWhere even Elytra would envy its wings,\nLies a creation destined for the skies,\nYet imprisoned by the very ground beneath.",
                     questionIndex: 6
                 },
                 {
                     level: 2,
                     route: "asima",
-                    clue: "The First Seal hides where questions outnumber answers. Beneath bright panels and ordered rows, wisdom is spoken, forgotten, and reborn each hour.",
+                    clue: "As darkness settles across the Overworld,\nShelter awaits those who walk in Alex's footsteps.\nIn a sanctuary named after a master of molecules,\nMysteries linger beyond its walls.\nAnother discovery awaits those who read beginnings.",
                     questionIndex: 10
                 },
                 {
                     level: 3,
                     route: "admin-block",
-                    clue: "You have followed echoes, symbols, and forgotten routes. Now seek the structure that governs them all.",
+                    clue: "Every world has its players, but not every player governs the world. Seek the place where rules are established, permissions are granted, and the realm is kept in order.",
                     questionIndex: 12
                 },
                 {
                     level: 4,
                     route: "gymkhana",
-                    clue: "Where the campus gathers to move, perform, and compete, a quieter passage stretches toward lives already settled. Seek not the destination, but the road that leads beside it.",
+                    clue: "Here, experience cannot be stored in bottles, strength cannot be borrowed from potions, and victory cannot be crafted. Everything must be earned.",
                     questionIndex: 8
                 },
                 {
                     level: 5,
                     route: "oat",
-                    clue: "Not all chambers were built to contain people. Some were built to contain voices, performances, and worlds that exist only for a moment.",
+                    clue: "Not all worlds are built from blocks. Some are woven from voices, melodies, and stories that exist only until the final applause.",
                     questionIndex: 9
                 },
                 {
                     level: 6,
                     route: "nescafe",
-                    clue: "The air here is never truly silent. Thoughts are exchanged faster than time itself, while exhaustion is quietly traded for another hour of life.",
+                    clue: "Its origin rests where feathered creatures dwell,\nYet its essence breaks the slumbering spell.\nNo bed is placed, no night is skipped,\nStill, weary adventurers refuse to sleep.",
                     questionIndex: 11
                 },
                 {
                     level: 7,
                     route: "phoenix-graffiti",
-                    clue: "Not every phoenix rises to the sky. Some remain trapped within walls.",
+                    clue: "Before the realm was frozen, it rose from ashes. Though a new world has emerged, the emblem of its former glory remains untouched, its wings forever etched into the Overworld.",
                     questionIndex: 3
                 },
                 {
@@ -1987,43 +1987,43 @@ export const TECH_HUNT_SEED_DATA = [
                 {
                     level: 1,
                     route: "asima",
-                    clue: "The First Seal hides where questions outnumber answers. Beneath bright panels and ordered rows, wisdom is spoken, forgotten, and reborn each hour.",
+                    clue: "As darkness settles across the Overworld,\nShelter awaits those who walk in Alex's footsteps.\nIn a sanctuary named after a master of molecules,\nMysteries linger beyond its walls.\nAnother discovery awaits those who read beginnings.",
                     questionIndex: 7
                 },
                 {
                     level: 2,
                     route: "phoenix-graffiti",
-                    clue: "Not every phoenix rises to the sky. Some remain trapped within walls.",
+                    clue: "Before the realm was frozen, it rose from ashes. Though a new world has emerged, the emblem of its former glory remains untouched, its wings forever etched into the Overworld.",
                     questionIndex: 4
                 },
                 {
                     level: 3,
                     route: "admin-block",
-                    clue: "You have followed echoes, symbols, and forgotten routes. Now seek the structure that governs them all.",
+                    clue: "Every world has its players, but not every player governs the world. Seek the place where rules are established, permissions are granted, and the realm is kept in order.",
                     questionIndex: 13
                 },
                 {
                     level: 4,
                     route: "gymkhana",
-                    clue: "Where the campus gathers to move, perform, and compete, a quieter passage stretches toward lives already settled. Seek not the destination, but the road that leads beside it.",
+                    clue: "Here, experience cannot be stored in bottles, strength cannot be borrowed from potions, and victory cannot be crafted. Everything must be earned.",
                     questionIndex: 9
                 },
                 {
                     level: 5,
                     route: "aeroplane",
-                    clue: "Once entrusted to outrun the horizon, it now watches journeys it can no longer join. Seek the relic that remembers motion.",
+                    clue: "Beyond the limits of the Overworld,\nWhere even Elytra would envy its wings,\nLies a creation destined for the skies,\nYet imprisoned by the very ground beneath.",
                     questionIndex: 2
                 },
                 {
                     level: 6,
                     route: "nescafe",
-                    clue: "The air here is never truly silent. Thoughts are exchanged faster than time itself, while exhaustion is quietly traded for another hour of life.",
+                    clue: "Its origin rests where feathered creatures dwell,\nYet its essence breaks the slumbering spell.\nNo bed is placed, no night is skipped,\nStill, weary adventurers refuse to sleep.",
                     questionIndex: 6
                 },
                 {
                     level: 7,
                     route: "oat",
-                    clue: "Not all chambers were built to contain people. Some were built to contain voices, performances, and worlds that exist only for a moment.",
+                    clue: "Not all worlds are built from blocks. Some are woven from voices, melodies, and stories that exist only until the final applause.",
                     questionIndex: 11
                 },
                 {
@@ -2063,43 +2063,43 @@ export const TECH_HUNT_SEED_DATA = [
                 {
                     level: 1,
                     route: "asima",
-                    clue: "The First Seal hides where questions outnumber answers. Beneath bright panels and ordered rows, wisdom is spoken, forgotten, and reborn each hour.",
+                    clue: "As darkness settles across the Overworld,\nShelter awaits those who walk in Alex's footsteps.\nIn a sanctuary named after a master of molecules,\nMysteries linger beyond its walls.\nAnother discovery awaits those who read beginnings.",
                     questionIndex: 12
                 },
                 {
                     level: 2,
                     route: "phoenix-graffiti",
-                    clue: "Not every phoenix rises to the sky. Some remain trapped within walls.",
+                    clue: "Before the realm was frozen, it rose from ashes. Though a new world has emerged, the emblem of its former glory remains untouched, its wings forever etched into the Overworld.",
                     questionIndex: 15
                 },
                 {
                     level: 3,
                     route: "oat",
-                    clue: "Not all chambers were built to contain people. Some were built to contain voices, performances, and worlds that exist only for a moment.",
+                    clue: "Not all worlds are built from blocks. Some are woven from voices, melodies, and stories that exist only until the final applause.",
                     questionIndex: 2
                 },
                 {
                     level: 4,
                     route: "admin-block",
-                    clue: "You have followed echoes, symbols, and forgotten routes. Now seek the structure that governs them all.",
+                    clue: "Every world has its players, but not every player governs the world. Seek the place where rules are established, permissions are granted, and the realm is kept in order.",
                     questionIndex: 14
                 },
                 {
                     level: 5,
                     route: "aeroplane",
-                    clue: "Once entrusted to outrun the horizon, it now watches journeys it can no longer join. Seek the relic that remembers motion.",
+                    clue: "Beyond the limits of the Overworld,\nWhere even Elytra would envy its wings,\nLies a creation destined for the skies,\nYet imprisoned by the very ground beneath.",
                     questionIndex: 5
                 },
                 {
                     level: 6,
                     route: "nescafe",
-                    clue: "The air here is never truly silent. Thoughts are exchanged faster than time itself, while exhaustion is quietly traded for another hour of life.",
+                    clue: "Its origin rests where feathered creatures dwell,\nYet its essence breaks the slumbering spell.\nNo bed is placed, no night is skipped,\nStill, weary adventurers refuse to sleep.",
                     questionIndex: 7
                 },
                 {
                     level: 7,
                     route: "gymkhana",
-                    clue: "Where the campus gathers to move, perform, and compete, a quieter passage stretches toward lives already settled. Seek not the destination, but the road that leads beside it.",
+                    clue: "Here, experience cannot be stored in bottles, strength cannot be borrowed from potions, and victory cannot be crafted. Everything must be earned.",
                     questionIndex: 3
                 },
                 {
@@ -2135,43 +2135,43 @@ export const TECH_HUNT_SEED_DATA = [
                 {
                     level: 1,
                     route: "asima",
-                    clue: "The First Seal hides where questions outnumber answers. Beneath bright panels and ordered rows, wisdom is spoken, forgotten, and reborn each hour.",
+                    clue: "As darkness settles across the Overworld,\nShelter awaits those who walk in Alex's footsteps.\nIn a sanctuary named after a master of molecules,\nMysteries linger beyond its walls.\nAnother discovery awaits those who read beginnings.",
                     questionIndex: 2
                 },
                 {
                     level: 2,
                     route: "phoenix-graffiti",
-                    clue: "Not every phoenix rises to the sky. Some remain trapped within walls.",
+                    clue: "Before the realm was frozen, it rose from ashes. Though a new world has emerged, the emblem of its former glory remains untouched, its wings forever etched into the Overworld.",
                     questionIndex: 3
                 },
                 {
                     level: 3,
                     route: "gymkhana",
-                    clue: "Where the campus gathers to move, perform, and compete, a quieter passage stretches toward lives already settled. Seek not the destination, but the road that leads beside it.",
+                    clue: "Here, experience cannot be stored in bottles, strength cannot be borrowed from potions, and victory cannot be crafted. Everything must be earned.",
                     questionIndex: 10
                 },
                 {
                     level: 4,
                     route: "admin-block",
-                    clue: "You have followed echoes, symbols, and forgotten routes. Now seek the structure that governs them all.",
+                    clue: "Every world has its players, but not every player governs the world. Seek the place where rules are established, permissions are granted, and the realm is kept in order.",
                     questionIndex: 8
                 },
                 {
                     level: 5,
                     route: "oat",
-                    clue: "Not all chambers were built to contain people. Some were built to contain voices, performances, and worlds that exist only for a moment.",
+                    clue: "Not all worlds are built from blocks. Some are woven from voices, melodies, and stories that exist only until the final applause.",
                     questionIndex: 6
                 },
                 {
                     level: 6,
                     route: "nescafe",
-                    clue: "The air here is never truly silent. Thoughts are exchanged faster than time itself, while exhaustion is quietly traded for another hour of life.",
+                    clue: "Its origin rests where feathered creatures dwell,\nYet its essence breaks the slumbering spell.\nNo bed is placed, no night is skipped,\nStill, weary adventurers refuse to sleep.",
                     questionIndex: 13
                 },
                 {
                     level: 7,
                     route: "aeroplane",
-                    clue: "Once entrusted to outrun the horizon, it now watches journeys it can no longer join. Seek the relic that remembers motion.",
+                    clue: "Beyond the limits of the Overworld,\nWhere even Elytra would envy its wings,\nLies a creation destined for the skies,\nYet imprisoned by the very ground beneath.",
                     questionIndex: 11
                 },
                 {
@@ -2203,43 +2203,43 @@ export const TECH_HUNT_SEED_DATA = [
                 {
                     level: 1,
                     route: "asima",
-                    clue: "The First Seal hides where questions outnumber answers. Beneath bright panels and ordered rows, wisdom is spoken, forgotten, and reborn each hour.",
+                    clue: "As darkness settles across the Overworld,\nShelter awaits those who walk in Alex's footsteps.\nIn a sanctuary named after a master of molecules,\nMysteries linger beyond its walls.\nAnother discovery awaits those who read beginnings.",
                     questionIndex: 14
                 },
                 {
                     level: 2,
                     route: "aeroplane",
-                    clue: "Once entrusted to outrun the horizon, it now watches journeys it can no longer join. Seek the relic that remembers motion.",
+                    clue: "Beyond the limits of the Overworld,\nWhere even Elytra would envy its wings,\nLies a creation destined for the skies,\nYet imprisoned by the very ground beneath.",
                     questionIndex: 1
                 },
                 {
                     level: 3,
                     route: "oat",
-                    clue: "Not all chambers were built to contain people. Some were built to contain voices, performances, and worlds that exist only for a moment.",
+                    clue: "Not all worlds are built from blocks. Some are woven from voices, melodies, and stories that exist only until the final applause.",
                     questionIndex: 4
                 },
                 {
                     level: 4,
                     route: "phoenix-graffiti",
-                    clue: "Not every phoenix rises to the sky. Some remain trapped within walls.",
+                    clue: "Before the realm was frozen, it rose from ashes. Though a new world has emerged, the emblem of its former glory remains untouched, its wings forever etched into the Overworld.",
                     questionIndex: 15
                 },
                 {
                     level: 5,
                     route: "nescafe",
-                    clue: "The air here is never truly silent. Thoughts are exchanged faster than time itself, while exhaustion is quietly traded for another hour of life.",
+                    clue: "Its origin rests where feathered creatures dwell,\nYet its essence breaks the slumbering spell.\nNo bed is placed, no night is skipped,\nStill, weary adventurers refuse to sleep.",
                     questionIndex: 5
                 },
                 {
                     level: 6,
                     route: "gymkhana",
-                    clue: "Where the campus gathers to move, perform, and compete, a quieter passage stretches toward lives already settled. Seek not the destination, but the road that leads beside it.",
+                    clue: "Here, experience cannot be stored in bottles, strength cannot be borrowed from potions, and victory cannot be crafted. Everything must be earned.",
                     questionIndex: 10
                 },
                 {
                     level: 7,
                     route: "admin-block",
-                    clue: "You have followed echoes, symbols, and forgotten routes. Now seek the structure that governs them all.",
+                    clue: "Every world has its players, but not every player governs the world. Seek the place where rules are established, permissions are granted, and the realm is kept in order.",
                     questionIndex: 7
                 },
                 {
@@ -2271,43 +2271,43 @@ export const TECH_HUNT_SEED_DATA = [
                 {
                     level: 1,
                     route: "asima",
-                    clue: "The First Seal hides where questions outnumber answers. Beneath bright panels and ordered rows, wisdom is spoken, forgotten, and reborn each hour.",
+                    clue: "As darkness settles across the Overworld,\nShelter awaits those who walk in Alex's footsteps.\nIn a sanctuary named after a master of molecules,\nMysteries linger beyond its walls.\nAnother discovery awaits those who read beginnings.",
                     questionIndex: 11
                 },
                 {
                     level: 2,
                     route: "oat",
-                    clue: "Not all chambers were built to contain people. Some were built to contain voices, performances, and worlds that exist only for a moment.",
+                    clue: "Not all worlds are built from blocks. Some are woven from voices, melodies, and stories that exist only until the final applause.",
                     questionIndex: 9
                 },
                 {
                     level: 3,
                     route: "nescafe",
-                    clue: "The air here is never truly silent. Thoughts are exchanged faster than time itself, while exhaustion is quietly traded for another hour of life.",
+                    clue: "Its origin rests where feathered creatures dwell,\nYet its essence breaks the slumbering spell.\nNo bed is placed, no night is skipped,\nStill, weary adventurers refuse to sleep.",
                     questionIndex: 1
                 },
                 {
                     level: 4,
                     route: "phoenix-graffiti",
-                    clue: "Not every phoenix rises to the sky. Some remain trapped within walls.",
+                    clue: "Before the realm was frozen, it rose from ashes. Though a new world has emerged, the emblem of its former glory remains untouched, its wings forever etched into the Overworld.",
                     questionIndex: 6
                 },
                 {
                     level: 5,
                     route: "admin-block",
-                    clue: "You have followed echoes, symbols, and forgotten routes. Now seek the structure that governs them all.",
+                    clue: "Every world has its players, but not every player governs the world. Seek the place where rules are established, permissions are granted, and the realm is kept in order.",
                     questionIndex: 15
                 },
                 {
                     level: 6,
                     route: "gymkhana",
-                    clue: "Where the campus gathers to move, perform, and compete, a quieter passage stretches toward lives already settled. Seek not the destination, but the road that leads beside it.",
+                    clue: "Here, experience cannot be stored in bottles, strength cannot be borrowed from potions, and victory cannot be crafted. Everything must be earned.",
                     questionIndex: 10
                 },
                 {
                     level: 7,
                     route: "aeroplane",
-                    clue: "Once entrusted to outrun the horizon, it now watches journeys it can no longer join. Seek the relic that remembers motion.",
+                    clue: "Beyond the limits of the Overworld,\nWhere even Elytra would envy its wings,\nLies a creation destined for the skies,\nYet imprisoned by the very ground beneath.",
                     questionIndex: 5
                 },
                 {
@@ -2343,43 +2343,43 @@ export const TECH_HUNT_SEED_DATA = [
                 {
                     level: 1,
                     route: "asima",
-                    clue: "The First Seal hides where questions outnumber answers. Beneath bright panels and ordered rows, wisdom is spoken, forgotten, and reborn each hour.",
+                    clue: "As darkness settles across the Overworld,\nShelter awaits those who walk in Alex's footsteps.\nIn a sanctuary named after a master of molecules,\nMysteries linger beyond its walls.\nAnother discovery awaits those who read beginnings.",
                     questionIndex: 12
                 },
                 {
                     level: 2,
                     route: "admin-block",
-                    clue: "You have followed echoes, symbols, and forgotten routes. Now seek the structure that governs them all.",
+                    clue: "Every world has its players, but not every player governs the world. Seek the place where rules are established, permissions are granted, and the realm is kept in order.",
                     questionIndex: 9
                 },
                 {
                     level: 3,
                     route: "oat",
-                    clue: "Not all chambers were built to contain people. Some were built to contain voices, performances, and worlds that exist only for a moment.",
+                    clue: "Not all worlds are built from blocks. Some are woven from voices, melodies, and stories that exist only until the final applause.",
                     questionIndex: 3
                 },
                 {
                     level: 4,
                     route: "gymkhana",
-                    clue: "Where the campus gathers to move, perform, and compete, a quieter passage stretches toward lives already settled. Seek not the destination, but the road that leads beside it.",
+                    clue: "Here, experience cannot be stored in bottles, strength cannot be borrowed from potions, and victory cannot be crafted. Everything must be earned.",
                     questionIndex: 2
                 },
                 {
                     level: 5,
                     route: "phoenix-graffiti",
-                    clue: "Not every phoenix rises to the sky. Some remain trapped within walls.",
+                    clue: "Before the realm was frozen, it rose from ashes. Though a new world has emerged, the emblem of its former glory remains untouched, its wings forever etched into the Overworld.",
                     questionIndex: 7
                 },
                 {
                     level: 6,
                     route: "aeroplane",
-                    clue: "Once entrusted to outrun the horizon, it now watches journeys it can no longer join. Seek the relic that remembers motion.",
+                    clue: "Beyond the limits of the Overworld,\nWhere even Elytra would envy its wings,\nLies a creation destined for the skies,\nYet imprisoned by the very ground beneath.",
                     questionIndex: 8
                 },
                 {
                     level: 7,
                     route: "nescafe",
-                    clue: "The air here is never truly silent. Thoughts are exchanged faster than time itself, while exhaustion is quietly traded for another hour of life.",
+                    clue: "Its origin rests where feathered creatures dwell,\nYet its essence breaks the slumbering spell.\nNo bed is placed, no night is skipped,\nStill, weary adventurers refuse to sleep.",
                     questionIndex: 4
                 },
                 {
@@ -2411,43 +2411,43 @@ export const TECH_HUNT_SEED_DATA = [
                 {
                     level: 1,
                     route: "asima",
-                    clue: "The First Seal hides where questions outnumber answers. Beneath bright panels and ordered rows, wisdom is spoken, forgotten, and reborn each hour.",
+                    clue: "As darkness settles across the Overworld,\nShelter awaits those who walk in Alex's footsteps.\nIn a sanctuary named after a master of molecules,\nMysteries linger beyond its walls.\nAnother discovery awaits those who read beginnings.",
                     questionIndex: 15
                 },
                 {
                     level: 2,
                     route: "nescafe",
-                    clue: "The air here is never truly silent. Thoughts are exchanged faster than time itself, while exhaustion is quietly traded for another hour of life.",
+                    clue: "Its origin rests where feathered creatures dwell,\nYet its essence breaks the slumbering spell.\nNo bed is placed, no night is skipped,\nStill, weary adventurers refuse to sleep.",
                     questionIndex: 12
                 },
                 {
                     level: 3,
                     route: "gymkhana",
-                    clue: "Where the campus gathers to move, perform, and compete, a quieter passage stretches toward lives already settled. Seek not the destination, but the road that leads beside it.",
+                    clue: "Here, experience cannot be stored in bottles, strength cannot be borrowed from potions, and victory cannot be crafted. Everything must be earned.",
                     questionIndex: 2
                 },
                 {
                     level: 4,
                     route: "phoenix-graffiti",
-                    clue: "Not every phoenix rises to the sky. Some remain trapped within walls.",
+                    clue: "Before the realm was frozen, it rose from ashes. Though a new world has emerged, the emblem of its former glory remains untouched, its wings forever etched into the Overworld.",
                     questionIndex: 1
                 },
                 {
                     level: 5,
                     route: "admin-block",
-                    clue: "You have followed echoes, symbols, and forgotten routes. Now seek the structure that governs them all.",
+                    clue: "Every world has its players, but not every player governs the world. Seek the place where rules are established, permissions are granted, and the realm is kept in order.",
                     questionIndex: 11
                 },
                 {
                     level: 6,
                     route: "aeroplane",
-                    clue: "Once entrusted to outrun the horizon, it now watches journeys it can no longer join. Seek the relic that remembers motion.",
+                    clue: "Beyond the limits of the Overworld,\nWhere even Elytra would envy its wings,\nLies a creation destined for the skies,\nYet imprisoned by the very ground beneath.",
                     questionIndex: 4
                 },
                 {
                     level: 7,
                     route: "oat",
-                    clue: "Not all chambers were built to contain people. Some were built to contain voices, performances, and worlds that exist only for a moment.",
+                    clue: "Not all worlds are built from blocks. Some are woven from voices, melodies, and stories that exist only until the final applause.",
                     questionIndex: 10
                 },
                 {
@@ -2483,43 +2483,43 @@ export const TECH_HUNT_SEED_DATA = [
                 {
                     level: 1,
                     route: "asima",
-                    clue: "The First Seal hides where questions outnumber answers. Beneath bright panels and ordered rows, wisdom is spoken, forgotten, and reborn each hour.",
+                    clue: "As darkness settles across the Overworld,\nShelter awaits those who walk in Alex's footsteps.\nIn a sanctuary named after a master of molecules,\nMysteries linger beyond its walls.\nAnother discovery awaits those who read beginnings.",
                     questionIndex: 14
                 },
                 {
                     level: 2,
                     route: "gymkhana",
-                    clue: "Where the campus gathers to move, perform, and compete, a quieter passage stretches toward lives already settled. Seek not the destination, but the road that leads beside it.",
+                    clue: "Here, experience cannot be stored in bottles, strength cannot be borrowed from potions, and victory cannot be crafted. Everything must be earned.",
                     questionIndex: 13
                 },
                 {
                     level: 3,
                     route: "oat",
-                    clue: "Not all chambers were built to contain people. Some were built to contain voices, performances, and worlds that exist only for a moment.",
+                    clue: "Not all worlds are built from blocks. Some are woven from voices, melodies, and stories that exist only until the final applause.",
                     questionIndex: 8
                 },
                 {
                     level: 4,
                     route: "aeroplane",
-                    clue: "Once entrusted to outrun the horizon, it now watches journeys it can no longer join. Seek the relic that remembers motion.",
+                    clue: "Beyond the limits of the Overworld,\nWhere even Elytra would envy its wings,\nLies a creation destined for the skies,\nYet imprisoned by the very ground beneath.",
                     questionIndex: 10
                 },
                 {
                     level: 5,
                     route: "admin-block",
-                    clue: "You have followed echoes, symbols, and forgotten routes. Now seek the structure that governs them all.",
+                    clue: "Every world has its players, but not every player governs the world. Seek the place where rules are established, permissions are granted, and the realm is kept in order.",
                     questionIndex: 3
                 },
                 {
                     level: 6,
                     route: "phoenix-graffiti",
-                    clue: "Not every phoenix rises to the sky. Some remain trapped within walls.",
+                    clue: "Before the realm was frozen, it rose from ashes. Though a new world has emerged, the emblem of its former glory remains untouched, its wings forever etched into the Overworld.",
                     questionIndex: 15
                 },
                 {
                     level: 7,
                     route: "nescafe",
-                    clue: "The air here is never truly silent. Thoughts are exchanged faster than time itself, while exhaustion is quietly traded for another hour of life.",
+                    clue: "Its origin rests where feathered creatures dwell,\nYet its essence breaks the slumbering spell.\nNo bed is placed, no night is skipped,\nStill, weary adventurers refuse to sleep.",
                     questionIndex: 6
                 },
                 {
@@ -2551,43 +2551,43 @@ export const TECH_HUNT_SEED_DATA = [
                 {
                     level: 1,
                     route: "asima",
-                    clue: "The First Seal hides where questions outnumber answers. Beneath bright panels and ordered rows, wisdom is spoken, forgotten, and reborn each hour.",
+                    clue: "As darkness settles across the Overworld,\nShelter awaits those who walk in Alex's footsteps.\nIn a sanctuary named after a master of molecules,\nMysteries linger beyond its walls.\nAnother discovery awaits those who read beginnings.",
                     questionIndex: 3
                 },
                 {
                     level: 2,
                     route: "admin-block",
-                    clue: "You have followed echoes, symbols, and forgotten routes. Now seek the structure that governs them all.",
+                    clue: "Every world has its players, but not every player governs the world. Seek the place where rules are established, permissions are granted, and the realm is kept in order.",
                     questionIndex: 11
                 },
                 {
                     level: 3,
                     route: "oat",
-                    clue: "Not all chambers were built to contain people. Some were built to contain voices, performances, and worlds that exist only for a moment.",
+                    clue: "Not all worlds are built from blocks. Some are woven from voices, melodies, and stories that exist only until the final applause.",
                     questionIndex: 6
                 },
                 {
                     level: 4,
                     route: "nescafe",
-                    clue: "The air here is never truly silent. Thoughts are exchanged faster than time itself, while exhaustion is quietly traded for another hour of life.",
+                    clue: "Its origin rests where feathered creatures dwell,\nYet its essence breaks the slumbering spell.\nNo bed is placed, no night is skipped,\nStill, weary adventurers refuse to sleep.",
                     questionIndex: 4
                 },
                 {
                     level: 5,
                     route: "gymkhana",
-                    clue: "Where the campus gathers to move, perform, and compete, a quieter passage stretches toward lives already settled. Seek not the destination, but the road that leads beside it.",
+                    clue: "Here, experience cannot be stored in bottles, strength cannot be borrowed from potions, and victory cannot be crafted. Everything must be earned.",
                     questionIndex: 13
                 },
                 {
                     level: 6,
                     route: "aeroplane",
-                    clue: "Once entrusted to outrun the horizon, it now watches journeys it can no longer join. Seek the relic that remembers motion.",
+                    clue: "Beyond the limits of the Overworld,\nWhere even Elytra would envy its wings,\nLies a creation destined for the skies,\nYet imprisoned by the very ground beneath.",
                     questionIndex: 12
                 },
                 {
                     level: 7,
                     route: "phoenix-graffiti",
-                    clue: "Not every phoenix rises to the sky. Some remain trapped within walls.",
+                    clue: "Before the realm was frozen, it rose from ashes. Though a new world has emerged, the emblem of its former glory remains untouched, its wings forever etched into the Overworld.",
                     questionIndex: 1
                 },
                 {
@@ -2623,43 +2623,43 @@ export const TECH_HUNT_SEED_DATA = [
                 {
                     level: 1,
                     route: "asima",
-                    clue: "The First Seal hides where questions outnumber answers. Beneath bright panels and ordered rows, wisdom is spoken, forgotten, and reborn each hour.",
+                    clue: "As darkness settles across the Overworld,\nShelter awaits those who walk in Alex's footsteps.\nIn a sanctuary named after a master of molecules,\nMysteries linger beyond its walls.\nAnother discovery awaits those who read beginnings.",
                     questionIndex: 1
                 },
                 {
                     level: 2,
                     route: "oat",
-                    clue: "Not all chambers were built to contain people. Some were built to contain voices, performances, and worlds that exist only for a moment.",
+                    clue: "Not all worlds are built from blocks. Some are woven from voices, melodies, and stories that exist only until the final applause.",
                     questionIndex: 5
                 },
                 {
                     level: 3,
                     route: "nescafe",
-                    clue: "The air here is never truly silent. Thoughts are exchanged faster than time itself, while exhaustion is quietly traded for another hour of life.",
+                    clue: "Its origin rests where feathered creatures dwell,\nYet its essence breaks the slumbering spell.\nNo bed is placed, no night is skipped,\nStill, weary adventurers refuse to sleep.",
                     questionIndex: 10
                 },
                 {
                     level: 4,
                     route: "gymkhana",
-                    clue: "Where the campus gathers to move, perform, and compete, a quieter passage stretches toward lives already settled. Seek not the destination, but the road that leads beside it.",
+                    clue: "Here, experience cannot be stored in bottles, strength cannot be borrowed from potions, and victory cannot be crafted. Everything must be earned.",
                     questionIndex: 7
                 },
                 {
                     level: 5,
                     route: "admin-block",
-                    clue: "You have followed echoes, symbols, and forgotten routes. Now seek the structure that governs them all.",
+                    clue: "Every world has its players, but not every player governs the world. Seek the place where rules are established, permissions are granted, and the realm is kept in order.",
                     questionIndex: 15
                 },
                 {
                     level: 6,
                     route: "aeroplane",
-                    clue: "Once entrusted to outrun the horizon, it now watches journeys it can no longer join. Seek the relic that remembers motion.",
+                    clue: "Beyond the limits of the Overworld,\nWhere even Elytra would envy its wings,\nLies a creation destined for the skies,\nYet imprisoned by the very ground beneath.",
                     questionIndex: 9
                 },
                 {
                     level: 7,
                     route: "phoenix-graffiti",
-                    clue: "Not every phoenix rises to the sky. Some remain trapped within walls.",
+                    clue: "Before the realm was frozen, it rose from ashes. Though a new world has emerged, the emblem of its former glory remains untouched, its wings forever etched into the Overworld.",
                     questionIndex: 14
                 },
                 {
@@ -2695,43 +2695,43 @@ export const TECH_HUNT_SEED_DATA = [
                 {
                     level: 1,
                     route: "asima",
-                    clue: "The First Seal hides where questions outnumber answers. Beneath bright panels and ordered rows, wisdom is spoken, forgotten, and reborn each hour.",
+                    clue: "As darkness settles across the Overworld,\nShelter awaits those who walk in Alex's footsteps.\nIn a sanctuary named after a master of molecules,\nMysteries linger beyond its walls.\nAnother discovery awaits those who read beginnings.",
                     questionIndex: 2
                 },
                 {
                     level: 2,
                     route: "gymkhana",
-                    clue: "Where the campus gathers to move, perform, and compete, a quieter passage stretches toward lives already settled. Seek not the destination, but the road that leads beside it.",
+                    clue: "Here, experience cannot be stored in bottles, strength cannot be borrowed from potions, and victory cannot be crafted. Everything must be earned.",
                     questionIndex: 8
                 },
                 {
                     level: 3,
                     route: "aeroplane",
-                    clue: "Once entrusted to outrun the horizon, it now watches journeys it can no longer join. Seek the relic that remembers motion.",
+                    clue: "Beyond the limits of the Overworld,\nWhere even Elytra would envy its wings,\nLies a creation destined for the skies,\nYet imprisoned by the very ground beneath.",
                     questionIndex: 12
                 },
                 {
                     level: 4,
                     route: "phoenix-graffiti",
-                    clue: "Not every phoenix rises to the sky. Some remain trapped within walls.",
+                    clue: "Before the realm was frozen, it rose from ashes. Though a new world has emerged, the emblem of its former glory remains untouched, its wings forever etched into the Overworld.",
                     questionIndex: 3
                 },
                 {
                     level: 5,
                     route: "nescafe",
-                    clue: "The air here is never truly silent. Thoughts are exchanged faster than time itself, while exhaustion is quietly traded for another hour of life.",
+                    clue: "Its origin rests where feathered creatures dwell,\nYet its essence breaks the slumbering spell.\nNo bed is placed, no night is skipped,\nStill, weary adventurers refuse to sleep.",
                     questionIndex: 9
                 },
                 {
                     level: 6,
                     route: "admin-block",
-                    clue: "You have followed echoes, symbols, and forgotten routes. Now seek the structure that governs them all.",
+                    clue: "Every world has its players, but not every player governs the world. Seek the place where rules are established, permissions are granted, and the realm is kept in order.",
                     questionIndex: 4
                 },
                 {
                     level: 7,
                     route: "oat",
-                    clue: "Not all chambers were built to contain people. Some were built to contain voices, performances, and worlds that exist only for a moment.",
+                    clue: "Not all worlds are built from blocks. Some are woven from voices, melodies, and stories that exist only until the final applause.",
                     questionIndex: 13
                 },
                 {
@@ -2771,43 +2771,43 @@ export const TECH_HUNT_SEED_DATA = [
                 {
                     level: 1,
                     route: "asima",
-                    clue: "The First Seal hides where questions outnumber answers. Beneath bright panels and ordered rows, wisdom is spoken, forgotten, and reborn each hour.",
+                    clue: "As darkness settles across the Overworld,\nShelter awaits those who walk in Alex's footsteps.\nIn a sanctuary named after a master of molecules,\nMysteries linger beyond its walls.\nAnother discovery awaits those who read beginnings.",
                     questionIndex: 9
                 },
                 {
                     level: 2,
                     route: "gymkhana",
-                    clue: "Where the campus gathers to move, perform, and compete, a quieter passage stretches toward lives already settled. Seek not the destination, but the road that leads beside it.",
+                    clue: "Here, experience cannot be stored in bottles, strength cannot be borrowed from potions, and victory cannot be crafted. Everything must be earned.",
                     questionIndex: 7
                 },
                 {
                     level: 3,
                     route: "phoenix-graffiti",
-                    clue: "Not every phoenix rises to the sky. Some remain trapped within walls.",
+                    clue: "Before the realm was frozen, it rose from ashes. Though a new world has emerged, the emblem of its former glory remains untouched, its wings forever etched into the Overworld.",
                     questionIndex: 11
                 },
                 {
                     level: 4,
                     route: "admin-block",
-                    clue: "You have followed echoes, symbols, and forgotten routes. Now seek the structure that governs them all.",
+                    clue: "Every world has its players, but not every player governs the world. Seek the place where rules are established, permissions are granted, and the realm is kept in order.",
                     questionIndex: 6
                 },
                 {
                     level: 5,
                     route: "aeroplane",
-                    clue: "Once entrusted to outrun the horizon, it now watches journeys it can no longer join. Seek the relic that remembers motion.",
+                    clue: "Beyond the limits of the Overworld,\nWhere even Elytra would envy its wings,\nLies a creation destined for the skies,\nYet imprisoned by the very ground beneath.",
                     questionIndex: 14
                 },
                 {
                     level: 6,
                     route: "oat",
-                    clue: "Not all chambers were built to contain people. Some were built to contain voices, performances, and worlds that exist only for a moment.",
+                    clue: "Not all worlds are built from blocks. Some are woven from voices, melodies, and stories that exist only until the final applause.",
                     questionIndex: 1
                 },
                 {
                     level: 7,
                     route: "nescafe",
-                    clue: "The air here is never truly silent. Thoughts are exchanged faster than time itself, while exhaustion is quietly traded for another hour of life.",
+                    clue: "Its origin rests where feathered creatures dwell,\nYet its essence breaks the slumbering spell.\nNo bed is placed, no night is skipped,\nStill, weary adventurers refuse to sleep.",
                     questionIndex: 5
                 },
                 {
@@ -2843,43 +2843,43 @@ export const TECH_HUNT_SEED_DATA = [
                 {
                     level: 1,
                     route: "asima",
-                    clue: "The First Seal hides where questions outnumber answers. Beneath bright panels and ordered rows, wisdom is spoken, forgotten, and reborn each hour.",
+                    clue: "As darkness settles across the Overworld,\nShelter awaits those who walk in Alex's footsteps.\nIn a sanctuary named after a master of molecules,\nMysteries linger beyond its walls.\nAnother discovery awaits those who read beginnings.",
                     questionIndex: 4
                 },
                 {
                     level: 2,
                     route: "gymkhana",
-                    clue: "Where the campus gathers to move, perform, and compete, a quieter passage stretches toward lives already settled. Seek not the destination, but the road that leads beside it.",
+                    clue: "Here, experience cannot be stored in bottles, strength cannot be borrowed from potions, and victory cannot be crafted. Everything must be earned.",
                     questionIndex: 10
                 },
                 {
                     level: 3,
                     route: "aeroplane",
-                    clue: "Once entrusted to outrun the horizon, it now watches journeys it can no longer join. Seek the relic that remembers motion.",
+                    clue: "Beyond the limits of the Overworld,\nWhere even Elytra would envy its wings,\nLies a creation destined for the skies,\nYet imprisoned by the very ground beneath.",
                     questionIndex: 7
                 },
                 {
                     level: 4,
                     route: "nescafe",
-                    clue: "The air here is never truly silent. Thoughts are exchanged faster than time itself, while exhaustion is quietly traded for another hour of life.",
+                    clue: "Its origin rests where feathered creatures dwell,\nYet its essence breaks the slumbering spell.\nNo bed is placed, no night is skipped,\nStill, weary adventurers refuse to sleep.",
                     questionIndex: 5
                 },
                 {
                     level: 5,
                     route: "admin-block",
-                    clue: "You have followed echoes, symbols, and forgotten routes. Now seek the structure that governs them all.",
+                    clue: "Every world has its players, but not every player governs the world. Seek the place where rules are established, permissions are granted, and the realm is kept in order.",
                     questionIndex: 6
                 },
                 {
                     level: 6,
                     route: "phoenix-graffiti",
-                    clue: "Not every phoenix rises to the sky. Some remain trapped within walls.",
+                    clue: "Before the realm was frozen, it rose from ashes. Though a new world has emerged, the emblem of its former glory remains untouched, its wings forever etched into the Overworld.",
                     questionIndex: 11
                 },
                 {
                     level: 7,
                     route: "oat",
-                    clue: "Not all chambers were built to contain people. Some were built to contain voices, performances, and worlds that exist only for a moment.",
+                    clue: "Not all worlds are built from blocks. Some are woven from voices, melodies, and stories that exist only until the final applause.",
                     questionIndex: 15
                 },
                 {
@@ -2911,43 +2911,43 @@ export const TECH_HUNT_SEED_DATA = [
                 {
                     level: 1,
                     route: "gymkhana",
-                    clue: "Where the campus gathers to move, perform, and compete, a quieter passage stretches toward lives already settled. Seek not the destination, but the road that leads beside it.",
+                    clue: "Here, experience cannot be stored in bottles, strength cannot be borrowed from potions, and victory cannot be crafted. Everything must be earned.",
                     questionIndex: 8
                 },
                 {
                     level: 2,
                     route: "aeroplane",
-                    clue: "Once entrusted to outrun the horizon, it now watches journeys it can no longer join. Seek the relic that remembers motion.",
+                    clue: "Beyond the limits of the Overworld,\nWhere even Elytra would envy its wings,\nLies a creation destined for the skies,\nYet imprisoned by the very ground beneath.",
                     questionIndex: 10
                 },
                 {
                     level: 3,
                     route: "oat",
-                    clue: "Not all chambers were built to contain people. Some were built to contain voices, performances, and worlds that exist only for a moment.",
+                    clue: "Not all worlds are built from blocks. Some are woven from voices, melodies, and stories that exist only until the final applause.",
                     questionIndex: 14
                 },
                 {
                     level: 4,
                     route: "nescafe",
-                    clue: "The air here is never truly silent. Thoughts are exchanged faster than time itself, while exhaustion is quietly traded for another hour of life.",
+                    clue: "Its origin rests where feathered creatures dwell,\nYet its essence breaks the slumbering spell.\nNo bed is placed, no night is skipped,\nStill, weary adventurers refuse to sleep.",
                     questionIndex: 13
                 },
                 {
                     level: 5,
                     route: "asima",
-                    clue: "The First Seal hides where questions outnumber answers. Beneath bright panels and ordered rows, wisdom is spoken, forgotten, and reborn each hour.",
+                    clue: "As darkness settles across the Overworld,\nShelter awaits those who walk in Alex's footsteps.\nIn a sanctuary named after a master of molecules,\nMysteries linger beyond its walls.\nAnother discovery awaits those who read beginnings.",
                     questionIndex: 4
                 },
                 {
                     level: 6,
                     route: "admin-block",
-                    clue: "You have followed echoes, symbols, and forgotten routes. Now seek the structure that governs them all.",
+                    clue: "Every world has its players, but not every player governs the world. Seek the place where rules are established, permissions are granted, and the realm is kept in order.",
                     questionIndex: 2
                 },
                 {
                     level: 7,
                     route: "phoenix-graffiti",
-                    clue: "Not every phoenix rises to the sky. Some remain trapped within walls.",
+                    clue: "Before the realm was frozen, it rose from ashes. Though a new world has emerged, the emblem of its former glory remains untouched, its wings forever etched into the Overworld.",
                     questionIndex: 12
                 },
                 {
@@ -2979,43 +2979,43 @@ export const TECH_HUNT_SEED_DATA = [
                 {
                     level: 1,
                     route: "gymkhana",
-                    clue: "Where the campus gathers to move, perform, and compete, a quieter passage stretches toward lives already settled. Seek not the destination, but the road that leads beside it.",
+                    clue: "Here, experience cannot be stored in bottles, strength cannot be borrowed from potions, and victory cannot be crafted. Everything must be earned.",
                     questionIndex: 11
                 },
                 {
                     level: 2,
                     route: "nescafe",
-                    clue: "The air here is never truly silent. Thoughts are exchanged faster than time itself, while exhaustion is quietly traded for another hour of life.",
+                    clue: "Its origin rests where feathered creatures dwell,\nYet its essence breaks the slumbering spell.\nNo bed is placed, no night is skipped,\nStill, weary adventurers refuse to sleep.",
                     questionIndex: 2
                 },
                 {
                     level: 3,
                     route: "phoenix-graffiti",
-                    clue: "Not every phoenix rises to the sky. Some remain trapped within walls.",
+                    clue: "Before the realm was frozen, it rose from ashes. Though a new world has emerged, the emblem of its former glory remains untouched, its wings forever etched into the Overworld.",
                     questionIndex: 13
                 },
                 {
                     level: 4,
                     route: "admin-block",
-                    clue: "You have followed echoes, symbols, and forgotten routes. Now seek the structure that governs them all.",
+                    clue: "Every world has its players, but not every player governs the world. Seek the place where rules are established, permissions are granted, and the realm is kept in order.",
                     questionIndex: 15
                 },
                 {
                     level: 5,
                     route: "oat",
-                    clue: "Not all chambers were built to contain people. Some were built to contain voices, performances, and worlds that exist only for a moment.",
+                    clue: "Not all worlds are built from blocks. Some are woven from voices, melodies, and stories that exist only until the final applause.",
                     questionIndex: 8
                 },
                 {
                     level: 6,
                     route: "aeroplane",
-                    clue: "Once entrusted to outrun the horizon, it now watches journeys it can no longer join. Seek the relic that remembers motion.",
+                    clue: "Beyond the limits of the Overworld,\nWhere even Elytra would envy its wings,\nLies a creation destined for the skies,\nYet imprisoned by the very ground beneath.",
                     questionIndex: 7
                 },
                 {
                     level: 7,
                     route: "asima",
-                    clue: "The First Seal hides where questions outnumber answers. Beneath bright panels and ordered rows, wisdom is spoken, forgotten, and reborn each hour.",
+                    clue: "As darkness settles across the Overworld,\nShelter awaits those who walk in Alex's footsteps.\nIn a sanctuary named after a master of molecules,\nMysteries linger beyond its walls.\nAnother discovery awaits those who read beginnings.",
                     questionIndex: 5
                 },
                 {
@@ -3051,43 +3051,43 @@ export const TECH_HUNT_SEED_DATA = [
                 {
                     level: 1,
                     route: "gymkhana",
-                    clue: "Where the campus gathers to move, perform, and compete, a quieter passage stretches toward lives already settled. Seek not the destination, but the road that leads beside it.",
+                    clue: "Here, experience cannot be stored in bottles, strength cannot be borrowed from potions, and victory cannot be crafted. Everything must be earned.",
                     questionIndex: 3
                 },
                 {
                     level: 2,
                     route: "phoenix-graffiti",
-                    clue: "Not every phoenix rises to the sky. Some remain trapped within walls.",
+                    clue: "Before the realm was frozen, it rose from ashes. Though a new world has emerged, the emblem of its former glory remains untouched, its wings forever etched into the Overworld.",
                     questionIndex: 6
                 },
                 {
                     level: 3,
                     route: "aeroplane",
-                    clue: "Once entrusted to outrun the horizon, it now watches journeys it can no longer join. Seek the relic that remembers motion.",
+                    clue: "Beyond the limits of the Overworld,\nWhere even Elytra would envy its wings,\nLies a creation destined for the skies,\nYet imprisoned by the very ground beneath.",
                     questionIndex: 8
                 },
                 {
                     level: 4,
                     route: "oat",
-                    clue: "Not all chambers were built to contain people. Some were built to contain voices, performances, and worlds that exist only for a moment.",
+                    clue: "Not all worlds are built from blocks. Some are woven from voices, melodies, and stories that exist only until the final applause.",
                     questionIndex: 11
                 },
                 {
                     level: 5,
                     route: "nescafe",
-                    clue: "The air here is never truly silent. Thoughts are exchanged faster than time itself, while exhaustion is quietly traded for another hour of life.",
+                    clue: "Its origin rests where feathered creatures dwell,\nYet its essence breaks the slumbering spell.\nNo bed is placed, no night is skipped,\nStill, weary adventurers refuse to sleep.",
                     questionIndex: 1
                 },
                 {
                     level: 6,
                     route: "admin-block",
-                    clue: "You have followed echoes, symbols, and forgotten routes. Now seek the structure that governs them all.",
+                    clue: "Every world has its players, but not every player governs the world. Seek the place where rules are established, permissions are granted, and the realm is kept in order.",
                     questionIndex: 12
                 },
                 {
                     level: 7,
                     route: "asima",
-                    clue: "The First Seal hides where questions outnumber answers. Beneath bright panels and ordered rows, wisdom is spoken, forgotten, and reborn each hour.",
+                    clue: "As darkness settles across the Overworld,\nShelter awaits those who walk in Alex's footsteps.\nIn a sanctuary named after a master of molecules,\nMysteries linger beyond its walls.\nAnother discovery awaits those who read beginnings.",
                     questionIndex: 15
                 },
                 {
@@ -3127,43 +3127,43 @@ export const TECH_HUNT_SEED_DATA = [
                 {
                     level: 1,
                     route: "gymkhana",
-                    clue: "Where the campus gathers to move, perform, and compete, a quieter passage stretches toward lives already settled. Seek not the destination, but the road that leads beside it.",
+                    clue: "Here, experience cannot be stored in bottles, strength cannot be borrowed from potions, and victory cannot be crafted. Everything must be earned.",
                     questionIndex: 13
                 },
                 {
                     level: 2,
                     route: "admin-block",
-                    clue: "You have followed echoes, symbols, and forgotten routes. Now seek the structure that governs them all.",
+                    clue: "Every world has its players, but not every player governs the world. Seek the place where rules are established, permissions are granted, and the realm is kept in order.",
                     questionIndex: 7
                 },
                 {
                     level: 3,
                     route: "phoenix-graffiti",
-                    clue: "Not every phoenix rises to the sky. Some remain trapped within walls.",
+                    clue: "Before the realm was frozen, it rose from ashes. Though a new world has emerged, the emblem of its former glory remains untouched, its wings forever etched into the Overworld.",
                     questionIndex: 6
                 },
                 {
                     level: 4,
                     route: "asima",
-                    clue: "The First Seal hides where questions outnumber answers. Beneath bright panels and ordered rows, wisdom is spoken, forgotten, and reborn each hour.",
+                    clue: "As darkness settles across the Overworld,\nShelter awaits those who walk in Alex's footsteps.\nIn a sanctuary named after a master of molecules,\nMysteries linger beyond its walls.\nAnother discovery awaits those who read beginnings.",
                     questionIndex: 5
                 },
                 {
                     level: 5,
                     route: "nescafe",
-                    clue: "The air here is never truly silent. Thoughts are exchanged faster than time itself, while exhaustion is quietly traded for another hour of life.",
+                    clue: "Its origin rests where feathered creatures dwell,\nYet its essence breaks the slumbering spell.\nNo bed is placed, no night is skipped,\nStill, weary adventurers refuse to sleep.",
                     questionIndex: 14
                 },
                 {
                     level: 6,
                     route: "oat",
-                    clue: "Not all chambers were built to contain people. Some were built to contain voices, performances, and worlds that exist only for a moment.",
+                    clue: "Not all worlds are built from blocks. Some are woven from voices, melodies, and stories that exist only until the final applause.",
                     questionIndex: 3
                 },
                 {
                     level: 7,
                     route: "aeroplane",
-                    clue: "Once entrusted to outrun the horizon, it now watches journeys it can no longer join. Seek the relic that remembers motion.",
+                    clue: "Beyond the limits of the Overworld,\nWhere even Elytra would envy its wings,\nLies a creation destined for the skies,\nYet imprisoned by the very ground beneath.",
                     questionIndex: 9
                 },
                 {
@@ -3195,43 +3195,43 @@ export const TECH_HUNT_SEED_DATA = [
                 {
                     level: 1,
                     route: "gymkhana",
-                    clue: "Where the campus gathers to move, perform, and compete, a quieter passage stretches toward lives already settled. Seek not the destination, but the road that leads beside it.",
+                    clue: "Here, experience cannot be stored in bottles, strength cannot be borrowed from potions, and victory cannot be crafted. Everything must be earned.",
                     questionIndex: 5
                 },
                 {
                     level: 2,
                     route: "aeroplane",
-                    clue: "Once entrusted to outrun the horizon, it now watches journeys it can no longer join. Seek the relic that remembers motion.",
+                    clue: "Beyond the limits of the Overworld,\nWhere even Elytra would envy its wings,\nLies a creation destined for the skies,\nYet imprisoned by the very ground beneath.",
                     questionIndex: 15
                 },
                 {
                     level: 3,
                     route: "phoenix-graffiti",
-                    clue: "Not every phoenix rises to the sky. Some remain trapped within walls.",
+                    clue: "Before the realm was frozen, it rose from ashes. Though a new world has emerged, the emblem of its former glory remains untouched, its wings forever etched into the Overworld.",
                     questionIndex: 9
                 },
                 {
                     level: 4,
                     route: "admin-block",
-                    clue: "You have followed echoes, symbols, and forgotten routes. Now seek the structure that governs them all.",
+                    clue: "Every world has its players, but not every player governs the world. Seek the place where rules are established, permissions are granted, and the realm is kept in order.",
                     questionIndex: 4
                 },
                 {
                     level: 5,
                     route: "nescafe",
-                    clue: "The air here is never truly silent. Thoughts are exchanged faster than time itself, while exhaustion is quietly traded for another hour of life.",
+                    clue: "Its origin rests where feathered creatures dwell,\nYet its essence breaks the slumbering spell.\nNo bed is placed, no night is skipped,\nStill, weary adventurers refuse to sleep.",
                     questionIndex: 2
                 },
                 {
                     level: 6,
                     route: "asima",
-                    clue: "The First Seal hides where questions outnumber answers. Beneath bright panels and ordered rows, wisdom is spoken, forgotten, and reborn each hour.",
+                    clue: "As darkness settles across the Overworld,\nShelter awaits those who walk in Alex's footsteps.\nIn a sanctuary named after a master of molecules,\nMysteries linger beyond its walls.\nAnother discovery awaits those who read beginnings.",
                     questionIndex: 6
                 },
                 {
                     level: 7,
                     route: "oat",
-                    clue: "Not all chambers were built to contain people. Some were built to contain voices, performances, and worlds that exist only for a moment.",
+                    clue: "Not all worlds are built from blocks. Some are woven from voices, melodies, and stories that exist only until the final applause.",
                     questionIndex: 7
                 },
                 {
@@ -3267,43 +3267,43 @@ export const TECH_HUNT_SEED_DATA = [
                 {
                     level: 1,
                     route: "gymkhana",
-                    clue: "Where the campus gathers to move, perform, and compete, a quieter passage stretches toward lives already settled. Seek not the destination, but the road that leads beside it.",
+                    clue: "Here, experience cannot be stored in bottles, strength cannot be borrowed from potions, and victory cannot be crafted. Everything must be earned.",
                     questionIndex: 2
                 },
                 {
                     level: 2,
                     route: "nescafe",
-                    clue: "The air here is never truly silent. Thoughts are exchanged faster than time itself, while exhaustion is quietly traded for another hour of life.",
+                    clue: "Its origin rests where feathered creatures dwell,\nYet its essence breaks the slumbering spell.\nNo bed is placed, no night is skipped,\nStill, weary adventurers refuse to sleep.",
                     questionIndex: 3
                 },
                 {
                     level: 3,
                     route: "oat",
-                    clue: "Not all chambers were built to contain people. Some were built to contain voices, performances, and worlds that exist only for a moment.",
+                    clue: "Not all worlds are built from blocks. Some are woven from voices, melodies, and stories that exist only until the final applause.",
                     questionIndex: 10
                 },
                 {
                     level: 4,
                     route: "aeroplane",
-                    clue: "Once entrusted to outrun the horizon, it now watches journeys it can no longer join. Seek the relic that remembers motion.",
+                    clue: "Beyond the limits of the Overworld,\nWhere even Elytra would envy its wings,\nLies a creation destined for the skies,\nYet imprisoned by the very ground beneath.",
                     questionIndex: 11
                 },
                 {
                     level: 5,
                     route: "asima",
-                    clue: "The First Seal hides where questions outnumber answers. Beneath bright panels and ordered rows, wisdom is spoken, forgotten, and reborn each hour.",
+                    clue: "As darkness settles across the Overworld,\nShelter awaits those who walk in Alex's footsteps.\nIn a sanctuary named after a master of molecules,\nMysteries linger beyond its walls.\nAnother discovery awaits those who read beginnings.",
                     questionIndex: 12
                 },
                 {
                     level: 6,
                     route: "phoenix-graffiti",
-                    clue: "Not every phoenix rises to the sky. Some remain trapped within walls.",
+                    clue: "Before the realm was frozen, it rose from ashes. Though a new world has emerged, the emblem of its former glory remains untouched, its wings forever etched into the Overworld.",
                     questionIndex: 14
                 },
                 {
                     level: 7,
                     route: "admin-block",
-                    clue: "You have followed echoes, symbols, and forgotten routes. Now seek the structure that governs them all.",
+                    clue: "Every world has its players, but not every player governs the world. Seek the place where rules are established, permissions are granted, and the realm is kept in order.",
                     questionIndex: 1
                 },
                 {
@@ -3335,43 +3335,43 @@ export const TECH_HUNT_SEED_DATA = [
                 {
                     level: 1,
                     route: "gymkhana",
-                    clue: "Where the campus gathers to move, perform, and compete, a quieter passage stretches toward lives already settled. Seek not the destination, but the road that leads beside it.",
+                    clue: "Here, experience cannot be stored in bottles, strength cannot be borrowed from potions, and victory cannot be crafted. Everything must be earned.",
                     questionIndex: 1
                 },
                 {
                     level: 2,
                     route: "nescafe",
-                    clue: "The air here is never truly silent. Thoughts are exchanged faster than time itself, while exhaustion is quietly traded for another hour of life.",
+                    clue: "Its origin rests where feathered creatures dwell,\nYet its essence breaks the slumbering spell.\nNo bed is placed, no night is skipped,\nStill, weary adventurers refuse to sleep.",
                     questionIndex: 14
                 },
                 {
                     level: 3,
                     route: "admin-block",
-                    clue: "You have followed echoes, symbols, and forgotten routes. Now seek the structure that governs them all.",
+                    clue: "Every world has its players, but not every player governs the world. Seek the place where rules are established, permissions are granted, and the realm is kept in order.",
                     questionIndex: 3
                 },
                 {
                     level: 4,
                     route: "oat",
-                    clue: "Not all chambers were built to contain people. Some were built to contain voices, performances, and worlds that exist only for a moment.",
+                    clue: "Not all worlds are built from blocks. Some are woven from voices, melodies, and stories that exist only until the final applause.",
                     questionIndex: 5
                 },
                 {
                     level: 5,
                     route: "phoenix-graffiti",
-                    clue: "Not every phoenix rises to the sky. Some remain trapped within walls.",
+                    clue: "Before the realm was frozen, it rose from ashes. Though a new world has emerged, the emblem of its former glory remains untouched, its wings forever etched into the Overworld.",
                     questionIndex: 4
                 },
                 {
                     level: 6,
                     route: "aeroplane",
-                    clue: "Once entrusted to outrun the horizon, it now watches journeys it can no longer join. Seek the relic that remembers motion.",
+                    clue: "Beyond the limits of the Overworld,\nWhere even Elytra would envy its wings,\nLies a creation destined for the skies,\nYet imprisoned by the very ground beneath.",
                     questionIndex: 11
                 },
                 {
                     level: 7,
                     route: "asima",
-                    clue: "The First Seal hides where questions outnumber answers. Beneath bright panels and ordered rows, wisdom is spoken, forgotten, and reborn each hour.",
+                    clue: "As darkness settles across the Overworld,\nShelter awaits those who walk in Alex's footsteps.\nIn a sanctuary named after a master of molecules,\nMysteries linger beyond its walls.\nAnother discovery awaits those who read beginnings.",
                     questionIndex: 10
                 },
                 {
@@ -3403,43 +3403,43 @@ export const TECH_HUNT_SEED_DATA = [
                 {
                     level: 1,
                     route: "gymkhana",
-                    clue: "Where the campus gathers to move, perform, and compete, a quieter passage stretches toward lives already settled. Seek not the destination, but the road that leads beside it.",
+                    clue: "Here, experience cannot be stored in bottles, strength cannot be borrowed from potions, and victory cannot be crafted. Everything must be earned.",
                     questionIndex: 6
                 },
                 {
                     level: 2,
                     route: "aeroplane",
-                    clue: "Once entrusted to outrun the horizon, it now watches journeys it can no longer join. Seek the relic that remembers motion.",
+                    clue: "Beyond the limits of the Overworld,\nWhere even Elytra would envy its wings,\nLies a creation destined for the skies,\nYet imprisoned by the very ground beneath.",
                     questionIndex: 13
                 },
                 {
                     level: 3,
                     route: "phoenix-graffiti",
-                    clue: "Not every phoenix rises to the sky. Some remain trapped within walls.",
+                    clue: "Before the realm was frozen, it rose from ashes. Though a new world has emerged, the emblem of its former glory remains untouched, its wings forever etched into the Overworld.",
                     questionIndex: 2
                 },
                 {
                     level: 4,
                     route: "admin-block",
-                    clue: "You have followed echoes, symbols, and forgotten routes. Now seek the structure that governs them all.",
+                    clue: "Every world has its players, but not every player governs the world. Seek the place where rules are established, permissions are granted, and the realm is kept in order.",
                     questionIndex: 7
                 },
                 {
                     level: 5,
                     route: "oat",
-                    clue: "Not all chambers were built to contain people. Some were built to contain voices, performances, and worlds that exist only for a moment.",
+                    clue: "Not all worlds are built from blocks. Some are woven from voices, melodies, and stories that exist only until the final applause.",
                     questionIndex: 12
                 },
                 {
                     level: 6,
                     route: "nescafe",
-                    clue: "The air here is never truly silent. Thoughts are exchanged faster than time itself, while exhaustion is quietly traded for another hour of life.",
+                    clue: "Its origin rests where feathered creatures dwell,\nYet its essence breaks the slumbering spell.\nNo bed is placed, no night is skipped,\nStill, weary adventurers refuse to sleep.",
                     questionIndex: 10
                 },
                 {
                     level: 7,
                     route: "asima",
-                    clue: "The First Seal hides where questions outnumber answers. Beneath bright panels and ordered rows, wisdom is spoken, forgotten, and reborn each hour.",
+                    clue: "As darkness settles across the Overworld,\nShelter awaits those who walk in Alex's footsteps.\nIn a sanctuary named after a master of molecules,\nMysteries linger beyond its walls.\nAnother discovery awaits those who read beginnings.",
                     questionIndex: 8
                 },
                 {
@@ -3479,43 +3479,43 @@ export const TECH_HUNT_SEED_DATA = [
                 {
                     level: 1,
                     route: "gymkhana",
-                    clue: "Where the campus gathers to move, perform, and compete, a quieter passage stretches toward lives already settled. Seek not the destination, but the road that leads beside it.",
+                    clue: "Here, experience cannot be stored in bottles, strength cannot be borrowed from potions, and victory cannot be crafted. Everything must be earned.",
                     questionIndex: 14
                 },
                 {
                     level: 2,
                     route: "oat",
-                    clue: "Not all chambers were built to contain people. Some were built to contain voices, performances, and worlds that exist only for a moment.",
+                    clue: "Not all worlds are built from blocks. Some are woven from voices, melodies, and stories that exist only until the final applause.",
                     questionIndex: 12
                 },
                 {
                     level: 3,
                     route: "aeroplane",
-                    clue: "Once entrusted to outrun the horizon, it now watches journeys it can no longer join. Seek the relic that remembers motion.",
+                    clue: "Beyond the limits of the Overworld,\nWhere even Elytra would envy its wings,\nLies a creation destined for the skies,\nYet imprisoned by the very ground beneath.",
                     questionIndex: 7
                 },
                 {
                     level: 4,
                     route: "admin-block",
-                    clue: "You have followed echoes, symbols, and forgotten routes. Now seek the structure that governs them all.",
+                    clue: "Every world has its players, but not every player governs the world. Seek the place where rules are established, permissions are granted, and the realm is kept in order.",
                     questionIndex: 1
                 },
                 {
                     level: 5,
                     route: "nescafe",
-                    clue: "The air here is never truly silent. Thoughts are exchanged faster than time itself, while exhaustion is quietly traded for another hour of life.",
+                    clue: "Its origin rests where feathered creatures dwell,\nYet its essence breaks the slumbering spell.\nNo bed is placed, no night is skipped,\nStill, weary adventurers refuse to sleep.",
                     questionIndex: 15
                 },
                 {
                     level: 6,
                     route: "phoenix-graffiti",
-                    clue: "Not every phoenix rises to the sky. Some remain trapped within walls.",
+                    clue: "Before the realm was frozen, it rose from ashes. Though a new world has emerged, the emblem of its former glory remains untouched, its wings forever etched into the Overworld.",
                     questionIndex: 4
                 },
                 {
                     level: 7,
                     route: "asima",
-                    clue: "The First Seal hides where questions outnumber answers. Beneath bright panels and ordered rows, wisdom is spoken, forgotten, and reborn each hour.",
+                    clue: "As darkness settles across the Overworld,\nShelter awaits those who walk in Alex's footsteps.\nIn a sanctuary named after a master of molecules,\nMysteries linger beyond its walls.\nAnother discovery awaits those who read beginnings.",
                     questionIndex: 13
                 },
                 {
@@ -3555,43 +3555,43 @@ export const TECH_HUNT_SEED_DATA = [
                 {
                     level: 1,
                     route: "gymkhana",
-                    clue: "Where the campus gathers to move, perform, and compete, a quieter passage stretches toward lives already settled. Seek not the destination, but the road that leads beside it.",
+                    clue: "Here, experience cannot be stored in bottles, strength cannot be borrowed from potions, and victory cannot be crafted. Everything must be earned.",
                     questionIndex: 12
                 },
                 {
                     level: 2,
                     route: "aeroplane",
-                    clue: "Once entrusted to outrun the horizon, it now watches journeys it can no longer join. Seek the relic that remembers motion.",
+                    clue: "Beyond the limits of the Overworld,\nWhere even Elytra would envy its wings,\nLies a creation destined for the skies,\nYet imprisoned by the very ground beneath.",
                     questionIndex: 3
                 },
                 {
                     level: 3,
                     route: "oat",
-                    clue: "Not all chambers were built to contain people. Some were built to contain voices, performances, and worlds that exist only for a moment.",
+                    clue: "Not all worlds are built from blocks. Some are woven from voices, melodies, and stories that exist only until the final applause.",
                     questionIndex: 9
                 },
                 {
                     level: 4,
                     route: "phoenix-graffiti",
-                    clue: "Not every phoenix rises to the sky. Some remain trapped within walls.",
+                    clue: "Before the realm was frozen, it rose from ashes. Though a new world has emerged, the emblem of its former glory remains untouched, its wings forever etched into the Overworld.",
                     questionIndex: 8
                 },
                 {
                     level: 5,
                     route: "nescafe",
-                    clue: "The air here is never truly silent. Thoughts are exchanged faster than time itself, while exhaustion is quietly traded for another hour of life.",
+                    clue: "Its origin rests where feathered creatures dwell,\nYet its essence breaks the slumbering spell.\nNo bed is placed, no night is skipped,\nStill, weary adventurers refuse to sleep.",
                     questionIndex: 11
                 },
                 {
                     level: 6,
                     route: "asima",
-                    clue: "The First Seal hides where questions outnumber answers. Beneath bright panels and ordered rows, wisdom is spoken, forgotten, and reborn each hour.",
+                    clue: "As darkness settles across the Overworld,\nShelter awaits those who walk in Alex's footsteps.\nIn a sanctuary named after a master of molecules,\nMysteries linger beyond its walls.\nAnother discovery awaits those who read beginnings.",
                     questionIndex: 5
                 },
                 {
                     level: 7,
                     route: "admin-block",
-                    clue: "You have followed echoes, symbols, and forgotten routes. Now seek the structure that governs them all.",
+                    clue: "Every world has its players, but not every player governs the world. Seek the place where rules are established, permissions are granted, and the realm is kept in order.",
                     questionIndex: 2
                 },
                 {
@@ -3631,43 +3631,43 @@ export const TECH_HUNT_SEED_DATA = [
                 {
                     level: 1,
                     route: "gymkhana",
-                    clue: "Where the campus gathers to move, perform, and compete, a quieter passage stretches toward lives already settled. Seek not the destination, but the road that leads beside it.",
+                    clue: "Here, experience cannot be stored in bottles, strength cannot be borrowed from potions, and victory cannot be crafted. Everything must be earned.",
                     questionIndex: 4
                 },
                 {
                     level: 2,
                     route: "asima",
-                    clue: "The First Seal hides where questions outnumber answers. Beneath bright panels and ordered rows, wisdom is spoken, forgotten, and reborn each hour.",
+                    clue: "As darkness settles across the Overworld,\nShelter awaits those who walk in Alex's footsteps.\nIn a sanctuary named after a master of molecules,\nMysteries linger beyond its walls.\nAnother discovery awaits those who read beginnings.",
                     questionIndex: 1
                 },
                 {
                     level: 3,
                     route: "oat",
-                    clue: "Not all chambers were built to contain people. Some were built to contain voices, performances, and worlds that exist only for a moment.",
+                    clue: "Not all worlds are built from blocks. Some are woven from voices, melodies, and stories that exist only until the final applause.",
                     questionIndex: 15
                 },
                 {
                     level: 4,
                     route: "admin-block",
-                    clue: "You have followed echoes, symbols, and forgotten routes. Now seek the structure that governs them all.",
+                    clue: "Every world has its players, but not every player governs the world. Seek the place where rules are established, permissions are granted, and the realm is kept in order.",
                     questionIndex: 6
                 },
                 {
                     level: 5,
                     route: "phoenix-graffiti",
-                    clue: "Not every phoenix rises to the sky. Some remain trapped within walls.",
+                    clue: "Before the realm was frozen, it rose from ashes. Though a new world has emerged, the emblem of its former glory remains untouched, its wings forever etched into the Overworld.",
                     questionIndex: 10
                 },
                 {
                     level: 6,
                     route: "aeroplane",
-                    clue: "Once entrusted to outrun the horizon, it now watches journeys it can no longer join. Seek the relic that remembers motion.",
+                    clue: "Beyond the limits of the Overworld,\nWhere even Elytra would envy its wings,\nLies a creation destined for the skies,\nYet imprisoned by the very ground beneath.",
                     questionIndex: 13
                 },
                 {
                     level: 7,
                     route: "nescafe",
-                    clue: "The air here is never truly silent. Thoughts are exchanged faster than time itself, while exhaustion is quietly traded for another hour of life.",
+                    clue: "Its origin rests where feathered creatures dwell,\nYet its essence breaks the slumbering spell.\nNo bed is placed, no night is skipped,\nStill, weary adventurers refuse to sleep.",
                     questionIndex: 8
                 },
                 {
@@ -3707,43 +3707,43 @@ export const TECH_HUNT_SEED_DATA = [
                 {
                     level: 1,
                     route: "gymkhana",
-                    clue: "Where the campus gathers to move, perform, and compete, a quieter passage stretches toward lives already settled. Seek not the destination, but the road that leads beside it.",
+                    clue: "Here, experience cannot be stored in bottles, strength cannot be borrowed from potions, and victory cannot be crafted. Everything must be earned.",
                     questionIndex: 3
                 },
                 {
                     level: 2,
                     route: "oat",
-                    clue: "Not all chambers were built to contain people. Some were built to contain voices, performances, and worlds that exist only for a moment.",
+                    clue: "Not all worlds are built from blocks. Some are woven from voices, melodies, and stories that exist only until the final applause.",
                     questionIndex: 14
                 },
                 {
                     level: 3,
                     route: "nescafe",
-                    clue: "The air here is never truly silent. Thoughts are exchanged faster than time itself, while exhaustion is quietly traded for another hour of life.",
+                    clue: "Its origin rests where feathered creatures dwell,\nYet its essence breaks the slumbering spell.\nNo bed is placed, no night is skipped,\nStill, weary adventurers refuse to sleep.",
                     questionIndex: 4
                 },
                 {
                     level: 4,
                     route: "aeroplane",
-                    clue: "Once entrusted to outrun the horizon, it now watches journeys it can no longer join. Seek the relic that remembers motion.",
+                    clue: "Beyond the limits of the Overworld,\nWhere even Elytra would envy its wings,\nLies a creation destined for the skies,\nYet imprisoned by the very ground beneath.",
                     questionIndex: 10
                 },
                 {
                     level: 5,
                     route: "admin-block",
-                    clue: "You have followed echoes, symbols, and forgotten routes. Now seek the structure that governs them all.",
+                    clue: "Every world has its players, but not every player governs the world. Seek the place where rules are established, permissions are granted, and the realm is kept in order.",
                     questionIndex: 5
                 },
                 {
                     level: 6,
                     route: "phoenix-graffiti",
-                    clue: "Not every phoenix rises to the sky. Some remain trapped within walls.",
+                    clue: "Before the realm was frozen, it rose from ashes. Though a new world has emerged, the emblem of its former glory remains untouched, its wings forever etched into the Overworld.",
                     questionIndex: 2
                 },
                 {
                     level: 7,
                     route: "asima",
-                    clue: "The First Seal hides where questions outnumber answers. Beneath bright panels and ordered rows, wisdom is spoken, forgotten, and reborn each hour.",
+                    clue: "As darkness settles across the Overworld,\nShelter awaits those who walk in Alex's footsteps.\nIn a sanctuary named after a master of molecules,\nMysteries linger beyond its walls.\nAnother discovery awaits those who read beginnings.",
                     questionIndex: 9
                 },
                 {
@@ -3775,43 +3775,43 @@ export const TECH_HUNT_SEED_DATA = [
                 {
                     level: 1,
                     route: "gymkhana",
-                    clue: "Where the campus gathers to move, perform, and compete, a quieter passage stretches toward lives already settled. Seek not the destination, but the road that leads beside it.",
+                    clue: "Here, experience cannot be stored in bottles, strength cannot be borrowed from potions, and victory cannot be crafted. Everything must be earned.",
                     questionIndex: 1
                 },
                 {
                     level: 2,
                     route: "asima",
-                    clue: "The First Seal hides where questions outnumber answers. Beneath bright panels and ordered rows, wisdom is spoken, forgotten, and reborn each hour.",
+                    clue: "As darkness settles across the Overworld,\nShelter awaits those who walk in Alex's footsteps.\nIn a sanctuary named after a master of molecules,\nMysteries linger beyond its walls.\nAnother discovery awaits those who read beginnings.",
                     questionIndex: 6
                 },
                 {
                     level: 3,
                     route: "phoenix-graffiti",
-                    clue: "Not every phoenix rises to the sky. Some remain trapped within walls.",
+                    clue: "Before the realm was frozen, it rose from ashes. Though a new world has emerged, the emblem of its former glory remains untouched, its wings forever etched into the Overworld.",
                     questionIndex: 5
                 },
                 {
                     level: 4,
                     route: "nescafe",
-                    clue: "The air here is never truly silent. Thoughts are exchanged faster than time itself, while exhaustion is quietly traded for another hour of life.",
+                    clue: "Its origin rests where feathered creatures dwell,\nYet its essence breaks the slumbering spell.\nNo bed is placed, no night is skipped,\nStill, weary adventurers refuse to sleep.",
                     questionIndex: 11
                 },
                 {
                     level: 5,
                     route: "admin-block",
-                    clue: "You have followed echoes, symbols, and forgotten routes. Now seek the structure that governs them all.",
+                    clue: "Every world has its players, but not every player governs the world. Seek the place where rules are established, permissions are granted, and the realm is kept in order.",
                     questionIndex: 14
                 },
                 {
                     level: 6,
                     route: "oat",
-                    clue: "Not all chambers were built to contain people. Some were built to contain voices, performances, and worlds that exist only for a moment.",
+                    clue: "Not all worlds are built from blocks. Some are woven from voices, melodies, and stories that exist only until the final applause.",
                     questionIndex: 7
                 },
                 {
                     level: 7,
                     route: "aeroplane",
-                    clue: "Once entrusted to outrun the horizon, it now watches journeys it can no longer join. Seek the relic that remembers motion.",
+                    clue: "Beyond the limits of the Overworld,\nWhere even Elytra would envy its wings,\nLies a creation destined for the skies,\nYet imprisoned by the very ground beneath.",
                     questionIndex: 2
                 },
                 {
@@ -3847,43 +3847,43 @@ export const TECH_HUNT_SEED_DATA = [
                 {
                     level: 1,
                     route: "nescafe",
-                    clue: "The air here is never truly silent. Thoughts are exchanged faster than time itself, while exhaustion is quietly traded for another hour of life.",
+                    clue: "Its origin rests where feathered creatures dwell,\nYet its essence breaks the slumbering spell.\nNo bed is placed, no night is skipped,\nStill, weary adventurers refuse to sleep.",
                     questionIndex: 10
                 },
                 {
                     level: 2,
                     route: "oat",
-                    clue: "Not all chambers were built to contain people. Some were built to contain voices, performances, and worlds that exist only for a moment.",
+                    clue: "Not all worlds are built from blocks. Some are woven from voices, melodies, and stories that exist only until the final applause.",
                     questionIndex: 6
                 },
                 {
                     level: 3,
                     route: "phoenix-graffiti",
-                    clue: "Not every phoenix rises to the sky. Some remain trapped within walls.",
+                    clue: "Before the realm was frozen, it rose from ashes. Though a new world has emerged, the emblem of its former glory remains untouched, its wings forever etched into the Overworld.",
                     questionIndex: 12
                 },
                 {
                     level: 4,
                     route: "admin-block",
-                    clue: "You have followed echoes, symbols, and forgotten routes. Now seek the structure that governs them all.",
+                    clue: "Every world has its players, but not every player governs the world. Seek the place where rules are established, permissions are granted, and the realm is kept in order.",
                     questionIndex: 9
                 },
                 {
                     level: 5,
                     route: "aeroplane",
-                    clue: "Once entrusted to outrun the horizon, it now watches journeys it can no longer join. Seek the relic that remembers motion.",
+                    clue: "Beyond the limits of the Overworld,\nWhere even Elytra would envy its wings,\nLies a creation destined for the skies,\nYet imprisoned by the very ground beneath.",
                     questionIndex: 8
                 },
                 {
                     level: 6,
                     route: "gymkhana",
-                    clue: "Where the campus gathers to move, perform, and compete, a quieter passage stretches toward lives already settled. Seek not the destination, but the road that leads beside it.",
+                    clue: "Here, experience cannot be stored in bottles, strength cannot be borrowed from potions, and victory cannot be crafted. Everything must be earned.",
                     questionIndex: 5
                 },
                 {
                     level: 7,
                     route: "asima",
-                    clue: "The First Seal hides where questions outnumber answers. Beneath bright panels and ordered rows, wisdom is spoken, forgotten, and reborn each hour.",
+                    clue: "As darkness settles across the Overworld,\nShelter awaits those who walk in Alex's footsteps.\nIn a sanctuary named after a master of molecules,\nMysteries linger beyond its walls.\nAnother discovery awaits those who read beginnings.",
                     questionIndex: 3
                 },
                 {
@@ -3915,43 +3915,43 @@ export const TECH_HUNT_SEED_DATA = [
                 {
                     level: 1,
                     route: "nescafe",
-                    clue: "The air here is never truly silent. Thoughts are exchanged faster than time itself, while exhaustion is quietly traded for another hour of life.",
+                    clue: "Its origin rests where feathered creatures dwell,\nYet its essence breaks the slumbering spell.\nNo bed is placed, no night is skipped,\nStill, weary adventurers refuse to sleep.",
                     questionIndex: 8
                 },
                 {
                     level: 2,
                     route: "gymkhana",
-                    clue: "Where the campus gathers to move, perform, and compete, a quieter passage stretches toward lives already settled. Seek not the destination, but the road that leads beside it.",
+                    clue: "Here, experience cannot be stored in bottles, strength cannot be borrowed from potions, and victory cannot be crafted. Everything must be earned.",
                     questionIndex: 7
                 },
                 {
                     level: 3,
                     route: "asima",
-                    clue: "The First Seal hides where questions outnumber answers. Beneath bright panels and ordered rows, wisdom is spoken, forgotten, and reborn each hour.",
+                    clue: "As darkness settles across the Overworld,\nShelter awaits those who walk in Alex's footsteps.\nIn a sanctuary named after a master of molecules,\nMysteries linger beyond its walls.\nAnother discovery awaits those who read beginnings.",
                     questionIndex: 2
                 },
                 {
                     level: 4,
                     route: "phoenix-graffiti",
-                    clue: "Not every phoenix rises to the sky. Some remain trapped within walls.",
+                    clue: "Before the realm was frozen, it rose from ashes. Though a new world has emerged, the emblem of its former glory remains untouched, its wings forever etched into the Overworld.",
                     questionIndex: 13
                 },
                 {
                     level: 5,
                     route: "oat",
-                    clue: "Not all chambers were built to contain people. Some were built to contain voices, performances, and worlds that exist only for a moment.",
+                    clue: "Not all worlds are built from blocks. Some are woven from voices, melodies, and stories that exist only until the final applause.",
                     questionIndex: 9
                 },
                 {
                     level: 6,
                     route: "admin-block",
-                    clue: "You have followed echoes, symbols, and forgotten routes. Now seek the structure that governs them all.",
+                    clue: "Every world has its players, but not every player governs the world. Seek the place where rules are established, permissions are granted, and the realm is kept in order.",
                     questionIndex: 14
                 },
                 {
                     level: 7,
                     route: "aeroplane",
-                    clue: "Once entrusted to outrun the horizon, it now watches journeys it can no longer join. Seek the relic that remembers motion.",
+                    clue: "Beyond the limits of the Overworld,\nWhere even Elytra would envy its wings,\nLies a creation destined for the skies,\nYet imprisoned by the very ground beneath.",
                     questionIndex: 4
                 },
                 {
@@ -3983,43 +3983,43 @@ export const TECH_HUNT_SEED_DATA = [
                 {
                     level: 1,
                     route: "nescafe",
-                    clue: "The air here is never truly silent. Thoughts are exchanged faster than time itself, while exhaustion is quietly traded for another hour of life.",
+                    clue: "Its origin rests where feathered creatures dwell,\nYet its essence breaks the slumbering spell.\nNo bed is placed, no night is skipped,\nStill, weary adventurers refuse to sleep.",
                     questionIndex: 10
                 },
                 {
                     level: 2,
                     route: "gymkhana",
-                    clue: "Where the campus gathers to move, perform, and compete, a quieter passage stretches toward lives already settled. Seek not the destination, but the road that leads beside it.",
+                    clue: "Here, experience cannot be stored in bottles, strength cannot be borrowed from potions, and victory cannot be crafted. Everything must be earned.",
                     questionIndex: 12
                 },
                 {
                     level: 3,
                     route: "aeroplane",
-                    clue: "Once entrusted to outrun the horizon, it now watches journeys it can no longer join. Seek the relic that remembers motion.",
+                    clue: "Beyond the limits of the Overworld,\nWhere even Elytra would envy its wings,\nLies a creation destined for the skies,\nYet imprisoned by the very ground beneath.",
                     questionIndex: 15
                 },
                 {
                     level: 4,
                     route: "phoenix-graffiti",
-                    clue: "Not every phoenix rises to the sky. Some remain trapped within walls.",
+                    clue: "Before the realm was frozen, it rose from ashes. Though a new world has emerged, the emblem of its former glory remains untouched, its wings forever etched into the Overworld.",
                     questionIndex: 14
                 },
                 {
                     level: 5,
                     route: "asima",
-                    clue: "The First Seal hides where questions outnumber answers. Beneath bright panels and ordered rows, wisdom is spoken, forgotten, and reborn each hour.",
+                    clue: "As darkness settles across the Overworld,\nShelter awaits those who walk in Alex's footsteps.\nIn a sanctuary named after a master of molecules,\nMysteries linger beyond its walls.\nAnother discovery awaits those who read beginnings.",
                     questionIndex: 13
                 },
                 {
                     level: 6,
                     route: "admin-block",
-                    clue: "You have followed echoes, symbols, and forgotten routes. Now seek the structure that governs them all.",
+                    clue: "Every world has its players, but not every player governs the world. Seek the place where rules are established, permissions are granted, and the realm is kept in order.",
                     questionIndex: 3
                 },
                 {
                     level: 7,
                     route: "oat",
-                    clue: "Not all chambers were built to contain people. Some were built to contain voices, performances, and worlds that exist only for a moment.",
+                    clue: "Not all worlds are built from blocks. Some are woven from voices, melodies, and stories that exist only until the final applause.",
                     questionIndex: 11
                 },
                 {
@@ -4059,43 +4059,43 @@ export const TECH_HUNT_SEED_DATA = [
                 {
                     level: 1,
                     route: "nescafe",
-                    clue: "The air here is never truly silent. Thoughts are exchanged faster than time itself, while exhaustion is quietly traded for another hour of life.",
+                    clue: "Its origin rests where feathered creatures dwell,\nYet its essence breaks the slumbering spell.\nNo bed is placed, no night is skipped,\nStill, weary adventurers refuse to sleep.",
                     questionIndex: 15
                 },
                 {
                     level: 2,
                     route: "phoenix-graffiti",
-                    clue: "Not every phoenix rises to the sky. Some remain trapped within walls.",
+                    clue: "Before the realm was frozen, it rose from ashes. Though a new world has emerged, the emblem of its former glory remains untouched, its wings forever etched into the Overworld.",
                     questionIndex: 11
                 },
                 {
                     level: 3,
                     route: "gymkhana",
-                    clue: "Where the campus gathers to move, perform, and compete, a quieter passage stretches toward lives already settled. Seek not the destination, but the road that leads beside it.",
+                    clue: "Here, experience cannot be stored in bottles, strength cannot be borrowed from potions, and victory cannot be crafted. Everything must be earned.",
                     questionIndex: 6
                 },
                 {
                     level: 4,
                     route: "asima",
-                    clue: "The First Seal hides where questions outnumber answers. Beneath bright panels and ordered rows, wisdom is spoken, forgotten, and reborn each hour.",
+                    clue: "As darkness settles across the Overworld,\nShelter awaits those who walk in Alex's footsteps.\nIn a sanctuary named after a master of molecules,\nMysteries linger beyond its walls.\nAnother discovery awaits those who read beginnings.",
                     questionIndex: 12
                 },
                 {
                     level: 5,
                     route: "aeroplane",
-                    clue: "Once entrusted to outrun the horizon, it now watches journeys it can no longer join. Seek the relic that remembers motion.",
+                    clue: "Beyond the limits of the Overworld,\nWhere even Elytra would envy its wings,\nLies a creation destined for the skies,\nYet imprisoned by the very ground beneath.",
                     questionIndex: 4
                 },
                 {
                     level: 6,
                     route: "oat",
-                    clue: "Not all chambers were built to contain people. Some were built to contain voices, performances, and worlds that exist only for a moment.",
+                    clue: "Not all worlds are built from blocks. Some are woven from voices, melodies, and stories that exist only until the final applause.",
                     questionIndex: 1
                 },
                 {
                     level: 7,
                     route: "admin-block",
-                    clue: "You have followed echoes, symbols, and forgotten routes. Now seek the structure that governs them all.",
+                    clue: "Every world has its players, but not every player governs the world. Seek the place where rules are established, permissions are granted, and the realm is kept in order.",
                     questionIndex: 7
                 },
                 {
@@ -4131,43 +4131,43 @@ export const TECH_HUNT_SEED_DATA = [
                 {
                     level: 1,
                     route: "nescafe",
-                    clue: "The air here is never truly silent. Thoughts are exchanged faster than time itself, while exhaustion is quietly traded for another hour of life.",
+                    clue: "Its origin rests where feathered creatures dwell,\nYet its essence breaks the slumbering spell.\nNo bed is placed, no night is skipped,\nStill, weary adventurers refuse to sleep.",
                     questionIndex: 7
                 },
                 {
                     level: 2,
                     route: "aeroplane",
-                    clue: "Once entrusted to outrun the horizon, it now watches journeys it can no longer join. Seek the relic that remembers motion.",
+                    clue: "Beyond the limits of the Overworld,\nWhere even Elytra would envy its wings,\nLies a creation destined for the skies,\nYet imprisoned by the very ground beneath.",
                     questionIndex: 8
                 },
                 {
                     level: 3,
                     route: "gymkhana",
-                    clue: "Where the campus gathers to move, perform, and compete, a quieter passage stretches toward lives already settled. Seek not the destination, but the road that leads beside it.",
+                    clue: "Here, experience cannot be stored in bottles, strength cannot be borrowed from potions, and victory cannot be crafted. Everything must be earned.",
                     questionIndex: 14
                 },
                 {
                     level: 4,
                     route: "phoenix-graffiti",
-                    clue: "Not every phoenix rises to the sky. Some remain trapped within walls.",
+                    clue: "Before the realm was frozen, it rose from ashes. Though a new world has emerged, the emblem of its former glory remains untouched, its wings forever etched into the Overworld.",
                     questionIndex: 9
                 },
                 {
                     level: 5,
                     route: "asima",
-                    clue: "The First Seal hides where questions outnumber answers. Beneath bright panels and ordered rows, wisdom is spoken, forgotten, and reborn each hour.",
+                    clue: "As darkness settles across the Overworld,\nShelter awaits those who walk in Alex's footsteps.\nIn a sanctuary named after a master of molecules,\nMysteries linger beyond its walls.\nAnother discovery awaits those who read beginnings.",
                     questionIndex: 6
                 },
                 {
                     level: 6,
                     route: "admin-block",
-                    clue: "You have followed echoes, symbols, and forgotten routes. Now seek the structure that governs them all.",
+                    clue: "Every world has its players, but not every player governs the world. Seek the place where rules are established, permissions are granted, and the realm is kept in order.",
                     questionIndex: 10
                 },
                 {
                     level: 7,
                     route: "oat",
-                    clue: "Not all chambers were built to contain people. Some were built to contain voices, performances, and worlds that exist only for a moment.",
+                    clue: "Not all worlds are built from blocks. Some are woven from voices, melodies, and stories that exist only until the final applause.",
                     questionIndex: 4
                 },
                 {
@@ -4203,43 +4203,43 @@ export const TECH_HUNT_SEED_DATA = [
                 {
                     level: 1,
                     route: "nescafe",
-                    clue: "The air here is never truly silent. Thoughts are exchanged faster than time itself, while exhaustion is quietly traded for another hour of life.",
+                    clue: "Its origin rests where feathered creatures dwell,\nYet its essence breaks the slumbering spell.\nNo bed is placed, no night is skipped,\nStill, weary adventurers refuse to sleep.",
                     questionIndex: 5
                 },
                 {
                     level: 2,
                     route: "asima",
-                    clue: "The First Seal hides where questions outnumber answers. Beneath bright panels and ordered rows, wisdom is spoken, forgotten, and reborn each hour.",
+                    clue: "As darkness settles across the Overworld,\nShelter awaits those who walk in Alex's footsteps.\nIn a sanctuary named after a master of molecules,\nMysteries linger beyond its walls.\nAnother discovery awaits those who read beginnings.",
                     questionIndex: 2
                 },
                 {
                     level: 3,
                     route: "oat",
-                    clue: "Not all chambers were built to contain people. Some were built to contain voices, performances, and worlds that exist only for a moment.",
+                    clue: "Not all worlds are built from blocks. Some are woven from voices, melodies, and stories that exist only until the final applause.",
                     questionIndex: 13
                 },
                 {
                     level: 4,
                     route: "admin-block",
-                    clue: "You have followed echoes, symbols, and forgotten routes. Now seek the structure that governs them all.",
+                    clue: "Every world has its players, but not every player governs the world. Seek the place where rules are established, permissions are granted, and the realm is kept in order.",
                     questionIndex: 3
                 },
                 {
                     level: 5,
                     route: "phoenix-graffiti",
-                    clue: "Not every phoenix rises to the sky. Some remain trapped within walls.",
+                    clue: "Before the realm was frozen, it rose from ashes. Though a new world has emerged, the emblem of its former glory remains untouched, its wings forever etched into the Overworld.",
                     questionIndex: 1
                 },
                 {
                     level: 6,
                     route: "aeroplane",
-                    clue: "Once entrusted to outrun the horizon, it now watches journeys it can no longer join. Seek the relic that remembers motion.",
+                    clue: "Beyond the limits of the Overworld,\nWhere even Elytra would envy its wings,\nLies a creation destined for the skies,\nYet imprisoned by the very ground beneath.",
                     questionIndex: 9
                 },
                 {
                     level: 7,
                     route: "gymkhana",
-                    clue: "Where the campus gathers to move, perform, and compete, a quieter passage stretches toward lives already settled. Seek not the destination, but the road that leads beside it.",
+                    clue: "Here, experience cannot be stored in bottles, strength cannot be borrowed from potions, and victory cannot be crafted. Everything must be earned.",
                     questionIndex: 15
                 },
                 {
@@ -4275,43 +4275,43 @@ export const TECH_HUNT_SEED_DATA = [
                 {
                     level: 1,
                     route: "nescafe",
-                    clue: "The air here is never truly silent. Thoughts are exchanged faster than time itself, while exhaustion is quietly traded for another hour of life.",
+                    clue: "Its origin rests where feathered creatures dwell,\nYet its essence breaks the slumbering spell.\nNo bed is placed, no night is skipped,\nStill, weary adventurers refuse to sleep.",
                     questionIndex: 9
                 },
                 {
                     level: 2,
                     route: "oat",
-                    clue: "Not all chambers were built to contain people. Some were built to contain voices, performances, and worlds that exist only for a moment.",
+                    clue: "Not all worlds are built from blocks. Some are woven from voices, melodies, and stories that exist only until the final applause.",
                     questionIndex: 10
                 },
                 {
                     level: 3,
                     route: "gymkhana",
-                    clue: "Where the campus gathers to move, perform, and compete, a quieter passage stretches toward lives already settled. Seek not the destination, but the road that leads beside it.",
+                    clue: "Here, experience cannot be stored in bottles, strength cannot be borrowed from potions, and victory cannot be crafted. Everything must be earned.",
                     questionIndex: 11
                 },
                 {
                     level: 4,
                     route: "aeroplane",
-                    clue: "Once entrusted to outrun the horizon, it now watches journeys it can no longer join. Seek the relic that remembers motion.",
+                    clue: "Beyond the limits of the Overworld,\nWhere even Elytra would envy its wings,\nLies a creation destined for the skies,\nYet imprisoned by the very ground beneath.",
                     questionIndex: 2
                 },
                 {
                     level: 5,
                     route: "admin-block",
-                    clue: "You have followed echoes, symbols, and forgotten routes. Now seek the structure that governs them all.",
+                    clue: "Every world has its players, but not every player governs the world. Seek the place where rules are established, permissions are granted, and the realm is kept in order.",
                     questionIndex: 8
                 },
                 {
                     level: 6,
                     route: "phoenix-graffiti",
-                    clue: "Not every phoenix rises to the sky. Some remain trapped within walls.",
+                    clue: "Before the realm was frozen, it rose from ashes. Though a new world has emerged, the emblem of its former glory remains untouched, its wings forever etched into the Overworld.",
                     questionIndex: 12
                 },
                 {
                     level: 7,
                     route: "asima",
-                    clue: "The First Seal hides where questions outnumber answers. Beneath bright panels and ordered rows, wisdom is spoken, forgotten, and reborn each hour.",
+                    clue: "As darkness settles across the Overworld,\nShelter awaits those who walk in Alex's footsteps.\nIn a sanctuary named after a master of molecules,\nMysteries linger beyond its walls.\nAnother discovery awaits those who read beginnings.",
                     questionIndex: 14
                 },
                 {
@@ -4347,43 +4347,43 @@ export const TECH_HUNT_SEED_DATA = [
                 {
                     level: 1,
                     route: "nescafe",
-                    clue: "The air here is never truly silent. Thoughts are exchanged faster than time itself, while exhaustion is quietly traded for another hour of life.",
+                    clue: "Its origin rests where feathered creatures dwell,\nYet its essence breaks the slumbering spell.\nNo bed is placed, no night is skipped,\nStill, weary adventurers refuse to sleep.",
                     questionIndex: 13
                 },
                 {
                     level: 2,
                     route: "asima",
-                    clue: "The First Seal hides where questions outnumber answers. Beneath bright panels and ordered rows, wisdom is spoken, forgotten, and reborn each hour.",
+                    clue: "As darkness settles across the Overworld,\nShelter awaits those who walk in Alex's footsteps.\nIn a sanctuary named after a master of molecules,\nMysteries linger beyond its walls.\nAnother discovery awaits those who read beginnings.",
                     questionIndex: 11
                 },
                 {
                     level: 3,
                     route: "aeroplane",
-                    clue: "Once entrusted to outrun the horizon, it now watches journeys it can no longer join. Seek the relic that remembers motion.",
+                    clue: "Beyond the limits of the Overworld,\nWhere even Elytra would envy its wings,\nLies a creation destined for the skies,\nYet imprisoned by the very ground beneath.",
                     questionIndex: 3
                 },
                 {
                     level: 4,
                     route: "gymkhana",
-                    clue: "Where the campus gathers to move, perform, and compete, a quieter passage stretches toward lives already settled. Seek not the destination, but the road that leads beside it.",
+                    clue: "Here, experience cannot be stored in bottles, strength cannot be borrowed from potions, and victory cannot be crafted. Everything must be earned.",
                     questionIndex: 1
                 },
                 {
                     level: 5,
                     route: "oat",
-                    clue: "Not all chambers were built to contain people. Some were built to contain voices, performances, and worlds that exist only for a moment.",
+                    clue: "Not all worlds are built from blocks. Some are woven from voices, melodies, and stories that exist only until the final applause.",
                     questionIndex: 7
                 },
                 {
                     level: 6,
                     route: "admin-block",
-                    clue: "You have followed echoes, symbols, and forgotten routes. Now seek the structure that governs them all.",
+                    clue: "Every world has its players, but not every player governs the world. Seek the place where rules are established, permissions are granted, and the realm is kept in order.",
                     questionIndex: 15
                 },
                 {
                     level: 7,
                     route: "phoenix-graffiti",
-                    clue: "Not every phoenix rises to the sky. Some remain trapped within walls.",
+                    clue: "Before the realm was frozen, it rose from ashes. Though a new world has emerged, the emblem of its former glory remains untouched, its wings forever etched into the Overworld.",
                     questionIndex: 5
                 },
                 {
@@ -4423,43 +4423,43 @@ export const TECH_HUNT_SEED_DATA = [
                 {
                     level: 1,
                     route: "nescafe",
-                    clue: "The air here is never truly silent. Thoughts are exchanged faster than time itself, while exhaustion is quietly traded for another hour of life.",
+                    clue: "Its origin rests where feathered creatures dwell,\nYet its essence breaks the slumbering spell.\nNo bed is placed, no night is skipped,\nStill, weary adventurers refuse to sleep.",
                     questionIndex: 6
                 },
                 {
                     level: 2,
                     route: "aeroplane",
-                    clue: "Once entrusted to outrun the horizon, it now watches journeys it can no longer join. Seek the relic that remembers motion.",
+                    clue: "Beyond the limits of the Overworld,\nWhere even Elytra would envy its wings,\nLies a creation destined for the skies,\nYet imprisoned by the very ground beneath.",
                     questionIndex: 5
                 },
                 {
                     level: 3,
                     route: "oat",
-                    clue: "Not all chambers were built to contain people. Some were built to contain voices, performances, and worlds that exist only for a moment.",
+                    clue: "Not all worlds are built from blocks. Some are woven from voices, melodies, and stories that exist only until the final applause.",
                     questionIndex: 4
                 },
                 {
                     level: 4,
                     route: "gymkhana",
-                    clue: "Where the campus gathers to move, perform, and compete, a quieter passage stretches toward lives already settled. Seek not the destination, but the road that leads beside it.",
+                    clue: "Here, experience cannot be stored in bottles, strength cannot be borrowed from potions, and victory cannot be crafted. Everything must be earned.",
                     questionIndex: 3
                 },
                 {
                     level: 5,
                     route: "phoenix-graffiti",
-                    clue: "Not every phoenix rises to the sky. Some remain trapped within walls.",
+                    clue: "Before the realm was frozen, it rose from ashes. Though a new world has emerged, the emblem of its former glory remains untouched, its wings forever etched into the Overworld.",
                     questionIndex: 2
                 },
                 {
                     level: 6,
                     route: "asima",
-                    clue: "The First Seal hides where questions outnumber answers. Beneath bright panels and ordered rows, wisdom is spoken, forgotten, and reborn each hour.",
+                    clue: "As darkness settles across the Overworld,\nShelter awaits those who walk in Alex's footsteps.\nIn a sanctuary named after a master of molecules,\nMysteries linger beyond its walls.\nAnother discovery awaits those who read beginnings.",
                     questionIndex: 8
                 },
                 {
                     level: 7,
                     route: "admin-block",
-                    clue: "You have followed echoes, symbols, and forgotten routes. Now seek the structure that governs them all.",
+                    clue: "Every world has its players, but not every player governs the world. Seek the place where rules are established, permissions are granted, and the realm is kept in order.",
                     questionIndex: 13
                 },
                 {
@@ -4499,43 +4499,43 @@ export const TECH_HUNT_SEED_DATA = [
                 {
                     level: 1,
                     route: "nescafe",
-                    clue: "The air here is never truly silent. Thoughts are exchanged faster than time itself, while exhaustion is quietly traded for another hour of life.",
+                    clue: "Its origin rests where feathered creatures dwell,\nYet its essence breaks the slumbering spell.\nNo bed is placed, no night is skipped,\nStill, weary adventurers refuse to sleep.",
                     questionIndex: 3
                 },
                 {
                     level: 2,
                     route: "oat",
-                    clue: "Not all chambers were built to contain people. Some were built to contain voices, performances, and worlds that exist only for a moment.",
+                    clue: "Not all worlds are built from blocks. Some are woven from voices, melodies, and stories that exist only until the final applause.",
                     questionIndex: 1
                 },
                 {
                     level: 3,
                     route: "asima",
-                    clue: "The First Seal hides where questions outnumber answers. Beneath bright panels and ordered rows, wisdom is spoken, forgotten, and reborn each hour.",
+                    clue: "As darkness settles across the Overworld,\nShelter awaits those who walk in Alex's footsteps.\nIn a sanctuary named after a master of molecules,\nMysteries linger beyond its walls.\nAnother discovery awaits those who read beginnings.",
                     questionIndex: 14
                 },
                 {
                     level: 4,
                     route: "gymkhana",
-                    clue: "Where the campus gathers to move, perform, and compete, a quieter passage stretches toward lives already settled. Seek not the destination, but the road that leads beside it.",
+                    clue: "Here, experience cannot be stored in bottles, strength cannot be borrowed from potions, and victory cannot be crafted. Everything must be earned.",
                     questionIndex: 9
                 },
                 {
                     level: 5,
                     route: "aeroplane",
-                    clue: "Once entrusted to outrun the horizon, it now watches journeys it can no longer join. Seek the relic that remembers motion.",
+                    clue: "Beyond the limits of the Overworld,\nWhere even Elytra would envy its wings,\nLies a creation destined for the skies,\nYet imprisoned by the very ground beneath.",
                     questionIndex: 12
                 },
                 {
                     level: 6,
                     route: "phoenix-graffiti",
-                    clue: "Not every phoenix rises to the sky. Some remain trapped within walls.",
+                    clue: "Before the realm was frozen, it rose from ashes. Though a new world has emerged, the emblem of its former glory remains untouched, its wings forever etched into the Overworld.",
                     questionIndex: 7
                 },
                 {
                     level: 7,
                     route: "admin-block",
-                    clue: "You have followed echoes, symbols, and forgotten routes. Now seek the structure that governs them all.",
+                    clue: "Every world has its players, but not every player governs the world. Seek the place where rules are established, permissions are granted, and the realm is kept in order.",
                     questionIndex: 11
                 },
                 {
@@ -4575,43 +4575,43 @@ export const TECH_HUNT_SEED_DATA = [
                 {
                     level: 1,
                     route: "nescafe",
-                    clue: "The air here is never truly silent. Thoughts are exchanged faster than time itself, while exhaustion is quietly traded for another hour of life.",
+                    clue: "Its origin rests where feathered creatures dwell,\nYet its essence breaks the slumbering spell.\nNo bed is placed, no night is skipped,\nStill, weary adventurers refuse to sleep.",
                     questionIndex: 7
                 },
                 {
                     level: 2,
                     route: "asima",
-                    clue: "The First Seal hides where questions outnumber answers. Beneath bright panels and ordered rows, wisdom is spoken, forgotten, and reborn each hour.",
+                    clue: "As darkness settles across the Overworld,\nShelter awaits those who walk in Alex's footsteps.\nIn a sanctuary named after a master of molecules,\nMysteries linger beyond its walls.\nAnother discovery awaits those who read beginnings.",
                     questionIndex: 15
                 },
                 {
                     level: 3,
                     route: "phoenix-graffiti",
-                    clue: "Not every phoenix rises to the sky. Some remain trapped within walls.",
+                    clue: "Before the realm was frozen, it rose from ashes. Though a new world has emerged, the emblem of its former glory remains untouched, its wings forever etched into the Overworld.",
                     questionIndex: 9
                 },
                 {
                     level: 4,
                     route: "admin-block",
-                    clue: "You have followed echoes, symbols, and forgotten routes. Now seek the structure that governs them all.",
+                    clue: "Every world has its players, but not every player governs the world. Seek the place where rules are established, permissions are granted, and the realm is kept in order.",
                     questionIndex: 5
                 },
                 {
                     level: 5,
                     route: "aeroplane",
-                    clue: "Once entrusted to outrun the horizon, it now watches journeys it can no longer join. Seek the relic that remembers motion.",
+                    clue: "Beyond the limits of the Overworld,\nWhere even Elytra would envy its wings,\nLies a creation destined for the skies,\nYet imprisoned by the very ground beneath.",
                     questionIndex: 10
                 },
                 {
                     level: 6,
                     route: "oat",
-                    clue: "Not all chambers were built to contain people. Some were built to contain voices, performances, and worlds that exist only for a moment.",
+                    clue: "Not all worlds are built from blocks. Some are woven from voices, melodies, and stories that exist only until the final applause.",
                     questionIndex: 13
                 },
                 {
                     level: 7,
                     route: "gymkhana",
-                    clue: "Where the campus gathers to move, perform, and compete, a quieter passage stretches toward lives already settled. Seek not the destination, but the road that leads beside it.",
+                    clue: "Here, experience cannot be stored in bottles, strength cannot be borrowed from potions, and victory cannot be crafted. Everything must be earned.",
                     questionIndex: 12
                 },
                 {
@@ -4647,43 +4647,43 @@ export const TECH_HUNT_SEED_DATA = [
                 {
                     level: 1,
                     route: "nescafe",
-                    clue: "The air here is never truly silent. Thoughts are exchanged faster than time itself, while exhaustion is quietly traded for another hour of life.",
+                    clue: "Its origin rests where feathered creatures dwell,\nYet its essence breaks the slumbering spell.\nNo bed is placed, no night is skipped,\nStill, weary adventurers refuse to sleep.",
                     questionIndex: 11
                 },
                 {
                     level: 2,
                     route: "admin-block",
-                    clue: "You have followed echoes, symbols, and forgotten routes. Now seek the structure that governs them all.",
+                    clue: "Every world has its players, but not every player governs the world. Seek the place where rules are established, permissions are granted, and the realm is kept in order.",
                     questionIndex: 4
                 },
                 {
                     level: 3,
                     route: "phoenix-graffiti",
-                    clue: "Not every phoenix rises to the sky. Some remain trapped within walls.",
+                    clue: "Before the realm was frozen, it rose from ashes. Though a new world has emerged, the emblem of its former glory remains untouched, its wings forever etched into the Overworld.",
                     questionIndex: 8
                 },
                 {
                     level: 4,
                     route: "aeroplane",
-                    clue: "Once entrusted to outrun the horizon, it now watches journeys it can no longer join. Seek the relic that remembers motion.",
+                    clue: "Beyond the limits of the Overworld,\nWhere even Elytra would envy its wings,\nLies a creation destined for the skies,\nYet imprisoned by the very ground beneath.",
                     questionIndex: 10
                 },
                 {
                     level: 5,
                     route: "gymkhana",
-                    clue: "Where the campus gathers to move, perform, and compete, a quieter passage stretches toward lives already settled. Seek not the destination, but the road that leads beside it.",
+                    clue: "Here, experience cannot be stored in bottles, strength cannot be borrowed from potions, and victory cannot be crafted. Everything must be earned.",
                     questionIndex: 9
                 },
                 {
                     level: 6,
                     route: "asima",
-                    clue: "The First Seal hides where questions outnumber answers. Beneath bright panels and ordered rows, wisdom is spoken, forgotten, and reborn each hour.",
+                    clue: "As darkness settles across the Overworld,\nShelter awaits those who walk in Alex's footsteps.\nIn a sanctuary named after a master of molecules,\nMysteries linger beyond its walls.\nAnother discovery awaits those who read beginnings.",
                     questionIndex: 1
                 },
                 {
                     level: 7,
                     route: "oat",
-                    clue: "Not all chambers were built to contain people. Some were built to contain voices, performances, and worlds that exist only for a moment.",
+                    clue: "Not all worlds are built from blocks. Some are woven from voices, melodies, and stories that exist only until the final applause.",
                     questionIndex: 2
                 },
                 {
@@ -4723,43 +4723,43 @@ export const TECH_HUNT_SEED_DATA = [
                 {
                     level: 1,
                     route: "nescafe",
-                    clue: "The air here is never truly silent. Thoughts are exchanged faster than time itself, while exhaustion is quietly traded for another hour of life.",
+                    clue: "Its origin rests where feathered creatures dwell,\nYet its essence breaks the slumbering spell.\nNo bed is placed, no night is skipped,\nStill, weary adventurers refuse to sleep.",
                     questionIndex: 5
                 },
                 {
                     level: 2,
                     route: "gymkhana",
-                    clue: "Where the campus gathers to move, perform, and compete, a quieter passage stretches toward lives already settled. Seek not the destination, but the road that leads beside it.",
+                    clue: "Here, experience cannot be stored in bottles, strength cannot be borrowed from potions, and victory cannot be crafted. Everything must be earned.",
                     questionIndex: 15
                 },
                 {
                     level: 3,
                     route: "phoenix-graffiti",
-                    clue: "Not every phoenix rises to the sky. Some remain trapped within walls.",
+                    clue: "Before the realm was frozen, it rose from ashes. Though a new world has emerged, the emblem of its former glory remains untouched, its wings forever etched into the Overworld.",
                     questionIndex: 8
                 },
                 {
                     level: 4,
                     route: "oat",
-                    clue: "Not all chambers were built to contain people. Some were built to contain voices, performances, and worlds that exist only for a moment.",
+                    clue: "Not all worlds are built from blocks. Some are woven from voices, melodies, and stories that exist only until the final applause.",
                     questionIndex: 4
                 },
                 {
                     level: 5,
                     route: "admin-block",
-                    clue: "You have followed echoes, symbols, and forgotten routes. Now seek the structure that governs them all.",
+                    clue: "Every world has its players, but not every player governs the world. Seek the place where rules are established, permissions are granted, and the realm is kept in order.",
                     questionIndex: 2
                 },
                 {
                     level: 6,
                     route: "asima",
-                    clue: "The First Seal hides where questions outnumber answers. Beneath bright panels and ordered rows, wisdom is spoken, forgotten, and reborn each hour.",
+                    clue: "As darkness settles across the Overworld,\nShelter awaits those who walk in Alex's footsteps.\nIn a sanctuary named after a master of molecules,\nMysteries linger beyond its walls.\nAnother discovery awaits those who read beginnings.",
                     questionIndex: 3
                 },
                 {
                     level: 7,
                     route: "aeroplane",
-                    clue: "Once entrusted to outrun the horizon, it now watches journeys it can no longer join. Seek the relic that remembers motion.",
+                    clue: "Beyond the limits of the Overworld,\nWhere even Elytra would envy its wings,\nLies a creation destined for the skies,\nYet imprisoned by the very ground beneath.",
                     questionIndex: 6
                 },
                 {
@@ -4799,43 +4799,43 @@ export const TECH_HUNT_SEED_DATA = [
                 {
                     level: 1,
                     route: "oat",
-                    clue: "Not all chambers were built to contain people. Some were built to contain voices, performances, and worlds that exist only for a moment.",
+                    clue: "Not all worlds are built from blocks. Some are woven from voices, melodies, and stories that exist only until the final applause.",
                     questionIndex: 11
                 },
                 {
                     level: 2,
                     route: "phoenix-graffiti",
-                    clue: "Not every phoenix rises to the sky. Some remain trapped within walls.",
+                    clue: "Before the realm was frozen, it rose from ashes. Though a new world has emerged, the emblem of its former glory remains untouched, its wings forever etched into the Overworld.",
                     questionIndex: 3
                 },
                 {
                     level: 3,
                     route: "gymkhana",
-                    clue: "Where the campus gathers to move, perform, and compete, a quieter passage stretches toward lives already settled. Seek not the destination, but the road that leads beside it.",
+                    clue: "Here, experience cannot be stored in bottles, strength cannot be borrowed from potions, and victory cannot be crafted. Everything must be earned.",
                     questionIndex: 8
                 },
                 {
                     level: 4,
                     route: "nescafe",
-                    clue: "The air here is never truly silent. Thoughts are exchanged faster than time itself, while exhaustion is quietly traded for another hour of life.",
+                    clue: "Its origin rests where feathered creatures dwell,\nYet its essence breaks the slumbering spell.\nNo bed is placed, no night is skipped,\nStill, weary adventurers refuse to sleep.",
                     questionIndex: 13
                 },
                 {
                     level: 5,
                     route: "asima",
-                    clue: "The First Seal hides where questions outnumber answers. Beneath bright panels and ordered rows, wisdom is spoken, forgotten, and reborn each hour.",
+                    clue: "As darkness settles across the Overworld,\nShelter awaits those who walk in Alex's footsteps.\nIn a sanctuary named after a master of molecules,\nMysteries linger beyond its walls.\nAnother discovery awaits those who read beginnings.",
                     questionIndex: 7
                 },
                 {
                     level: 6,
                     route: "admin-block",
-                    clue: "You have followed echoes, symbols, and forgotten routes. Now seek the structure that governs them all.",
+                    clue: "Every world has its players, but not every player governs the world. Seek the place where rules are established, permissions are granted, and the realm is kept in order.",
                     questionIndex: 14
                 },
                 {
                     level: 7,
                     route: "aeroplane",
-                    clue: "Once entrusted to outrun the horizon, it now watches journeys it can no longer join. Seek the relic that remembers motion.",
+                    clue: "Beyond the limits of the Overworld,\nWhere even Elytra would envy its wings,\nLies a creation destined for the skies,\nYet imprisoned by the very ground beneath.",
                     questionIndex: 1
                 },
                 {
@@ -4875,43 +4875,43 @@ export const TECH_HUNT_SEED_DATA = [
                 {
                     level: 1,
                     route: "oat",
-                    clue: "Not all chambers were built to contain people. Some were built to contain voices, performances, and worlds that exist only for a moment.",
+                    clue: "Not all worlds are built from blocks. Some are woven from voices, melodies, and stories that exist only until the final applause.",
                     questionIndex: 4
                 },
                 {
                     level: 2,
                     route: "nescafe",
-                    clue: "The air here is never truly silent. Thoughts are exchanged faster than time itself, while exhaustion is quietly traded for another hour of life.",
+                    clue: "Its origin rests where feathered creatures dwell,\nYet its essence breaks the slumbering spell.\nNo bed is placed, no night is skipped,\nStill, weary adventurers refuse to sleep.",
                     questionIndex: 14
                 },
                 {
                     level: 3,
                     route: "asima",
-                    clue: "The First Seal hides where questions outnumber answers. Beneath bright panels and ordered rows, wisdom is spoken, forgotten, and reborn each hour.",
+                    clue: "As darkness settles across the Overworld,\nShelter awaits those who walk in Alex's footsteps.\nIn a sanctuary named after a master of molecules,\nMysteries linger beyond its walls.\nAnother discovery awaits those who read beginnings.",
                     questionIndex: 1
                 },
                 {
                     level: 4,
                     route: "phoenix-graffiti",
-                    clue: "Not every phoenix rises to the sky. Some remain trapped within walls.",
+                    clue: "Before the realm was frozen, it rose from ashes. Though a new world has emerged, the emblem of its former glory remains untouched, its wings forever etched into the Overworld.",
                     questionIndex: 6
                 },
                 {
                     level: 5,
                     route: "aeroplane",
-                    clue: "Once entrusted to outrun the horizon, it now watches journeys it can no longer join. Seek the relic that remembers motion.",
+                    clue: "Beyond the limits of the Overworld,\nWhere even Elytra would envy its wings,\nLies a creation destined for the skies,\nYet imprisoned by the very ground beneath.",
                     questionIndex: 5
                 },
                 {
                     level: 6,
                     route: "admin-block",
-                    clue: "You have followed echoes, symbols, and forgotten routes. Now seek the structure that governs them all.",
+                    clue: "Every world has its players, but not every player governs the world. Seek the place where rules are established, permissions are granted, and the realm is kept in order.",
                     questionIndex: 13
                 },
                 {
                     level: 7,
                     route: "gymkhana",
-                    clue: "Where the campus gathers to move, perform, and compete, a quieter passage stretches toward lives already settled. Seek not the destination, but the road that leads beside it.",
+                    clue: "Here, experience cannot be stored in bottles, strength cannot be borrowed from potions, and victory cannot be crafted. Everything must be earned.",
                     questionIndex: 7
                 },
                 {
@@ -4943,43 +4943,43 @@ export const TECH_HUNT_SEED_DATA = [
                 {
                     level: 1,
                     route: "oat",
-                    clue: "Not all chambers were built to contain people. Some were built to contain voices, performances, and worlds that exist only for a moment.",
+                    clue: "Not all worlds are built from blocks. Some are woven from voices, melodies, and stories that exist only until the final applause.",
                     questionIndex: 12
                 },
                 {
                     level: 2,
                     route: "gymkhana",
-                    clue: "Where the campus gathers to move, perform, and compete, a quieter passage stretches toward lives already settled. Seek not the destination, but the road that leads beside it.",
+                    clue: "Here, experience cannot be stored in bottles, strength cannot be borrowed from potions, and victory cannot be crafted. Everything must be earned.",
                     questionIndex: 13
                 },
                 {
                     level: 3,
                     route: "nescafe",
-                    clue: "The air here is never truly silent. Thoughts are exchanged faster than time itself, while exhaustion is quietly traded for another hour of life.",
+                    clue: "Its origin rests where feathered creatures dwell,\nYet its essence breaks the slumbering spell.\nNo bed is placed, no night is skipped,\nStill, weary adventurers refuse to sleep.",
                     questionIndex: 6
                 },
                 {
                     level: 4,
                     route: "asima",
-                    clue: "The First Seal hides where questions outnumber answers. Beneath bright panels and ordered rows, wisdom is spoken, forgotten, and reborn each hour.",
+                    clue: "As darkness settles across the Overworld,\nShelter awaits those who walk in Alex's footsteps.\nIn a sanctuary named after a master of molecules,\nMysteries linger beyond its walls.\nAnother discovery awaits those who read beginnings.",
                     questionIndex: 15
                 },
                 {
                     level: 5,
                     route: "admin-block",
-                    clue: "You have followed echoes, symbols, and forgotten routes. Now seek the structure that governs them all.",
+                    clue: "Every world has its players, but not every player governs the world. Seek the place where rules are established, permissions are granted, and the realm is kept in order.",
                     questionIndex: 3
                 },
                 {
                     level: 6,
                     route: "aeroplane",
-                    clue: "Once entrusted to outrun the horizon, it now watches journeys it can no longer join. Seek the relic that remembers motion.",
+                    clue: "Beyond the limits of the Overworld,\nWhere even Elytra would envy its wings,\nLies a creation destined for the skies,\nYet imprisoned by the very ground beneath.",
                     questionIndex: 14
                 },
                 {
                     level: 7,
                     route: "phoenix-graffiti",
-                    clue: "Not every phoenix rises to the sky. Some remain trapped within walls.",
+                    clue: "Before the realm was frozen, it rose from ashes. Though a new world has emerged, the emblem of its former glory remains untouched, its wings forever etched into the Overworld.",
                     questionIndex: 9
                 },
                 {
@@ -5011,43 +5011,43 @@ export const TECH_HUNT_SEED_DATA = [
                 {
                     level: 1,
                     route: "oat",
-                    clue: "Not all chambers were built to contain people. Some were built to contain voices, performances, and worlds that exist only for a moment.",
+                    clue: "Not all worlds are built from blocks. Some are woven from voices, melodies, and stories that exist only until the final applause.",
                     questionIndex: 9
                 },
                 {
                     level: 2,
                     route: "asima",
-                    clue: "The First Seal hides where questions outnumber answers. Beneath bright panels and ordered rows, wisdom is spoken, forgotten, and reborn each hour.",
+                    clue: "As darkness settles across the Overworld,\nShelter awaits those who walk in Alex's footsteps.\nIn a sanctuary named after a master of molecules,\nMysteries linger beyond its walls.\nAnother discovery awaits those who read beginnings.",
                     questionIndex: 4
                 },
                 {
                     level: 3,
                     route: "nescafe",
-                    clue: "The air here is never truly silent. Thoughts are exchanged faster than time itself, while exhaustion is quietly traded for another hour of life.",
+                    clue: "Its origin rests where feathered creatures dwell,\nYet its essence breaks the slumbering spell.\nNo bed is placed, no night is skipped,\nStill, weary adventurers refuse to sleep.",
                     questionIndex: 12
                 },
                 {
                     level: 4,
                     route: "gymkhana",
-                    clue: "Where the campus gathers to move, perform, and compete, a quieter passage stretches toward lives already settled. Seek not the destination, but the road that leads beside it.",
+                    clue: "Here, experience cannot be stored in bottles, strength cannot be borrowed from potions, and victory cannot be crafted. Everything must be earned.",
                     questionIndex: 2
                 },
                 {
                     level: 5,
                     route: "phoenix-graffiti",
-                    clue: "Not every phoenix rises to the sky. Some remain trapped within walls.",
+                    clue: "Before the realm was frozen, it rose from ashes. Though a new world has emerged, the emblem of its former glory remains untouched, its wings forever etched into the Overworld.",
                     questionIndex: 15
                 },
                 {
                     level: 6,
                     route: "admin-block",
-                    clue: "You have followed echoes, symbols, and forgotten routes. Now seek the structure that governs them all.",
+                    clue: "Every world has its players, but not every player governs the world. Seek the place where rules are established, permissions are granted, and the realm is kept in order.",
                     questionIndex: 5
                 },
                 {
                     level: 7,
                     route: "aeroplane",
-                    clue: "Once entrusted to outrun the horizon, it now watches journeys it can no longer join. Seek the relic that remembers motion.",
+                    clue: "Beyond the limits of the Overworld,\nWhere even Elytra would envy its wings,\nLies a creation destined for the skies,\nYet imprisoned by the very ground beneath.",
                     questionIndex: 1
                 },
                 {
@@ -5079,43 +5079,43 @@ export const TECH_HUNT_SEED_DATA = [
                 {
                     level: 1,
                     route: "oat",
-                    clue: "Not all chambers were built to contain people. Some were built to contain voices, performances, and worlds that exist only for a moment.",
+                    clue: "Not all worlds are built from blocks. Some are woven from voices, melodies, and stories that exist only until the final applause.",
                     questionIndex: 10
                 },
                 {
                     level: 2,
                     route: "phoenix-graffiti",
-                    clue: "Not every phoenix rises to the sky. Some remain trapped within walls.",
+                    clue: "Before the realm was frozen, it rose from ashes. Though a new world has emerged, the emblem of its former glory remains untouched, its wings forever etched into the Overworld.",
                     questionIndex: 5
                 },
                 {
                     level: 3,
                     route: "aeroplane",
-                    clue: "Once entrusted to outrun the horizon, it now watches journeys it can no longer join. Seek the relic that remembers motion.",
+                    clue: "Beyond the limits of the Overworld,\nWhere even Elytra would envy its wings,\nLies a creation destined for the skies,\nYet imprisoned by the very ground beneath.",
                     questionIndex: 7
                 },
                 {
                     level: 4,
                     route: "admin-block",
-                    clue: "You have followed echoes, symbols, and forgotten routes. Now seek the structure that governs them all.",
+                    clue: "Every world has its players, but not every player governs the world. Seek the place where rules are established, permissions are granted, and the realm is kept in order.",
                     questionIndex: 11
                 },
                 {
                     level: 5,
                     route: "nescafe",
-                    clue: "The air here is never truly silent. Thoughts are exchanged faster than time itself, while exhaustion is quietly traded for another hour of life.",
+                    clue: "Its origin rests where feathered creatures dwell,\nYet its essence breaks the slumbering spell.\nNo bed is placed, no night is skipped,\nStill, weary adventurers refuse to sleep.",
                     questionIndex: 12
                 },
                 {
                     level: 6,
                     route: "asima",
-                    clue: "The First Seal hides where questions outnumber answers. Beneath bright panels and ordered rows, wisdom is spoken, forgotten, and reborn each hour.",
+                    clue: "As darkness settles across the Overworld,\nShelter awaits those who walk in Alex's footsteps.\nIn a sanctuary named after a master of molecules,\nMysteries linger beyond its walls.\nAnother discovery awaits those who read beginnings.",
                     questionIndex: 8
                 },
                 {
                     level: 7,
                     route: "gymkhana",
-                    clue: "Where the campus gathers to move, perform, and compete, a quieter passage stretches toward lives already settled. Seek not the destination, but the road that leads beside it.",
+                    clue: "Here, experience cannot be stored in bottles, strength cannot be borrowed from potions, and victory cannot be crafted. Everything must be earned.",
                     questionIndex: 15
                 },
                 {
@@ -5155,43 +5155,43 @@ export const TECH_HUNT_SEED_DATA = [
                 {
                     level: 1,
                     route: "oat",
-                    clue: "Not all chambers were built to contain people. Some were built to contain voices, performances, and worlds that exist only for a moment.",
+                    clue: "Not all worlds are built from blocks. Some are woven from voices, melodies, and stories that exist only until the final applause.",
                     questionIndex: 8
                 },
                 {
                     level: 2,
                     route: "nescafe",
-                    clue: "The air here is never truly silent. Thoughts are exchanged faster than time itself, while exhaustion is quietly traded for another hour of life.",
+                    clue: "Its origin rests where feathered creatures dwell,\nYet its essence breaks the slumbering spell.\nNo bed is placed, no night is skipped,\nStill, weary adventurers refuse to sleep.",
                     questionIndex: 4
                 },
                 {
                     level: 3,
                     route: "gymkhana",
-                    clue: "Where the campus gathers to move, perform, and compete, a quieter passage stretches toward lives already settled. Seek not the destination, but the road that leads beside it.",
+                    clue: "Here, experience cannot be stored in bottles, strength cannot be borrowed from potions, and victory cannot be crafted. Everything must be earned.",
                     questionIndex: 11
                 },
                 {
                     level: 4,
                     route: "admin-block",
-                    clue: "You have followed echoes, symbols, and forgotten routes. Now seek the structure that governs them all.",
+                    clue: "Every world has its players, but not every player governs the world. Seek the place where rules are established, permissions are granted, and the realm is kept in order.",
                     questionIndex: 14
                 },
                 {
                     level: 5,
                     route: "phoenix-graffiti",
-                    clue: "Not every phoenix rises to the sky. Some remain trapped within walls.",
+                    clue: "Before the realm was frozen, it rose from ashes. Though a new world has emerged, the emblem of its former glory remains untouched, its wings forever etched into the Overworld.",
                     questionIndex: 10
                 },
                 {
                     level: 6,
                     route: "asima",
-                    clue: "The First Seal hides where questions outnumber answers. Beneath bright panels and ordered rows, wisdom is spoken, forgotten, and reborn each hour.",
+                    clue: "As darkness settles across the Overworld,\nShelter awaits those who walk in Alex's footsteps.\nIn a sanctuary named after a master of molecules,\nMysteries linger beyond its walls.\nAnother discovery awaits those who read beginnings.",
                     questionIndex: 9
                 },
                 {
                     level: 7,
                     route: "aeroplane",
-                    clue: "Once entrusted to outrun the horizon, it now watches journeys it can no longer join. Seek the relic that remembers motion.",
+                    clue: "Beyond the limits of the Overworld,\nWhere even Elytra would envy its wings,\nLies a creation destined for the skies,\nYet imprisoned by the very ground beneath.",
                     questionIndex: 13
                 },
                 {
@@ -5231,43 +5231,43 @@ export const TECH_HUNT_SEED_DATA = [
                 {
                     level: 1,
                     route: "oat",
-                    clue: "Not all chambers were built to contain people. Some were built to contain voices, performances, and worlds that exist only for a moment.",
+                    clue: "Not all worlds are built from blocks. Some are woven from voices, melodies, and stories that exist only until the final applause.",
                     questionIndex: 2
                 },
                 {
                     level: 2,
                     route: "asima",
-                    clue: "The First Seal hides where questions outnumber answers. Beneath bright panels and ordered rows, wisdom is spoken, forgotten, and reborn each hour.",
+                    clue: "As darkness settles across the Overworld,\nShelter awaits those who walk in Alex's footsteps.\nIn a sanctuary named after a master of molecules,\nMysteries linger beyond its walls.\nAnother discovery awaits those who read beginnings.",
                     questionIndex: 12
                 },
                 {
                     level: 3,
                     route: "nescafe",
-                    clue: "The air here is never truly silent. Thoughts are exchanged faster than time itself, while exhaustion is quietly traded for another hour of life.",
+                    clue: "Its origin rests where feathered creatures dwell,\nYet its essence breaks the slumbering spell.\nNo bed is placed, no night is skipped,\nStill, weary adventurers refuse to sleep.",
                     questionIndex: 1
                 },
                 {
                     level: 4,
                     route: "admin-block",
-                    clue: "You have followed echoes, symbols, and forgotten routes. Now seek the structure that governs them all.",
+                    clue: "Every world has its players, but not every player governs the world. Seek the place where rules are established, permissions are granted, and the realm is kept in order.",
                     questionIndex: 9
                 },
                 {
                     level: 5,
                     route: "aeroplane",
-                    clue: "Once entrusted to outrun the horizon, it now watches journeys it can no longer join. Seek the relic that remembers motion.",
+                    clue: "Beyond the limits of the Overworld,\nWhere even Elytra would envy its wings,\nLies a creation destined for the skies,\nYet imprisoned by the very ground beneath.",
                     questionIndex: 6
                 },
                 {
                     level: 6,
                     route: "phoenix-graffiti",
-                    clue: "Not every phoenix rises to the sky. Some remain trapped within walls.",
+                    clue: "Before the realm was frozen, it rose from ashes. Though a new world has emerged, the emblem of its former glory remains untouched, its wings forever etched into the Overworld.",
                     questionIndex: 4
                 },
                 {
                     level: 7,
                     route: "gymkhana",
-                    clue: "Where the campus gathers to move, perform, and compete, a quieter passage stretches toward lives already settled. Seek not the destination, but the road that leads beside it.",
+                    clue: "Here, experience cannot be stored in bottles, strength cannot be borrowed from potions, and victory cannot be crafted. Everything must be earned.",
                     questionIndex: 14
                 },
                 {
@@ -5307,43 +5307,43 @@ export const TECH_HUNT_SEED_DATA = [
                 {
                     level: 1,
                     route: "oat",
-                    clue: "Not all chambers were built to contain people. Some were built to contain voices, performances, and worlds that exist only for a moment.",
+                    clue: "Not all worlds are built from blocks. Some are woven from voices, melodies, and stories that exist only until the final applause.",
                     questionIndex: 13
                 },
                 {
                     level: 2,
                     route: "nescafe",
-                    clue: "The air here is never truly silent. Thoughts are exchanged faster than time itself, while exhaustion is quietly traded for another hour of life.",
+                    clue: "Its origin rests where feathered creatures dwell,\nYet its essence breaks the slumbering spell.\nNo bed is placed, no night is skipped,\nStill, weary adventurers refuse to sleep.",
                     questionIndex: 7
                 },
                 {
                     level: 3,
                     route: "admin-block",
-                    clue: "You have followed echoes, symbols, and forgotten routes. Now seek the structure that governs them all.",
+                    clue: "Every world has its players, but not every player governs the world. Seek the place where rules are established, permissions are granted, and the realm is kept in order.",
                     questionIndex: 10
                 },
                 {
                     level: 4,
                     route: "phoenix-graffiti",
-                    clue: "Not every phoenix rises to the sky. Some remain trapped within walls.",
+                    clue: "Before the realm was frozen, it rose from ashes. Though a new world has emerged, the emblem of its former glory remains untouched, its wings forever etched into the Overworld.",
                     questionIndex: 11
                 },
                 {
                     level: 5,
                     route: "aeroplane",
-                    clue: "Once entrusted to outrun the horizon, it now watches journeys it can no longer join. Seek the relic that remembers motion.",
+                    clue: "Beyond the limits of the Overworld,\nWhere even Elytra would envy its wings,\nLies a creation destined for the skies,\nYet imprisoned by the very ground beneath.",
                     questionIndex: 3
                 },
                 {
                     level: 6,
                     route: "gymkhana",
-                    clue: "Where the campus gathers to move, perform, and compete, a quieter passage stretches toward lives already settled. Seek not the destination, but the road that leads beside it.",
+                    clue: "Here, experience cannot be stored in bottles, strength cannot be borrowed from potions, and victory cannot be crafted. Everything must be earned.",
                     questionIndex: 2
                 },
                 {
                     level: 7,
                     route: "asima",
-                    clue: "The First Seal hides where questions outnumber answers. Beneath bright panels and ordered rows, wisdom is spoken, forgotten, and reborn each hour.",
+                    clue: "As darkness settles across the Overworld,\nShelter awaits those who walk in Alex's footsteps.\nIn a sanctuary named after a master of molecules,\nMysteries linger beyond its walls.\nAnother discovery awaits those who read beginnings.",
                     questionIndex: 6
                 },
                 {
@@ -5383,43 +5383,43 @@ export const TECH_HUNT_SEED_DATA = [
                 {
                     level: 1,
                     route: "oat",
-                    clue: "Not all chambers were built to contain people. Some were built to contain voices, performances, and worlds that exist only for a moment.",
+                    clue: "Not all worlds are built from blocks. Some are woven from voices, melodies, and stories that exist only until the final applause.",
                     questionIndex: 14
                 },
                 {
                     level: 2,
                     route: "asima",
-                    clue: "The First Seal hides where questions outnumber answers. Beneath bright panels and ordered rows, wisdom is spoken, forgotten, and reborn each hour.",
+                    clue: "As darkness settles across the Overworld,\nShelter awaits those who walk in Alex's footsteps.\nIn a sanctuary named after a master of molecules,\nMysteries linger beyond its walls.\nAnother discovery awaits those who read beginnings.",
                     questionIndex: 10
                 },
                 {
                     level: 3,
                     route: "phoenix-graffiti",
-                    clue: "Not every phoenix rises to the sky. Some remain trapped within walls.",
+                    clue: "Before the realm was frozen, it rose from ashes. Though a new world has emerged, the emblem of its former glory remains untouched, its wings forever etched into the Overworld.",
                     questionIndex: 13
                 },
                 {
                     level: 4,
                     route: "nescafe",
-                    clue: "The air here is never truly silent. Thoughts are exchanged faster than time itself, while exhaustion is quietly traded for another hour of life.",
+                    clue: "Its origin rests where feathered creatures dwell,\nYet its essence breaks the slumbering spell.\nNo bed is placed, no night is skipped,\nStill, weary adventurers refuse to sleep.",
                     questionIndex: 2
                 },
                 {
                     level: 5,
                     route: "gymkhana",
-                    clue: "Where the campus gathers to move, perform, and compete, a quieter passage stretches toward lives already settled. Seek not the destination, but the road that leads beside it.",
+                    clue: "Here, experience cannot be stored in bottles, strength cannot be borrowed from potions, and victory cannot be crafted. Everything must be earned.",
                     questionIndex: 4
                 },
                 {
                     level: 6,
                     route: "admin-block",
-                    clue: "You have followed echoes, symbols, and forgotten routes. Now seek the structure that governs them all.",
+                    clue: "Every world has its players, but not every player governs the world. Seek the place where rules are established, permissions are granted, and the realm is kept in order.",
                     questionIndex: 8
                 },
                 {
                     level: 7,
                     route: "aeroplane",
-                    clue: "Once entrusted to outrun the horizon, it now watches journeys it can no longer join. Seek the relic that remembers motion.",
+                    clue: "Beyond the limits of the Overworld,\nWhere even Elytra would envy its wings,\nLies a creation destined for the skies,\nYet imprisoned by the very ground beneath.",
                     questionIndex: 3
                 },
                 {
@@ -5459,43 +5459,43 @@ export const TECH_HUNT_SEED_DATA = [
                 {
                     level: 1,
                     route: "oat",
-                    clue: "Not all chambers were built to contain people. Some were built to contain voices, performances, and worlds that exist only for a moment.",
+                    clue: "Not all worlds are built from blocks. Some are woven from voices, melodies, and stories that exist only until the final applause.",
                     questionIndex: 6
                 },
                 {
                     level: 2,
                     route: "phoenix-graffiti",
-                    clue: "Not every phoenix rises to the sky. Some remain trapped within walls.",
+                    clue: "Before the realm was frozen, it rose from ashes. Though a new world has emerged, the emblem of its former glory remains untouched, its wings forever etched into the Overworld.",
                     questionIndex: 7
                 },
                 {
                     level: 3,
                     route: "nescafe",
-                    clue: "The air here is never truly silent. Thoughts are exchanged faster than time itself, while exhaustion is quietly traded for another hour of life.",
+                    clue: "Its origin rests where feathered creatures dwell,\nYet its essence breaks the slumbering spell.\nNo bed is placed, no night is skipped,\nStill, weary adventurers refuse to sleep.",
                     questionIndex: 15
                 },
                 {
                     level: 4,
                     route: "admin-block",
-                    clue: "You have followed echoes, symbols, and forgotten routes. Now seek the structure that governs them all.",
+                    clue: "Every world has its players, but not every player governs the world. Seek the place where rules are established, permissions are granted, and the realm is kept in order.",
                     questionIndex: 12
                 },
                 {
                     level: 5,
                     route: "gymkhana",
-                    clue: "Where the campus gathers to move, perform, and compete, a quieter passage stretches toward lives already settled. Seek not the destination, but the road that leads beside it.",
+                    clue: "Here, experience cannot be stored in bottles, strength cannot be borrowed from potions, and victory cannot be crafted. Everything must be earned.",
                     questionIndex: 1
                 },
                 {
                     level: 6,
                     route: "aeroplane",
-                    clue: "Once entrusted to outrun the horizon, it now watches journeys it can no longer join. Seek the relic that remembers motion.",
+                    clue: "Beyond the limits of the Overworld,\nWhere even Elytra would envy its wings,\nLies a creation destined for the skies,\nYet imprisoned by the very ground beneath.",
                     questionIndex: 11
                 },
                 {
                     level: 7,
                     route: "asima",
-                    clue: "The First Seal hides where questions outnumber answers. Beneath bright panels and ordered rows, wisdom is spoken, forgotten, and reborn each hour.",
+                    clue: "As darkness settles across the Overworld,\nShelter awaits those who walk in Alex's footsteps.\nIn a sanctuary named after a master of molecules,\nMysteries linger beyond its walls.\nAnother discovery awaits those who read beginnings.",
                     questionIndex: 8
                 },
                 {
@@ -5535,43 +5535,43 @@ export const TECH_HUNT_SEED_DATA = [
                 {
                     level: 1,
                     route: "oat",
-                    clue: "Not all chambers were built to contain people. Some were built to contain voices, performances, and worlds that exist only for a moment.",
+                    clue: "Not all worlds are built from blocks. Some are woven from voices, melodies, and stories that exist only until the final applause.",
                     questionIndex: 1
                 },
                 {
                     level: 2,
                     route: "nescafe",
-                    clue: "The air here is never truly silent. Thoughts are exchanged faster than time itself, while exhaustion is quietly traded for another hour of life.",
+                    clue: "Its origin rests where feathered creatures dwell,\nYet its essence breaks the slumbering spell.\nNo bed is placed, no night is skipped,\nStill, weary adventurers refuse to sleep.",
                     questionIndex: 13
                 },
                 {
                     level: 3,
                     route: "admin-block",
-                    clue: "You have followed echoes, symbols, and forgotten routes. Now seek the structure that governs them all.",
+                    clue: "Every world has its players, but not every player governs the world. Seek the place where rules are established, permissions are granted, and the realm is kept in order.",
                     questionIndex: 9
                 },
                 {
                     level: 4,
                     route: "aeroplane",
-                    clue: "Once entrusted to outrun the horizon, it now watches journeys it can no longer join. Seek the relic that remembers motion.",
+                    clue: "Beyond the limits of the Overworld,\nWhere even Elytra would envy its wings,\nLies a creation destined for the skies,\nYet imprisoned by the very ground beneath.",
                     questionIndex: 4
                 },
                 {
                     level: 5,
                     route: "asima",
-                    clue: "The First Seal hides where questions outnumber answers. Beneath bright panels and ordered rows, wisdom is spoken, forgotten, and reborn each hour.",
+                    clue: "As darkness settles across the Overworld,\nShelter awaits those who walk in Alex's footsteps.\nIn a sanctuary named after a master of molecules,\nMysteries linger beyond its walls.\nAnother discovery awaits those who read beginnings.",
                     questionIndex: 11
                 },
                 {
                     level: 6,
                     route: "gymkhana",
-                    clue: "Where the campus gathers to move, perform, and compete, a quieter passage stretches toward lives already settled. Seek not the destination, but the road that leads beside it.",
+                    clue: "Here, experience cannot be stored in bottles, strength cannot be borrowed from potions, and victory cannot be crafted. Everything must be earned.",
                     questionIndex: 5
                 },
                 {
                     level: 7,
                     route: "phoenix-graffiti",
-                    clue: "Not every phoenix rises to the sky. Some remain trapped within walls.",
+                    clue: "Before the realm was frozen, it rose from ashes. Though a new world has emerged, the emblem of its former glory remains untouched, its wings forever etched into the Overworld.",
                     questionIndex: 10
                 },
                 {
@@ -5611,43 +5611,43 @@ export const TECH_HUNT_SEED_DATA = [
                 {
                     level: 1,
                     route: "oat",
-                    clue: "Not all chambers were built to contain people. Some were built to contain voices, performances, and worlds that exist only for a moment.",
+                    clue: "Not all worlds are built from blocks. Some are woven from voices, melodies, and stories that exist only until the final applause.",
                     questionIndex: 3
                 },
                 {
                     level: 2,
                     route: "aeroplane",
-                    clue: "Once entrusted to outrun the horizon, it now watches journeys it can no longer join. Seek the relic that remembers motion.",
+                    clue: "Beyond the limits of the Overworld,\nWhere even Elytra would envy its wings,\nLies a creation destined for the skies,\nYet imprisoned by the very ground beneath.",
                     questionIndex: 2
                 },
                 {
                     level: 3,
                     route: "gymkhana",
-                    clue: "Where the campus gathers to move, perform, and compete, a quieter passage stretches toward lives already settled. Seek not the destination, but the road that leads beside it.",
+                    clue: "Here, experience cannot be stored in bottles, strength cannot be borrowed from potions, and victory cannot be crafted. Everything must be earned.",
                     questionIndex: 6
                 },
                 {
                     level: 4,
                     route: "phoenix-graffiti",
-                    clue: "Not every phoenix rises to the sky. Some remain trapped within walls.",
+                    clue: "Before the realm was frozen, it rose from ashes. Though a new world has emerged, the emblem of its former glory remains untouched, its wings forever etched into the Overworld.",
                     questionIndex: 7
                 },
                 {
                     level: 5,
                     route: "asima",
-                    clue: "The First Seal hides where questions outnumber answers. Beneath bright panels and ordered rows, wisdom is spoken, forgotten, and reborn each hour.",
+                    clue: "As darkness settles across the Overworld,\nShelter awaits those who walk in Alex's footsteps.\nIn a sanctuary named after a master of molecules,\nMysteries linger beyond its walls.\nAnother discovery awaits those who read beginnings.",
                     questionIndex: 8
                 },
                 {
                     level: 6,
                     route: "admin-block",
-                    clue: "You have followed echoes, symbols, and forgotten routes. Now seek the structure that governs them all.",
+                    clue: "Every world has its players, but not every player governs the world. Seek the place where rules are established, permissions are granted, and the realm is kept in order.",
                     questionIndex: 15
                 },
                 {
                     level: 7,
                     route: "nescafe",
-                    clue: "The air here is never truly silent. Thoughts are exchanged faster than time itself, while exhaustion is quietly traded for another hour of life.",
+                    clue: "Its origin rests where feathered creatures dwell,\nYet its essence breaks the slumbering spell.\nNo bed is placed, no night is skipped,\nStill, weary adventurers refuse to sleep.",
                     questionIndex: 12
                 },
                 {
@@ -5687,43 +5687,43 @@ export const TECH_HUNT_SEED_DATA = [
                 {
                     level: 1,
                     route: "oat",
-                    clue: "Not all chambers were built to contain people. Some were built to contain voices, performances, and worlds that exist only for a moment.",
+                    clue: "Not all worlds are built from blocks. Some are woven from voices, melodies, and stories that exist only until the final applause.",
                     questionIndex: 15
                 },
                 {
                     level: 2,
                     route: "gymkhana",
-                    clue: "Where the campus gathers to move, perform, and compete, a quieter passage stretches toward lives already settled. Seek not the destination, but the road that leads beside it.",
+                    clue: "Here, experience cannot be stored in bottles, strength cannot be borrowed from potions, and victory cannot be crafted. Everything must be earned.",
                     questionIndex: 8
                 },
                 {
                     level: 3,
                     route: "phoenix-graffiti",
-                    clue: "Not every phoenix rises to the sky. Some remain trapped within walls.",
+                    clue: "Before the realm was frozen, it rose from ashes. Though a new world has emerged, the emblem of its former glory remains untouched, its wings forever etched into the Overworld.",
                     questionIndex: 10
                 },
                 {
                     level: 4,
                     route: "aeroplane",
-                    clue: "Once entrusted to outrun the horizon, it now watches journeys it can no longer join. Seek the relic that remembers motion.",
+                    clue: "Beyond the limits of the Overworld,\nWhere even Elytra would envy its wings,\nLies a creation destined for the skies,\nYet imprisoned by the very ground beneath.",
                     questionIndex: 12
                 },
                 {
                     level: 5,
                     route: "nescafe",
-                    clue: "The air here is never truly silent. Thoughts are exchanged faster than time itself, while exhaustion is quietly traded for another hour of life.",
+                    clue: "Its origin rests where feathered creatures dwell,\nYet its essence breaks the slumbering spell.\nNo bed is placed, no night is skipped,\nStill, weary adventurers refuse to sleep.",
                     questionIndex: 1
                 },
                 {
                     level: 6,
                     route: "admin-block",
-                    clue: "You have followed echoes, symbols, and forgotten routes. Now seek the structure that governs them all.",
+                    clue: "Every world has its players, but not every player governs the world. Seek the place where rules are established, permissions are granted, and the realm is kept in order.",
                     questionIndex: 7
                 },
                 {
                     level: 7,
                     route: "asima",
-                    clue: "The First Seal hides where questions outnumber answers. Beneath bright panels and ordered rows, wisdom is spoken, forgotten, and reborn each hour.",
+                    clue: "As darkness settles across the Overworld,\nShelter awaits those who walk in Alex's footsteps.\nIn a sanctuary named after a master of molecules,\nMysteries linger beyond its walls.\nAnother discovery awaits those who read beginnings.",
                     questionIndex: 11
                 },
                 {
@@ -5763,43 +5763,43 @@ export const TECH_HUNT_SEED_DATA = [
                 {
                     level: 1,
                     route: "phoenix-graffiti",
-                    clue: "Not every phoenix rises to the sky. Some remain trapped within walls.",
+                    clue: "Before the realm was frozen, it rose from ashes. Though a new world has emerged, the emblem of its former glory remains untouched, its wings forever etched into the Overworld.",
                     questionIndex: 2
                 },
                 {
                     level: 2,
                     route: "nescafe",
-                    clue: "The air here is never truly silent. Thoughts are exchanged faster than time itself, while exhaustion is quietly traded for another hour of life.",
+                    clue: "Its origin rests where feathered creatures dwell,\nYet its essence breaks the slumbering spell.\nNo bed is placed, no night is skipped,\nStill, weary adventurers refuse to sleep.",
                     questionIndex: 9
                 },
                 {
                     level: 3,
                     route: "gymkhana",
-                    clue: "Where the campus gathers to move, perform, and compete, a quieter passage stretches toward lives already settled. Seek not the destination, but the road that leads beside it.",
+                    clue: "Here, experience cannot be stored in bottles, strength cannot be borrowed from potions, and victory cannot be crafted. Everything must be earned.",
                     questionIndex: 5
                 },
                 {
                     level: 4,
                     route: "oat",
-                    clue: "Not all chambers were built to contain people. Some were built to contain voices, performances, and worlds that exist only for a moment.",
+                    clue: "Not all worlds are built from blocks. Some are woven from voices, melodies, and stories that exist only until the final applause.",
                     questionIndex: 3
                 },
                 {
                     level: 5,
                     route: "asima",
-                    clue: "The First Seal hides where questions outnumber answers. Beneath bright panels and ordered rows, wisdom is spoken, forgotten, and reborn each hour.",
+                    clue: "As darkness settles across the Overworld,\nShelter awaits those who walk in Alex's footsteps.\nIn a sanctuary named after a master of molecules,\nMysteries linger beyond its walls.\nAnother discovery awaits those who read beginnings.",
                     questionIndex: 13
                 },
                 {
                     level: 6,
                     route: "admin-block",
-                    clue: "You have followed echoes, symbols, and forgotten routes. Now seek the structure that governs them all.",
+                    clue: "Every world has its players, but not every player governs the world. Seek the place where rules are established, permissions are granted, and the realm is kept in order.",
                     questionIndex: 4
                 },
                 {
                     level: 7,
                     route: "aeroplane",
-                    clue: "Once entrusted to outrun the horizon, it now watches journeys it can no longer join. Seek the relic that remembers motion.",
+                    clue: "Beyond the limits of the Overworld,\nWhere even Elytra would envy its wings,\nLies a creation destined for the skies,\nYet imprisoned by the very ground beneath.",
                     questionIndex: 14
                 },
                 {
@@ -5839,43 +5839,43 @@ export const TECH_HUNT_SEED_DATA = [
                 {
                     level: 1,
                     route: "phoenix-graffiti",
-                    clue: "Not every phoenix rises to the sky. Some remain trapped within walls.",
+                    clue: "Before the realm was frozen, it rose from ashes. Though a new world has emerged, the emblem of its former glory remains untouched, its wings forever etched into the Overworld.",
                     questionIndex: 8
                 },
                 {
                     level: 2,
                     route: "oat",
-                    clue: "Not all chambers were built to contain people. Some were built to contain voices, performances, and worlds that exist only for a moment.",
+                    clue: "Not all worlds are built from blocks. Some are woven from voices, melodies, and stories that exist only until the final applause.",
                     questionIndex: 5
                 },
                 {
                     level: 3,
                     route: "asima",
-                    clue: "The First Seal hides where questions outnumber answers. Beneath bright panels and ordered rows, wisdom is spoken, forgotten, and reborn each hour.",
+                    clue: "As darkness settles across the Overworld,\nShelter awaits those who walk in Alex's footsteps.\nIn a sanctuary named after a master of molecules,\nMysteries linger beyond its walls.\nAnother discovery awaits those who read beginnings.",
                     questionIndex: 13
                 },
                 {
                     level: 4,
                     route: "gymkhana",
-                    clue: "Where the campus gathers to move, perform, and compete, a quieter passage stretches toward lives already settled. Seek not the destination, but the road that leads beside it.",
+                    clue: "Here, experience cannot be stored in bottles, strength cannot be borrowed from potions, and victory cannot be crafted. Everything must be earned.",
                     questionIndex: 1
                 },
                 {
                     level: 5,
                     route: "aeroplane",
-                    clue: "Once entrusted to outrun the horizon, it now watches journeys it can no longer join. Seek the relic that remembers motion.",
+                    clue: "Beyond the limits of the Overworld,\nWhere even Elytra would envy its wings,\nLies a creation destined for the skies,\nYet imprisoned by the very ground beneath.",
                     questionIndex: 14
                 },
                 {
                     level: 6,
                     route: "nescafe",
-                    clue: "The air here is never truly silent. Thoughts are exchanged faster than time itself, while exhaustion is quietly traded for another hour of life.",
+                    clue: "Its origin rests where feathered creatures dwell,\nYet its essence breaks the slumbering spell.\nNo bed is placed, no night is skipped,\nStill, weary adventurers refuse to sleep.",
                     questionIndex: 15
                 },
                 {
                     level: 7,
                     route: "admin-block",
-                    clue: "You have followed echoes, symbols, and forgotten routes. Now seek the structure that governs them all.",
+                    clue: "Every world has its players, but not every player governs the world. Seek the place where rules are established, permissions are granted, and the realm is kept in order.",
                     questionIndex: 2
                 },
                 {
@@ -5907,43 +5907,43 @@ export const TECH_HUNT_SEED_DATA = [
                 {
                     level: 1,
                     route: "phoenix-graffiti",
-                    clue: "Not every phoenix rises to the sky. Some remain trapped within walls.",
+                    clue: "Before the realm was frozen, it rose from ashes. Though a new world has emerged, the emblem of its former glory remains untouched, its wings forever etched into the Overworld.",
                     questionIndex: 10
                 },
                 {
                     level: 2,
                     route: "aeroplane",
-                    clue: "Once entrusted to outrun the horizon, it now watches journeys it can no longer join. Seek the relic that remembers motion.",
+                    clue: "Beyond the limits of the Overworld,\nWhere even Elytra would envy its wings,\nLies a creation destined for the skies,\nYet imprisoned by the very ground beneath.",
                     questionIndex: 11
                 },
                 {
                     level: 3,
                     route: "admin-block",
-                    clue: "You have followed echoes, symbols, and forgotten routes. Now seek the structure that governs them all.",
+                    clue: "Every world has its players, but not every player governs the world. Seek the place where rules are established, permissions are granted, and the realm is kept in order.",
                     questionIndex: 1
                 },
                 {
                     level: 4,
                     route: "asima",
-                    clue: "The First Seal hides where questions outnumber answers. Beneath bright panels and ordered rows, wisdom is spoken, forgotten, and reborn each hour.",
+                    clue: "As darkness settles across the Overworld,\nShelter awaits those who walk in Alex's footsteps.\nIn a sanctuary named after a master of molecules,\nMysteries linger beyond its walls.\nAnother discovery awaits those who read beginnings.",
                     questionIndex: 14
                 },
                 {
                     level: 5,
                     route: "nescafe",
-                    clue: "The air here is never truly silent. Thoughts are exchanged faster than time itself, while exhaustion is quietly traded for another hour of life.",
+                    clue: "Its origin rests where feathered creatures dwell,\nYet its essence breaks the slumbering spell.\nNo bed is placed, no night is skipped,\nStill, weary adventurers refuse to sleep.",
                     questionIndex: 2
                 },
                 {
                     level: 6,
                     route: "oat",
-                    clue: "Not all chambers were built to contain people. Some were built to contain voices, performances, and worlds that exist only for a moment.",
+                    clue: "Not all worlds are built from blocks. Some are woven from voices, melodies, and stories that exist only until the final applause.",
                     questionIndex: 6
                 },
                 {
                     level: 7,
                     route: "gymkhana",
-                    clue: "Where the campus gathers to move, perform, and compete, a quieter passage stretches toward lives already settled. Seek not the destination, but the road that leads beside it.",
+                    clue: "Here, experience cannot be stored in bottles, strength cannot be borrowed from potions, and victory cannot be crafted. Everything must be earned.",
                     questionIndex: 3
                 },
                 {
@@ -5979,43 +5979,43 @@ export const TECH_HUNT_SEED_DATA = [
                 {
                     level: 1,
                     route: "phoenix-graffiti",
-                    clue: "Not every phoenix rises to the sky. Some remain trapped within walls.",
+                    clue: "Before the realm was frozen, it rose from ashes. Though a new world has emerged, the emblem of its former glory remains untouched, its wings forever etched into the Overworld.",
                     questionIndex: 11
                 },
                 {
                     level: 2,
                     route: "gymkhana",
-                    clue: "Where the campus gathers to move, perform, and compete, a quieter passage stretches toward lives already settled. Seek not the destination, but the road that leads beside it.",
+                    clue: "Here, experience cannot be stored in bottles, strength cannot be borrowed from potions, and victory cannot be crafted. Everything must be earned.",
                     questionIndex: 6
                 },
                 {
                     level: 3,
                     route: "admin-block",
-                    clue: "You have followed echoes, symbols, and forgotten routes. Now seek the structure that governs them all.",
+                    clue: "Every world has its players, but not every player governs the world. Seek the place where rules are established, permissions are granted, and the realm is kept in order.",
                     questionIndex: 7
                 },
                 {
                     level: 4,
                     route: "aeroplane",
-                    clue: "Once entrusted to outrun the horizon, it now watches journeys it can no longer join. Seek the relic that remembers motion.",
+                    clue: "Beyond the limits of the Overworld,\nWhere even Elytra would envy its wings,\nLies a creation destined for the skies,\nYet imprisoned by the very ground beneath.",
                     questionIndex: 5
                 },
                 {
                     level: 5,
                     route: "oat",
-                    clue: "Not all chambers were built to contain people. Some were built to contain voices, performances, and worlds that exist only for a moment.",
+                    clue: "Not all worlds are built from blocks. Some are woven from voices, melodies, and stories that exist only until the final applause.",
                     questionIndex: 10
                 },
                 {
                     level: 6,
                     route: "asima",
-                    clue: "The First Seal hides where questions outnumber answers. Beneath bright panels and ordered rows, wisdom is spoken, forgotten, and reborn each hour.",
+                    clue: "As darkness settles across the Overworld,\nShelter awaits those who walk in Alex's footsteps.\nIn a sanctuary named after a master of molecules,\nMysteries linger beyond its walls.\nAnother discovery awaits those who read beginnings.",
                     questionIndex: 3
                 },
                 {
                     level: 7,
                     route: "nescafe",
-                    clue: "The air here is never truly silent. Thoughts are exchanged faster than time itself, while exhaustion is quietly traded for another hour of life.",
+                    clue: "Its origin rests where feathered creatures dwell,\nYet its essence breaks the slumbering spell.\nNo bed is placed, no night is skipped,\nStill, weary adventurers refuse to sleep.",
                     questionIndex: 8
                 },
                 {
@@ -6051,43 +6051,43 @@ export const TECH_HUNT_SEED_DATA = [
                 {
                     level: 1,
                     route: "phoenix-graffiti",
-                    clue: "Not every phoenix rises to the sky. Some remain trapped within walls.",
+                    clue: "Before the realm was frozen, it rose from ashes. Though a new world has emerged, the emblem of its former glory remains untouched, its wings forever etched into the Overworld.",
                     questionIndex: 7
                 },
                 {
                     level: 2,
                     route: "oat",
-                    clue: "Not all chambers were built to contain people. Some were built to contain voices, performances, and worlds that exist only for a moment.",
+                    clue: "Not all worlds are built from blocks. Some are woven from voices, melodies, and stories that exist only until the final applause.",
                     questionIndex: 15
                 },
                 {
                     level: 3,
                     route: "asima",
-                    clue: "The First Seal hides where questions outnumber answers. Beneath bright panels and ordered rows, wisdom is spoken, forgotten, and reborn each hour.",
+                    clue: "As darkness settles across the Overworld,\nShelter awaits those who walk in Alex's footsteps.\nIn a sanctuary named after a master of molecules,\nMysteries linger beyond its walls.\nAnother discovery awaits those who read beginnings.",
                     questionIndex: 5
                 },
                 {
                     level: 4,
                     route: "nescafe",
-                    clue: "The air here is never truly silent. Thoughts are exchanged faster than time itself, while exhaustion is quietly traded for another hour of life.",
+                    clue: "Its origin rests where feathered creatures dwell,\nYet its essence breaks the slumbering spell.\nNo bed is placed, no night is skipped,\nStill, weary adventurers refuse to sleep.",
                     questionIndex: 3
                 },
                 {
                     level: 5,
                     route: "gymkhana",
-                    clue: "Where the campus gathers to move, perform, and compete, a quieter passage stretches toward lives already settled. Seek not the destination, but the road that leads beside it.",
+                    clue: "Here, experience cannot be stored in bottles, strength cannot be borrowed from potions, and victory cannot be crafted. Everything must be earned.",
                     questionIndex: 11
                 },
                 {
                     level: 6,
                     route: "aeroplane",
-                    clue: "Once entrusted to outrun the horizon, it now watches journeys it can no longer join. Seek the relic that remembers motion.",
+                    clue: "Beyond the limits of the Overworld,\nWhere even Elytra would envy its wings,\nLies a creation destined for the skies,\nYet imprisoned by the very ground beneath.",
                     questionIndex: 9
                 },
                 {
                     level: 7,
                     route: "admin-block",
-                    clue: "You have followed echoes, symbols, and forgotten routes. Now seek the structure that governs them all.",
+                    clue: "Every world has its players, but not every player governs the world. Seek the place where rules are established, permissions are granted, and the realm is kept in order.",
                     questionIndex: 12
                 },
                 {
@@ -6127,43 +6127,43 @@ export const TECH_HUNT_SEED_DATA = [
                 {
                     level: 1,
                     route: "phoenix-graffiti",
-                    clue: "Not every phoenix rises to the sky. Some remain trapped within walls.",
+                    clue: "Before the realm was frozen, it rose from ashes. Though a new world has emerged, the emblem of its former glory remains untouched, its wings forever etched into the Overworld.",
                     questionIndex: 4
                 },
                 {
                     level: 2,
                     route: "aeroplane",
-                    clue: "Once entrusted to outrun the horizon, it now watches journeys it can no longer join. Seek the relic that remembers motion.",
+                    clue: "Beyond the limits of the Overworld,\nWhere even Elytra would envy its wings,\nLies a creation destined for the skies,\nYet imprisoned by the very ground beneath.",
                     questionIndex: 12
                 },
                 {
                     level: 3,
                     route: "admin-block",
-                    clue: "You have followed echoes, symbols, and forgotten routes. Now seek the structure that governs them all.",
+                    clue: "Every world has its players, but not every player governs the world. Seek the place where rules are established, permissions are granted, and the realm is kept in order.",
                     questionIndex: 2
                 },
                 {
                     level: 4,
                     route: "gymkhana",
-                    clue: "Where the campus gathers to move, perform, and compete, a quieter passage stretches toward lives already settled. Seek not the destination, but the road that leads beside it.",
+                    clue: "Here, experience cannot be stored in bottles, strength cannot be borrowed from potions, and victory cannot be crafted. Everything must be earned.",
                     questionIndex: 8
                 },
                 {
                     level: 5,
                     route: "asima",
-                    clue: "The First Seal hides where questions outnumber answers. Beneath bright panels and ordered rows, wisdom is spoken, forgotten, and reborn each hour.",
+                    clue: "As darkness settles across the Overworld,\nShelter awaits those who walk in Alex's footsteps.\nIn a sanctuary named after a master of molecules,\nMysteries linger beyond its walls.\nAnother discovery awaits those who read beginnings.",
                     questionIndex: 9
                 },
                 {
                     level: 6,
                     route: "nescafe",
-                    clue: "The air here is never truly silent. Thoughts are exchanged faster than time itself, while exhaustion is quietly traded for another hour of life.",
+                    clue: "Its origin rests where feathered creatures dwell,\nYet its essence breaks the slumbering spell.\nNo bed is placed, no night is skipped,\nStill, weary adventurers refuse to sleep.",
                     questionIndex: 13
                 },
                 {
                     level: 7,
                     route: "oat",
-                    clue: "Not all chambers were built to contain people. Some were built to contain voices, performances, and worlds that exist only for a moment.",
+                    clue: "Not all worlds are built from blocks. Some are woven from voices, melodies, and stories that exist only until the final applause.",
                     questionIndex: 10
                 },
                 {
@@ -6195,43 +6195,43 @@ export const TECH_HUNT_SEED_DATA = [
                 {
                     level: 1,
                     route: "phoenix-graffiti",
-                    clue: "Not every phoenix rises to the sky. Some remain trapped within walls.",
+                    clue: "Before the realm was frozen, it rose from ashes. Though a new world has emerged, the emblem of its former glory remains untouched, its wings forever etched into the Overworld.",
                     questionIndex: 6
                 },
                 {
                     level: 2,
                     route: "oat",
-                    clue: "Not all chambers were built to contain people. Some were built to contain voices, performances, and worlds that exist only for a moment.",
+                    clue: "Not all worlds are built from blocks. Some are woven from voices, melodies, and stories that exist only until the final applause.",
                     questionIndex: 8
                 },
                 {
                     level: 3,
                     route: "admin-block",
-                    clue: "You have followed echoes, symbols, and forgotten routes. Now seek the structure that governs them all.",
+                    clue: "Every world has its players, but not every player governs the world. Seek the place where rules are established, permissions are granted, and the realm is kept in order.",
                     questionIndex: 12
                 },
                 {
                     level: 4,
                     route: "asima",
-                    clue: "The First Seal hides where questions outnumber answers. Beneath bright panels and ordered rows, wisdom is spoken, forgotten, and reborn each hour.",
+                    clue: "As darkness settles across the Overworld,\nShelter awaits those who walk in Alex's footsteps.\nIn a sanctuary named after a master of molecules,\nMysteries linger beyond its walls.\nAnother discovery awaits those who read beginnings.",
                     questionIndex: 7
                 },
                 {
                     level: 5,
                     route: "nescafe",
-                    clue: "The air here is never truly silent. Thoughts are exchanged faster than time itself, while exhaustion is quietly traded for another hour of life.",
+                    clue: "Its origin rests where feathered creatures dwell,\nYet its essence breaks the slumbering spell.\nNo bed is placed, no night is skipped,\nStill, weary adventurers refuse to sleep.",
                     questionIndex: 5
                 },
                 {
                     level: 6,
                     route: "gymkhana",
-                    clue: "Where the campus gathers to move, perform, and compete, a quieter passage stretches toward lives already settled. Seek not the destination, but the road that leads beside it.",
+                    clue: "Here, experience cannot be stored in bottles, strength cannot be borrowed from potions, and victory cannot be crafted. Everything must be earned.",
                     questionIndex: 10
                 },
                 {
                     level: 7,
                     route: "aeroplane",
-                    clue: "Once entrusted to outrun the horizon, it now watches journeys it can no longer join. Seek the relic that remembers motion.",
+                    clue: "Beyond the limits of the Overworld,\nWhere even Elytra would envy its wings,\nLies a creation destined for the skies,\nYet imprisoned by the very ground beneath.",
                     questionIndex: 1
                 },
                 {
@@ -6263,43 +6263,43 @@ export const TECH_HUNT_SEED_DATA = [
                 {
                     level: 1,
                     route: "phoenix-graffiti",
-                    clue: "Not every phoenix rises to the sky. Some remain trapped within walls.",
+                    clue: "Before the realm was frozen, it rose from ashes. Though a new world has emerged, the emblem of its former glory remains untouched, its wings forever etched into the Overworld.",
                     questionIndex: 13
                 },
                 {
                     level: 2,
                     route: "nescafe",
-                    clue: "The air here is never truly silent. Thoughts are exchanged faster than time itself, while exhaustion is quietly traded for another hour of life.",
+                    clue: "Its origin rests where feathered creatures dwell,\nYet its essence breaks the slumbering spell.\nNo bed is placed, no night is skipped,\nStill, weary adventurers refuse to sleep.",
                     questionIndex: 9
                 },
                 {
                     level: 3,
                     route: "oat",
-                    clue: "Not all chambers were built to contain people. Some were built to contain voices, performances, and worlds that exist only for a moment.",
+                    clue: "Not all worlds are built from blocks. Some are woven from voices, melodies, and stories that exist only until the final applause.",
                     questionIndex: 11
                 },
                 {
                     level: 4,
                     route: "asima",
-                    clue: "The First Seal hides where questions outnumber answers. Beneath bright panels and ordered rows, wisdom is spoken, forgotten, and reborn each hour.",
+                    clue: "As darkness settles across the Overworld,\nShelter awaits those who walk in Alex's footsteps.\nIn a sanctuary named after a master of molecules,\nMysteries linger beyond its walls.\nAnother discovery awaits those who read beginnings.",
                     questionIndex: 15
                 },
                 {
                     level: 5,
                     route: "aeroplane",
-                    clue: "Once entrusted to outrun the horizon, it now watches journeys it can no longer join. Seek the relic that remembers motion.",
+                    clue: "Beyond the limits of the Overworld,\nWhere even Elytra would envy its wings,\nLies a creation destined for the skies,\nYet imprisoned by the very ground beneath.",
                     questionIndex: 14
                 },
                 {
                     level: 6,
                     route: "admin-block",
-                    clue: "You have followed echoes, symbols, and forgotten routes. Now seek the structure that governs them all.",
+                    clue: "Every world has its players, but not every player governs the world. Seek the place where rules are established, permissions are granted, and the realm is kept in order.",
                     questionIndex: 1
                 },
                 {
                     level: 7,
                     route: "gymkhana",
-                    clue: "Where the campus gathers to move, perform, and compete, a quieter passage stretches toward lives already settled. Seek not the destination, but the road that leads beside it.",
+                    clue: "Here, experience cannot be stored in bottles, strength cannot be borrowed from potions, and victory cannot be crafted. Everything must be earned.",
                     questionIndex: 4
                 },
                 {
@@ -6331,43 +6331,43 @@ export const TECH_HUNT_SEED_DATA = [
                 {
                     level: 1,
                     route: "phoenix-graffiti",
-                    clue: "Not every phoenix rises to the sky. Some remain trapped within walls.",
+                    clue: "Before the realm was frozen, it rose from ashes. Though a new world has emerged, the emblem of its former glory remains untouched, its wings forever etched into the Overworld.",
                     questionIndex: 5
                 },
                 {
                     level: 2,
                     route: "oat",
-                    clue: "Not all chambers were built to contain people. Some were built to contain voices, performances, and worlds that exist only for a moment.",
+                    clue: "Not all worlds are built from blocks. Some are woven from voices, melodies, and stories that exist only until the final applause.",
                     questionIndex: 2
                 },
                 {
                     level: 3,
                     route: "asima",
-                    clue: "The First Seal hides where questions outnumber answers. Beneath bright panels and ordered rows, wisdom is spoken, forgotten, and reborn each hour.",
+                    clue: "As darkness settles across the Overworld,\nShelter awaits those who walk in Alex's footsteps.\nIn a sanctuary named after a master of molecules,\nMysteries linger beyond its walls.\nAnother discovery awaits those who read beginnings.",
                     questionIndex: 1
                 },
                 {
                     level: 4,
                     route: "gymkhana",
-                    clue: "Where the campus gathers to move, perform, and compete, a quieter passage stretches toward lives already settled. Seek not the destination, but the road that leads beside it.",
+                    clue: "Here, experience cannot be stored in bottles, strength cannot be borrowed from potions, and victory cannot be crafted. Everything must be earned.",
                     questionIndex: 12
                 },
                 {
                     level: 5,
                     route: "nescafe",
-                    clue: "The air here is never truly silent. Thoughts are exchanged faster than time itself, while exhaustion is quietly traded for another hour of life.",
+                    clue: "Its origin rests where feathered creatures dwell,\nYet its essence breaks the slumbering spell.\nNo bed is placed, no night is skipped,\nStill, weary adventurers refuse to sleep.",
                     questionIndex: 3
                 },
                 {
                     level: 6,
                     route: "aeroplane",
-                    clue: "Once entrusted to outrun the horizon, it now watches journeys it can no longer join. Seek the relic that remembers motion.",
+                    clue: "Beyond the limits of the Overworld,\nWhere even Elytra would envy its wings,\nLies a creation destined for the skies,\nYet imprisoned by the very ground beneath.",
                     questionIndex: 7
                 },
                 {
                     level: 7,
                     route: "admin-block",
-                    clue: "You have followed echoes, symbols, and forgotten routes. Now seek the structure that governs them all.",
+                    clue: "Every world has its players, but not every player governs the world. Seek the place where rules are established, permissions are granted, and the realm is kept in order.",
                     questionIndex: 6
                 },
                 {
@@ -6407,43 +6407,43 @@ export const TECH_HUNT_SEED_DATA = [
                 {
                     level: 1,
                     route: "phoenix-graffiti",
-                    clue: "Not every phoenix rises to the sky. Some remain trapped within walls.",
+                    clue: "Before the realm was frozen, it rose from ashes. Though a new world has emerged, the emblem of its former glory remains untouched, its wings forever etched into the Overworld.",
                     questionIndex: 9
                 },
                 {
                     level: 2,
                     route: "admin-block",
-                    clue: "You have followed echoes, symbols, and forgotten routes. Now seek the structure that governs them all.",
+                    clue: "Every world has its players, but not every player governs the world. Seek the place where rules are established, permissions are granted, and the realm is kept in order.",
                     questionIndex: 14
                 },
                 {
                     level: 3,
                     route: "oat",
-                    clue: "Not all chambers were built to contain people. Some were built to contain voices, performances, and worlds that exist only for a moment.",
+                    clue: "Not all worlds are built from blocks. Some are woven from voices, melodies, and stories that exist only until the final applause.",
                     questionIndex: 15
                 },
                 {
                     level: 4,
                     route: "nescafe",
-                    clue: "The air here is never truly silent. Thoughts are exchanged faster than time itself, while exhaustion is quietly traded for another hour of life.",
+                    clue: "Its origin rests where feathered creatures dwell,\nYet its essence breaks the slumbering spell.\nNo bed is placed, no night is skipped,\nStill, weary adventurers refuse to sleep.",
                     questionIndex: 8
                 },
                 {
                     level: 5,
                     route: "aeroplane",
-                    clue: "Once entrusted to outrun the horizon, it now watches journeys it can no longer join. Seek the relic that remembers motion.",
+                    clue: "Beyond the limits of the Overworld,\nWhere even Elytra would envy its wings,\nLies a creation destined for the skies,\nYet imprisoned by the very ground beneath.",
                     questionIndex: 13
                 },
                 {
                     level: 6,
                     route: "gymkhana",
-                    clue: "Where the campus gathers to move, perform, and compete, a quieter passage stretches toward lives already settled. Seek not the destination, but the road that leads beside it.",
+                    clue: "Here, experience cannot be stored in bottles, strength cannot be borrowed from potions, and victory cannot be crafted. Everything must be earned.",
                     questionIndex: 6
                 },
                 {
                     level: 7,
                     route: "asima",
-                    clue: "The First Seal hides where questions outnumber answers. Beneath bright panels and ordered rows, wisdom is spoken, forgotten, and reborn each hour.",
+                    clue: "As darkness settles across the Overworld,\nShelter awaits those who walk in Alex's footsteps.\nIn a sanctuary named after a master of molecules,\nMysteries linger beyond its walls.\nAnother discovery awaits those who read beginnings.",
                     questionIndex: 4
                 },
                 {
@@ -6479,43 +6479,43 @@ export const TECH_HUNT_SEED_DATA = [
                 {
                     level: 1,
                     route: "phoenix-graffiti",
-                    clue: "Not every phoenix rises to the sky. Some remain trapped within walls.",
+                    clue: "Before the realm was frozen, it rose from ashes. Though a new world has emerged, the emblem of its former glory remains untouched, its wings forever etched into the Overworld.",
                     questionIndex: 12
                 },
                 {
                     level: 2,
                     route: "nescafe",
-                    clue: "The air here is never truly silent. Thoughts are exchanged faster than time itself, while exhaustion is quietly traded for another hour of life.",
+                    clue: "Its origin rests where feathered creatures dwell,\nYet its essence breaks the slumbering spell.\nNo bed is placed, no night is skipped,\nStill, weary adventurers refuse to sleep.",
                     questionIndex: 14
                 },
                 {
                     level: 3,
                     route: "oat",
-                    clue: "Not all chambers were built to contain people. Some were built to contain voices, performances, and worlds that exist only for a moment.",
+                    clue: "Not all worlds are built from blocks. Some are woven from voices, melodies, and stories that exist only until the final applause.",
                     questionIndex: 3
                 },
                 {
                     level: 4,
                     route: "asima",
-                    clue: "The First Seal hides where questions outnumber answers. Beneath bright panels and ordered rows, wisdom is spoken, forgotten, and reborn each hour.",
+                    clue: "As darkness settles across the Overworld,\nShelter awaits those who walk in Alex's footsteps.\nIn a sanctuary named after a master of molecules,\nMysteries linger beyond its walls.\nAnother discovery awaits those who read beginnings.",
                     questionIndex: 4
                 },
                 {
                     level: 5,
                     route: "admin-block",
-                    clue: "You have followed echoes, symbols, and forgotten routes. Now seek the structure that governs them all.",
+                    clue: "Every world has its players, but not every player governs the world. Seek the place where rules are established, permissions are granted, and the realm is kept in order.",
                     questionIndex: 10
                 },
                 {
                     level: 6,
                     route: "gymkhana",
-                    clue: "Where the campus gathers to move, perform, and compete, a quieter passage stretches toward lives already settled. Seek not the destination, but the road that leads beside it.",
+                    clue: "Here, experience cannot be stored in bottles, strength cannot be borrowed from potions, and victory cannot be crafted. Everything must be earned.",
                     questionIndex: 2
                 },
                 {
                     level: 7,
                     route: "aeroplane",
-                    clue: "Once entrusted to outrun the horizon, it now watches journeys it can no longer join. Seek the relic that remembers motion.",
+                    clue: "Beyond the limits of the Overworld,\nWhere even Elytra would envy its wings,\nLies a creation destined for the skies,\nYet imprisoned by the very ground beneath.",
                     questionIndex: 9
                 },
                 {
@@ -6547,43 +6547,43 @@ export const TECH_HUNT_SEED_DATA = [
                 {
                     level: 1,
                     route: "phoenix-graffiti",
-                    clue: "Not every phoenix rises to the sky. Some remain trapped within walls.",
+                    clue: "Before the realm was frozen, it rose from ashes. Though a new world has emerged, the emblem of its former glory remains untouched, its wings forever etched into the Overworld.",
                     questionIndex: 15
                 },
                 {
                     level: 2,
                     route: "aeroplane",
-                    clue: "Once entrusted to outrun the horizon, it now watches journeys it can no longer join. Seek the relic that remembers motion.",
+                    clue: "Beyond the limits of the Overworld,\nWhere even Elytra would envy its wings,\nLies a creation destined for the skies,\nYet imprisoned by the very ground beneath.",
                     questionIndex: 1
                 },
                 {
                     level: 3,
                     route: "admin-block",
-                    clue: "You have followed echoes, symbols, and forgotten routes. Now seek the structure that governs them all.",
+                    clue: "Every world has its players, but not every player governs the world. Seek the place where rules are established, permissions are granted, and the realm is kept in order.",
                     questionIndex: 11
                 },
                 {
                     level: 4,
                     route: "gymkhana",
-                    clue: "Where the campus gathers to move, perform, and compete, a quieter passage stretches toward lives already settled. Seek not the destination, but the road that leads beside it.",
+                    clue: "Here, experience cannot be stored in bottles, strength cannot be borrowed from potions, and victory cannot be crafted. Everything must be earned.",
                     questionIndex: 13
                 },
                 {
                     level: 5,
                     route: "nescafe",
-                    clue: "The air here is never truly silent. Thoughts are exchanged faster than time itself, while exhaustion is quietly traded for another hour of life.",
+                    clue: "Its origin rests where feathered creatures dwell,\nYet its essence breaks the slumbering spell.\nNo bed is placed, no night is skipped,\nStill, weary adventurers refuse to sleep.",
                     questionIndex: 6
                 },
                 {
                     level: 6,
                     route: "oat",
-                    clue: "Not all chambers were built to contain people. Some were built to contain voices, performances, and worlds that exist only for a moment.",
+                    clue: "Not all worlds are built from blocks. Some are woven from voices, melodies, and stories that exist only until the final applause.",
                     questionIndex: 10
                 },
                 {
                     level: 7,
                     route: "asima",
-                    clue: "The First Seal hides where questions outnumber answers. Beneath bright panels and ordered rows, wisdom is spoken, forgotten, and reborn each hour.",
+                    clue: "As darkness settles across the Overworld,\nShelter awaits those who walk in Alex's footsteps.\nIn a sanctuary named after a master of molecules,\nMysteries linger beyond its walls.\nAnother discovery awaits those who read beginnings.",
                     questionIndex: 7
                 },
                 {
@@ -6623,43 +6623,43 @@ export const TECH_HUNT_SEED_DATA = [
                 {
                     level: 1,
                     route: "phoenix-graffiti",
-                    clue: "Not every phoenix rises to the sky. Some remain trapped within walls.",
+                    clue: "Before the realm was frozen, it rose from ashes. Though a new world has emerged, the emblem of its former glory remains untouched, its wings forever etched into the Overworld.",
                     questionIndex: 14
                 },
                 {
                     level: 2,
                     route: "oat",
-                    clue: "Not all chambers were built to contain people. Some were built to contain voices, performances, and worlds that exist only for a moment.",
+                    clue: "Not all worlds are built from blocks. Some are woven from voices, melodies, and stories that exist only until the final applause.",
                     questionIndex: 2
                 },
                 {
                     level: 3,
                     route: "admin-block",
-                    clue: "You have followed echoes, symbols, and forgotten routes. Now seek the structure that governs them all.",
+                    clue: "Every world has its players, but not every player governs the world. Seek the place where rules are established, permissions are granted, and the realm is kept in order.",
                     questionIndex: 3
                 },
                 {
                     level: 4,
                     route: "asima",
-                    clue: "The First Seal hides where questions outnumber answers. Beneath bright panels and ordered rows, wisdom is spoken, forgotten, and reborn each hour.",
+                    clue: "As darkness settles across the Overworld,\nShelter awaits those who walk in Alex's footsteps.\nIn a sanctuary named after a master of molecules,\nMysteries linger beyond its walls.\nAnother discovery awaits those who read beginnings.",
                     questionIndex: 6
                 },
                 {
                     level: 5,
                     route: "nescafe",
-                    clue: "The air here is never truly silent. Thoughts are exchanged faster than time itself, while exhaustion is quietly traded for another hour of life.",
+                    clue: "Its origin rests where feathered creatures dwell,\nYet its essence breaks the slumbering spell.\nNo bed is placed, no night is skipped,\nStill, weary adventurers refuse to sleep.",
                     questionIndex: 15
                 },
                 {
                     level: 6,
                     route: "gymkhana",
-                    clue: "Where the campus gathers to move, perform, and compete, a quieter passage stretches toward lives already settled. Seek not the destination, but the road that leads beside it.",
+                    clue: "Here, experience cannot be stored in bottles, strength cannot be borrowed from potions, and victory cannot be crafted. Everything must be earned.",
                     questionIndex: 11
                 },
                 {
                     level: 7,
                     route: "aeroplane",
-                    clue: "Once entrusted to outrun the horizon, it now watches journeys it can no longer join. Seek the relic that remembers motion.",
+                    clue: "Beyond the limits of the Overworld,\nWhere even Elytra would envy its wings,\nLies a creation destined for the skies,\nYet imprisoned by the very ground beneath.",
                     questionIndex: 5
                 },
                 {
@@ -6699,43 +6699,43 @@ export const TECH_HUNT_SEED_DATA = [
                 {
                     level: 1,
                     route: "phoenix-graffiti",
-                    clue: "Not every phoenix rises to the sky. Some remain trapped within walls.",
+                    clue: "Before the realm was frozen, it rose from ashes. Though a new world has emerged, the emblem of its former glory remains untouched, its wings forever etched into the Overworld.",
                     questionIndex: 12
                 },
                 {
                     level: 2,
                     route: "gymkhana",
-                    clue: "Where the campus gathers to move, perform, and compete, a quieter passage stretches toward lives already settled. Seek not the destination, but the road that leads beside it.",
+                    clue: "Here, experience cannot be stored in bottles, strength cannot be borrowed from potions, and victory cannot be crafted. Everything must be earned.",
                     questionIndex: 9
                 },
                 {
                     level: 3,
                     route: "oat",
-                    clue: "Not all chambers were built to contain people. Some were built to contain voices, performances, and worlds that exist only for a moment.",
+                    clue: "Not all worlds are built from blocks. Some are woven from voices, melodies, and stories that exist only until the final applause.",
                     questionIndex: 14
                 },
                 {
                     level: 4,
                     route: "nescafe",
-                    clue: "The air here is never truly silent. Thoughts are exchanged faster than time itself, while exhaustion is quietly traded for another hour of life.",
+                    clue: "Its origin rests where feathered creatures dwell,\nYet its essence breaks the slumbering spell.\nNo bed is placed, no night is skipped,\nStill, weary adventurers refuse to sleep.",
                     questionIndex: 10
                 },
                 {
                     level: 5,
                     route: "admin-block",
-                    clue: "You have followed echoes, symbols, and forgotten routes. Now seek the structure that governs them all.",
+                    clue: "Every world has its players, but not every player governs the world. Seek the place where rules are established, permissions are granted, and the realm is kept in order.",
                     questionIndex: 4
                 },
                 {
                     level: 6,
                     route: "asima",
-                    clue: "The First Seal hides where questions outnumber answers. Beneath bright panels and ordered rows, wisdom is spoken, forgotten, and reborn each hour.",
+                    clue: "As darkness settles across the Overworld,\nShelter awaits those who walk in Alex's footsteps.\nIn a sanctuary named after a master of molecules,\nMysteries linger beyond its walls.\nAnother discovery awaits those who read beginnings.",
                     questionIndex: 13
                 },
                 {
                     level: 7,
                     route: "aeroplane",
-                    clue: "Once entrusted to outrun the horizon, it now watches journeys it can no longer join. Seek the relic that remembers motion.",
+                    clue: "Beyond the limits of the Overworld,\nWhere even Elytra would envy its wings,\nLies a creation destined for the skies,\nYet imprisoned by the very ground beneath.",
                     questionIndex: 7
                 },
                 {
@@ -6767,43 +6767,43 @@ export const TECH_HUNT_SEED_DATA = [
                 {
                     level: 1,
                     route: "phoenix-graffiti",
-                    clue: "Not every phoenix rises to the sky. Some remain trapped within walls.",
+                    clue: "Before the realm was frozen, it rose from ashes. Though a new world has emerged, the emblem of its former glory remains untouched, its wings forever etched into the Overworld.",
                     questionIndex: 3
                 },
                 {
                     level: 2,
                     route: "oat",
-                    clue: "Not all chambers were built to contain people. Some were built to contain voices, performances, and worlds that exist only for a moment.",
+                    clue: "Not all worlds are built from blocks. Some are woven from voices, melodies, and stories that exist only until the final applause.",
                     questionIndex: 7
                 },
                 {
                     level: 3,
                     route: "admin-block",
-                    clue: "You have followed echoes, symbols, and forgotten routes. Now seek the structure that governs them all.",
+                    clue: "Every world has its players, but not every player governs the world. Seek the place where rules are established, permissions are granted, and the realm is kept in order.",
                     questionIndex: 13
                 },
                 {
                     level: 4,
                     route: "asima",
-                    clue: "The First Seal hides where questions outnumber answers. Beneath bright panels and ordered rows, wisdom is spoken, forgotten, and reborn each hour.",
+                    clue: "As darkness settles across the Overworld,\nShelter awaits those who walk in Alex's footsteps.\nIn a sanctuary named after a master of molecules,\nMysteries linger beyond its walls.\nAnother discovery awaits those who read beginnings.",
                     questionIndex: 1
                 },
                 {
                     level: 5,
                     route: "aeroplane",
-                    clue: "Once entrusted to outrun the horizon, it now watches journeys it can no longer join. Seek the relic that remembers motion.",
+                    clue: "Beyond the limits of the Overworld,\nWhere even Elytra would envy its wings,\nLies a creation destined for the skies,\nYet imprisoned by the very ground beneath.",
                     questionIndex: 11
                 },
                 {
                     level: 6,
                     route: "nescafe",
-                    clue: "The air here is never truly silent. Thoughts are exchanged faster than time itself, while exhaustion is quietly traded for another hour of life.",
+                    clue: "Its origin rests where feathered creatures dwell,\nYet its essence breaks the slumbering spell.\nNo bed is placed, no night is skipped,\nStill, weary adventurers refuse to sleep.",
                     questionIndex: 5
                 },
                 {
                     level: 7,
                     route: "gymkhana",
-                    clue: "Where the campus gathers to move, perform, and compete, a quieter passage stretches toward lives already settled. Seek not the destination, but the road that leads beside it.",
+                    clue: "Here, experience cannot be stored in bottles, strength cannot be borrowed from potions, and victory cannot be crafted. Everything must be earned.",
                     questionIndex: 15
                 },
                 {
