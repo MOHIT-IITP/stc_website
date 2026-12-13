@@ -56,3 +56,22 @@ export function isQuestionUnlockedForMember(
       .trim()
   );
 }
+
+/**
+ * Returns team members deduplicated by normalized lowercase email.
+ */
+export function getUniqueTeamMembers<
+  T extends { name?: string; email?: string },
+>(members: T[] = []): T[] {
+  const seen = new Set<string>();
+  const unique: T[] = [];
+  for (const member of members) {
+    const normalizedEmail = String(member?.email || "")
+      .toLowerCase()
+      .trim();
+    if (!normalizedEmail || seen.has(normalizedEmail)) continue;
+    seen.add(normalizedEmail);
+    unique.push(member);
+  }
+  return unique;
+}

@@ -1,14 +1,15 @@
 import { NextRequest, NextResponse } from "next/server";
 import connectDB from "@/lib/connectdb";
 import {
+  getUniqueTeamMembers,
   isQuestionPending,
   normalizeTechHuntAnswer,
   normalizeTechHuntAnswers,
 } from "@/lib/techHunt";
-import Team from "@/schema/Team";
-import Route from "@/schema/TechHuntRoute";
-import Verification from "@/schema/Verification";
-import EventSettings from "@/schema/EventSettings";
+import XenithTeam from "@/schema/XenithTeam";
+import XenithRoute from "@/schema/XenithRoute";
+import XenithVerification from "@/schema/XenithVerification";
+import XenithEventSettings from "@/schema/XenithEventSettings";
 
 type SubmitAnswerBody = {
   route?: string;
@@ -25,7 +26,7 @@ function normalizeRoute(route: string) {
 }
 
 async function getMembersStatus(team: any, level: number) {
-  const verifications = await Verification.find({
+  const verifications = await XenithVerification.find({
     teamId: team._id,
     level: Number(level),
     isValid: true,
@@ -37,7 +38,9 @@ async function getMembersStatus(team: any, level: number) {
       .trim(),
   );
 
-  return team.members.map((member: any) => {
+  return getUniqueTeamMembers<{ name: string; email: string }>(
+    team.members,
+  ).map((member) => {
     const memberEmail = String(member.email || "")
       .toLowerCase()
       .trim();
@@ -62,18 +65,20 @@ export async function POST(request: NextRequest) {
       return NextResponse.json(
         {
           success: false,
+          status: "error",
           message: "Route, email, and answer are required.",
         },
         { status: 400 },
       );
     }
 
-    let settings = await EventSettings.findOne();
+    let settings = await XenithEventSettings.findOne();
     if (!settings) {
-      settings = await EventSettings.create({
+      settings = await XenithEventSettings.create({
         techHuntActive: false,
         cooldownDuration: 60,
         maxAttemptsPerMinute: 10,
+        event: "xenith",
       });
     }
 
@@ -88,14 +93,15 @@ export async function POST(request: NextRequest) {
       );
     }
 
-    const team = await Team.findOne({
+    const team = await XenithTeam.findOne({
       $or: [{ leaderEmail: email }, { "members.email": email }],
-    }).populate({ path: "routeId", model: Route });
+    }).populate({ path: "routeId", model: XenithRoute });
 
     if (!team) {
       return NextResponse.json(
         {
           success: false,
+          status: "error",
           message: "No registered team found for this email.",
         },
         { status: 404 },
@@ -106,6 +112,7 @@ export async function POST(request: NextRequest) {
       return NextResponse.json(
         {
           success: false,
+          status: "error",
           message: "This team has been disqualified.",
         },
         { status: 403 },
@@ -128,6 +135,11 @@ export async function POST(request: NextRequest) {
       (level) => level.level === currentLevel,
     );
 
+    const uniqueMembers = getUniqueTeamMembers<{ name: string; email: string }>(
+      team.members,
+    );
+    const totalMembers = uniqueMembers.length;
+
     if (!currentCheckpoint) {
       if (team.completed) {
         return NextResponse.json({
@@ -137,9 +149,9 @@ export async function POST(request: NextRequest) {
           teamName: team.teamName,
           currentLevel: team.currentLevel,
           totalLevels: routeDoc.totalLevels,
-          verifiedCount: team.members.length,
-          totalMembers: team.members.length,
-          members: team.members.map((member: any) => ({
+          verifiedCount: totalMembers,
+          totalMembers,
+          members: uniqueMembers.map((member) => ({
             name: member.name,
             email: member.email,
             verified: true,
@@ -153,6 +165,7 @@ export async function POST(request: NextRequest) {
       return NextResponse.json(
         {
           success: false,
+          status: "error",
           message: "No active challenge is available for this team.",
         },
         { status: 400 },
@@ -163,6 +176,7 @@ export async function POST(request: NextRequest) {
       return NextResponse.json(
         {
           success: false,
+          status: "wrong_route",
           message: "This answer is for the current checkpoint only.",
         },
         { status: 400 },
@@ -177,6 +191,7 @@ export async function POST(request: NextRequest) {
       return NextResponse.json(
         {
           success: false,
+          status: "error",
           message: "This email is not registered in the team.",
         },
         { status: 404 },
@@ -192,22 +207,24 @@ export async function POST(request: NextRequest) {
       return NextResponse.json(
         {
           success: false,
+          status: "error",
           message: "Question is not unlocked for this member.",
         },
         { status: 403 },
       );
     }
 
-    const verifiedCount = await Verification.countDocuments({
+    const verifiedCount = await XenithVerification.countDocuments({
       teamId: team._id,
       level: currentLevel,
       isValid: true,
     });
 
-    if (verifiedCount < team.members.length) {
+    if (verifiedCount < totalMembers) {
       return NextResponse.json(
         {
           success: false,
+          status: "not_all_verified",
           message: "All team members must verify before answering.",
         },
         { status: 400 },
@@ -220,6 +237,7 @@ export async function POST(request: NextRequest) {
     if (!submittedAnswer || !expectedAnswers.includes(submittedAnswer)) {
       return NextResponse.json({
         success: false,
+        status: "incorrect_answer",
         message: "Incorrect answer. Try again.",
       });
     }
@@ -263,8 +281,8 @@ export async function POST(request: NextRequest) {
         currentLevel: team.currentLevel,
         totalLevels: routeDoc.totalLevels,
         verifiedCount,
-        totalMembers: team.members.length,
-        members: team.members.map((member: any) => ({
+        totalMembers,
+        members: uniqueMembers.map((member) => ({
           name: member.name,
           email: member.email,
           verified: true,
@@ -303,7 +321,7 @@ export async function POST(request: NextRequest) {
       currentLevel: team.currentLevel,
       totalLevels: routeDoc.totalLevels,
       verifiedCount,
-      totalMembers: team.members.length,
+      totalMembers,
       members: await getMembersStatus(team, currentLevel),
       nextClue: nextCheckpoint?.clue,
       clue: nextCheckpoint?.clue,
@@ -313,6 +331,7 @@ export async function POST(request: NextRequest) {
     return NextResponse.json(
       {
         success: false,
+        status: "error",
         message: "Failed to submit answer.",
       },
       { status: 500 },

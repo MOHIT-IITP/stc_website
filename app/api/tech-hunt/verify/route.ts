@@ -1,10 +1,14 @@
 import { NextRequest, NextResponse } from "next/server";
 import connectDB from "@/lib/connectdb";
-import { isQuestionPending, isQuestionUnlockedForMember } from "@/lib/techHunt";
-import Team from "@/schema/Team";
-import Route from "@/schema/TechHuntRoute";
-import Verification from "@/schema/Verification";
-import EventSettings from "@/schema/EventSettings";
+import {
+  getUniqueTeamMembers,
+  isQuestionPending,
+  isQuestionUnlockedForMember,
+} from "@/lib/techHunt";
+import XenithTeam from "@/schema/XenithTeam";
+import XenithRoute from "@/schema/XenithRoute";
+import XenithVerification from "@/schema/XenithVerification";
+import XenithEventSettings from "@/schema/XenithEventSettings";
 
 type VerifyBody = {
   route?: string;
@@ -20,10 +24,8 @@ function normalizeRoute(route: string) {
 }
 
 async function getMembersStatus(team: any, level: number) {
-  const teamId = team._id.toString();
-
   // Fetch all valid verifications for this team and level
-  const verifications = await Verification.find({
+  const verifications = await XenithVerification.find({
     teamId: team._id,
     level: Number(level),
     isValid: true,
@@ -36,8 +38,10 @@ async function getMembersStatus(team: any, level: number) {
       .trim(),
   );
 
-  // Map team members to their status, ensuring we handle both doc and plain object formats
-  return team.members.map((m: any) => {
+  // Map unique team members to their status, ensuring we handle both doc and plain object formats
+  return getUniqueTeamMembers<{ name: string; email: string }>(
+    team.members,
+  ).map((m) => {
     const mEmail = String(m.email || "")
       .toLowerCase()
       .trim();
@@ -73,9 +77,27 @@ export async function GET(request: NextRequest) {
       );
     }
 
-    const team = await Team.findOne({
+    let settings = await XenithEventSettings.findOne();
+    if (!settings) {
+      settings = await XenithEventSettings.create({
+        techHuntActive: false,
+        cooldownDuration: 60,
+        maxAttemptsPerMinute: 10,
+        event: "xenith",
+      });
+    }
+
+    if (!settings.techHuntActive) {
+      return NextResponse.json({
+        success: false,
+        status: "event_inactive",
+        message: "The hunt is not active right now.",
+      });
+    }
+
+    const team = await XenithTeam.findOne({
       $or: [{ leaderEmail: email }, { "members.email": email }],
-    }).populate({ path: "routeId", model: Route });
+    }).populate({ path: "routeId", model: XenithRoute });
 
     if (!team) {
       return NextResponse.json(
@@ -113,6 +135,11 @@ export async function GET(request: NextRequest) {
       email,
     );
 
+    const uniqueMembers = getUniqueTeamMembers<{ name: string; email: string }>(
+      team.members,
+    );
+    const totalMembers = uniqueMembers.length;
+
     if (!currentCheckpoint || team.completed) {
       return NextResponse.json({
         success: true,
@@ -121,24 +148,25 @@ export async function GET(request: NextRequest) {
         teamName: team.teamName,
         currentLevel,
         totalLevels: routeDoc.totalLevels,
-        verifiedCount: team.members.length,
-        totalMembers: team.members.length,
-        members: team.members.map((m: any) => ({
+        verifiedCount: totalMembers,
+        totalMembers,
+        members: uniqueMembers.map((m) => ({
           name: m.name,
           email: m.email,
           verified: true,
         })),
+        clue: "Report to the organizers.",
         completedAt: team.completedAt,
       });
     }
 
     if (!currentRouteCheckpoint) {
-      const verifiedCount = await Verification.countDocuments({
+      const verifiedCount = await XenithVerification.countDocuments({
         teamId: team._id,
         level: currentLevel,
         isValid: true,
       });
-      const allMembersVerified = verifiedCount >= team.members.length;
+      const allMembersVerified = verifiedCount >= totalMembers;
 
       return NextResponse.json({
         success: true,
@@ -150,19 +178,19 @@ export async function GET(request: NextRequest) {
         currentLevel,
         totalLevels: routeDoc.totalLevels,
         verifiedCount,
-        totalMembers: team.members.length,
+        totalMembers,
         members: await getMembersStatus(team, currentLevel),
       });
     }
 
     const requestedLevel = currentRouteCheckpoint.level;
-    const verifiedCount = await Verification.countDocuments({
+    const verifiedCount = await XenithVerification.countDocuments({
       teamId: team._id,
       level: requestedLevel,
       isValid: true,
     });
 
-    const memberAlreadyVerified = await Verification.exists({
+    const memberAlreadyVerified = await XenithVerification.exists({
       teamId: team._id,
       memberEmail: email,
       level: requestedLevel,
@@ -173,7 +201,7 @@ export async function GET(request: NextRequest) {
       const nextLevel = routeDoc.levels.find(
         (level) => level.level === requestedLevel + 1,
       );
-      const levelWasCompleted = verifiedCount >= team.members.length;
+      const levelWasCompleted = verifiedCount >= totalMembers;
       const questionVisible = isQuestionUnlockedForMember(
         team,
         currentLevel,
@@ -189,7 +217,7 @@ export async function GET(request: NextRequest) {
           currentLevel: requestedLevel,
           totalLevels: routeDoc.totalLevels,
           verifiedCount,
-          totalMembers: team.members.length,
+          totalMembers,
           members: await getMembersStatus(team, requestedLevel),
           questionUnlocked: true,
           question: currentCheckpoint?.question,
@@ -208,7 +236,7 @@ export async function GET(request: NextRequest) {
           currentLevel: requestedLevel,
           totalLevels: routeDoc.totalLevels,
           verifiedCount,
-          totalMembers: team.members.length,
+          totalMembers,
           members: await getMembersStatus(team, requestedLevel),
           clue: levelWasCompleted ? nextLevel?.clue : undefined,
         });
@@ -224,20 +252,19 @@ export async function GET(request: NextRequest) {
         currentLevel: requestedLevel,
         totalLevels: routeDoc.totalLevels,
         verifiedCount,
-        totalMembers: team.members.length,
+        totalMembers,
         members: await getMembersStatus(team, requestedLevel),
       });
     }
 
     if (requestedLevel > currentLevel) {
       // Check if all team members have verified on current level
-      const currentLevelVerifiedCount = await Verification.countDocuments({
+      const currentLevelVerifiedCount = await XenithVerification.countDocuments({
         teamId: team._id,
         level: currentLevel,
         isValid: true,
       });
-      const allMembersVerified =
-        currentLevelVerifiedCount >= team.members.length;
+      const allMembersVerified = currentLevelVerifiedCount >= totalMembers;
 
       return NextResponse.json({
         success: true,
@@ -249,7 +276,7 @@ export async function GET(request: NextRequest) {
         currentLevel,
         totalLevels: routeDoc.totalLevels,
         verifiedCount: currentLevelVerifiedCount,
-        totalMembers: team.members.length,
+        totalMembers,
         members: await getMembersStatus(team, currentLevel),
       });
     }
@@ -263,7 +290,7 @@ export async function GET(request: NextRequest) {
         currentLevel,
         totalLevels: routeDoc.totalLevels,
         verifiedCount,
-        totalMembers: team.members.length,
+        totalMembers,
         members: await getMembersStatus(team, requestedLevel),
       });
     }
@@ -277,11 +304,43 @@ export async function GET(request: NextRequest) {
         currentLevel,
         totalLevels: routeDoc.totalLevels,
         verifiedCount,
-        totalMembers: team.members.length,
+        totalMembers,
         members: await getMembersStatus(team, currentLevel),
         questionUnlocked: true,
         question: currentCheckpoint?.question,
         imageUrl: currentCheckpoint?.imageUrl || null,
+      });
+    }
+
+    if (questionPending) {
+      return NextResponse.json({
+        success: true,
+        status: "waiting",
+        message: "Waiting for the final teammate to solve the challenge.",
+        teamName: team.teamName,
+        currentLevel,
+        totalLevels: routeDoc.totalLevels,
+        verifiedCount,
+        totalMembers,
+        members: await getMembersStatus(team, requestedLevel),
+        questionUnlocked: false,
+      });
+    }
+
+    if (verifiedCount < totalMembers) {
+      return NextResponse.json({
+        success: true,
+        status: "waiting",
+        message: memberAlreadyVerified
+          ? "Verification recorded. Waiting for remaining teammates."
+          : "Waiting for remaining teammates.",
+        teamName: team.teamName,
+        currentLevel,
+        totalLevels: routeDoc.totalLevels,
+        verifiedCount,
+        totalMembers,
+        members: await getMembersStatus(team, requestedLevel),
+        questionUnlocked: false,
       });
     }
 
@@ -295,7 +354,7 @@ export async function GET(request: NextRequest) {
       currentLevel,
       totalLevels: routeDoc.totalLevels,
       verifiedCount,
-      totalMembers: team.members.length,
+      totalMembers,
       members: await getMembersStatus(team, requestedLevel),
       questionUnlocked: false,
     });
@@ -331,12 +390,13 @@ export async function POST(request: NextRequest) {
       );
     }
 
-    let settings = await EventSettings.findOne();
+    let settings = await XenithEventSettings.findOne();
     if (!settings) {
-      settings = await EventSettings.create({
+      settings = await XenithEventSettings.create({
         techHuntActive: false,
         cooldownDuration: 60,
         maxAttemptsPerMinute: 10,
+        event: "xenith",
       });
     }
 
@@ -351,9 +411,9 @@ export async function POST(request: NextRequest) {
       );
     }
 
-    const team = await Team.findOne({
+    const team = await XenithTeam.findOne({
       $or: [{ leaderEmail: email }, { "members.email": email }],
-    }).populate({ path: "routeId", model: Route });
+    }).populate({ path: "routeId", model: XenithRoute });
 
     if (!team) {
       return NextResponse.json(
@@ -391,6 +451,11 @@ export async function POST(request: NextRequest) {
       email,
     );
 
+    const uniqueMembers = getUniqueTeamMembers<{ name: string; email: string }>(
+      team.members,
+    );
+    const totalMembers = uniqueMembers.length;
+
     if (!currentCheckpoint) {
       team.completed = true;
       team.completedAt = team.completedAt || new Date();
@@ -403,9 +468,9 @@ export async function POST(request: NextRequest) {
         teamName: team.teamName,
         currentLevel: team.currentLevel,
         totalLevels: routeDoc.totalLevels,
-        verifiedCount: team.members.length,
-        totalMembers: team.members.length,
-        members: team.members.map((m: any) => ({
+        verifiedCount: totalMembers,
+        totalMembers,
+        members: uniqueMembers.map((m) => ({
           name: m.name,
           email: m.email,
           verified: true,
@@ -462,12 +527,12 @@ export async function POST(request: NextRequest) {
 
     if (requestedCheckpoint && requestedCheckpoint.level < currentLevel) {
       const requestedLevel = requestedCheckpoint.level;
-      const completedCount = await Verification.countDocuments({
+      const completedCount = await XenithVerification.countDocuments({
         teamId: team._id,
         level: requestedLevel,
         isValid: true,
       });
-      const alreadyVerified = await Verification.exists({
+      const alreadyVerified = await XenithVerification.exists({
         teamId: team._id,
         memberEmail: email,
         level: requestedLevel,
@@ -480,12 +545,12 @@ export async function POST(request: NextRequest) {
       return NextResponse.json({
         success: true,
         status: alreadyVerified
-          ? completedCount >= team.members.length
+          ? completedCount >= totalMembers
             ? "level_completed"
             : "duplicate"
           : "waiting",
         message: alreadyVerified
-          ? completedCount >= team.members.length
+          ? completedCount >= totalMembers
             ? "This checkpoint was already completed earlier."
             : "This member has already verified this checkpoint."
           : "You have not verified this earlier checkpoint yet.",
@@ -493,22 +558,20 @@ export async function POST(request: NextRequest) {
         currentLevel: requestedLevel,
         totalLevels: routeDoc.totalLevels,
         verifiedCount: completedCount,
-        totalMembers: team.members.length,
+        totalMembers,
         members: await getMembersStatus(team, requestedLevel),
-        clue:
-          completedCount >= team.members.length ? nextLevel?.clue : undefined,
+        clue: completedCount >= totalMembers ? nextLevel?.clue : undefined,
       });
     }
 
     if (!requestedCheckpoint || requestedCheckpoint.level > currentLevel) {
       // Check if all team members have verified on current level
-      const currentLevelVerifiedCount = await Verification.countDocuments({
+      const currentLevelVerifiedCount = await XenithVerification.countDocuments({
         teamId: team._id,
         level: currentLevel,
         isValid: true,
       });
-      const allMembersVerified =
-        currentLevelVerifiedCount >= team.members.length;
+      const allMembersVerified = currentLevelVerifiedCount >= totalMembers;
 
       team.cooldownUntil = new Date(
         Date.now() + settings.cooldownDuration * 1000,
@@ -523,7 +586,7 @@ export async function POST(request: NextRequest) {
             message:
               "Not all team members have verified on the current checkpoint. All members must verify before progression.",
             verifiedCount: currentLevelVerifiedCount,
-            totalMembers: team.members.length,
+            totalMembers,
             members: await getMembersStatus(team, currentLevel),
             cooldownUntil: team.cooldownUntil,
             retryAfterSeconds: settings.cooldownDuration,
@@ -564,7 +627,7 @@ export async function POST(request: NextRequest) {
       );
     }
 
-    const alreadyVerified = await Verification.findOne({
+    const alreadyVerified = await XenithVerification.findOne({
       teamId: team._id,
       memberEmail: email,
       level: currentLevel,
@@ -572,7 +635,7 @@ export async function POST(request: NextRequest) {
     });
 
     if (alreadyVerified) {
-      const verifiedCount = await Verification.countDocuments({
+      const verifiedCount = await XenithVerification.countDocuments({
         teamId: team._id,
         level: currentLevel,
         isValid: true,
@@ -589,7 +652,7 @@ export async function POST(request: NextRequest) {
           currentLevel,
           totalLevels: routeDoc.totalLevels,
           verifiedCount,
-          totalMembers: team.members.length,
+          totalMembers,
           members: await getMembersStatus(team, currentLevel),
           questionUnlocked: questionUnlockedForMember,
           question: questionUnlockedForMember
@@ -609,28 +672,29 @@ export async function POST(request: NextRequest) {
         currentLevel,
         totalLevels: routeDoc.totalLevels,
         verifiedCount,
-        totalMembers: team.members.length,
+        totalMembers,
         members: await getMembersStatus(team, currentLevel),
       });
     }
 
-    await Verification.create({
+    await XenithVerification.create({
       teamId: team._id,
       routeId: team.routeId,
       memberEmail: email,
       scannedRoute: route,
       level: currentLevel,
+      event: "xenith",
       isValid: true,
       verifiedAt: new Date(),
     });
 
-    const verifiedCount = await Verification.countDocuments({
+    const verifiedCount = await XenithVerification.countDocuments({
       teamId: team._id,
       level: currentLevel,
       isValid: true,
     });
 
-    if (verifiedCount < team.members.length) {
+    if (verifiedCount < totalMembers) {
       return NextResponse.json({
         success: true,
         status: "waiting",
@@ -639,7 +703,7 @@ export async function POST(request: NextRequest) {
         currentLevel,
         totalLevels: routeDoc.totalLevels,
         verifiedCount,
-        totalMembers: team.members.length,
+        totalMembers,
         members: await getMembersStatus(team, currentLevel),
       });
     }
@@ -673,10 +737,11 @@ export async function POST(request: NextRequest) {
       currentLevel,
       totalLevels: routeDoc.totalLevels,
       verifiedCount,
-      totalMembers: team.members.length,
+      totalMembers,
       members: await getMembersStatus(team, currentLevel),
       questionUnlocked: true,
       question: currentCheckpoint?.question,
+      imageUrl: currentCheckpoint?.imageUrl || null,
     });
   } catch (error) {
     console.error("Treasure Hunt verification failed:", error);

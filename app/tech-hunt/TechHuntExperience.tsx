@@ -40,6 +40,7 @@ type VerifyResponse = {
   | "duplicate"
   | "event_inactive"
   | "not_all_verified"
+  | "incorrect_answer"
   | "error";
   message?: string;
   teamName?: string;
@@ -280,6 +281,7 @@ export default function TechHuntExperience({ route }: TechHuntExperienceProps) {
   const [response, setResponse] = useState<VerifyResponse | null>(null);
   const [challengeAnswer, setChallengeAnswer] = useState("");
   const [answerLoading, setAnswerLoading] = useState(false);
+  const [answerError, setAnswerError] = useState<string | null>(null);
   const [cooldownSeconds, setCooldownSeconds] = useState(0);
   const [syncing, setSyncing] = useState(false);
   const syncProgress = useCallback(
@@ -295,6 +297,15 @@ export default function TechHuntExperience({ route }: TechHuntExperienceProps) {
         const data = (await res.json()) as VerifyResponse;
         if (res.ok) {
           setResponse(data);
+          if (!data.questionUnlocked) {
+            setAnswerError(null);
+          }
+        } else if (res.status === 404) {
+          window.localStorage.removeItem(emailStorageKey);
+          window.localStorage.removeItem(emailLockedStorageKey);
+          setLocked(false);
+          setRememberedEmail("");
+          setResponse(data);
         }
       } catch {
         // ignore sync failures; the user can refresh manually
@@ -302,7 +313,7 @@ export default function TechHuntExperience({ route }: TechHuntExperienceProps) {
         setSyncing(false);
       }
     },
-    [route],
+    [emailLockedStorageKey, emailStorageKey, route],
   );
 
   useEffect(() => {
@@ -383,6 +394,7 @@ export default function TechHuntExperience({ route }: TechHuntExperienceProps) {
 
     setLoading(true);
     setResponse(null);
+    setAnswerError(null);
 
     try {
       const res = await fetch("/api/tech-hunt/verify", {
@@ -424,6 +436,7 @@ export default function TechHuntExperience({ route }: TechHuntExperienceProps) {
     if (!answerEmail) return;
 
     setAnswerLoading(true);
+    setAnswerError(null);
 
     try {
       const res = await fetch("/api/tech-hunt/submit-answer", {
@@ -437,18 +450,22 @@ export default function TechHuntExperience({ route }: TechHuntExperienceProps) {
       });
 
       const data = (await res.json()) as VerifyResponse;
-      setResponse(data);
 
       if (res.ok && data.success) {
+        setResponse(data);
         setChallengeAnswer("");
+        setAnswerError(null);
         void syncProgress(answerEmail);
+      } else if (data.status === "incorrect_answer") {
+        setAnswerError(data.message || "Incorrect answer. Try again.");
+      } else {
+        setResponse({
+          ...data,
+          status: data.status || "error",
+        });
       }
     } catch {
-      setResponse({
-        success: false,
-        status: "error",
-        message: "Unable to submit answer. Try again in a moment.",
-      });
+      setAnswerError("Unable to submit answer. Try again in a moment.");
     } finally {
       setAnswerLoading(false);
     }
@@ -987,13 +1004,20 @@ export default function TechHuntExperience({ route }: TechHuntExperienceProps) {
                       <Input
                         id="tech-hunt-answer"
                         value={challengeAnswer}
-                        onChange={(event) =>
-                          setChallengeAnswer(event.target.value)
-                        }
+                        onChange={(event) => {
+                          setChallengeAnswer(event.target.value);
+                          if (answerError) setAnswerError(null);
+                        }}
                         placeholder="Enter answer"
                         autoComplete="off"
                         className="h-12 rounded-[2px] border-2 border-[#22385f] bg-[#040a18] text-base text-[#e6f6ff] placeholder:text-[#4f678a] focus-visible:border-[#3d6ea8] focus-visible:ring-[#3d6ea8]/40"
                       />
+                      {answerError ? (
+                        <p className="flex items-center gap-2 rounded-[2px] border border-[#7a2a3a] bg-[#2a0d15]/80 px-3 py-2 text-sm text-[#ffd4dc]">
+                          <ShieldAlert className="h-4 w-4 shrink-0 text-[#ff7d96]" />
+                          {answerError}
+                        </p>
+                      ) : null}
                       <Button
                         type="submit"
                         disabled={answerLoading || !challengeAnswer.trim()}

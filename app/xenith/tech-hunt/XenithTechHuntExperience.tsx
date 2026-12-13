@@ -50,6 +50,7 @@ type VerifyResponse = {
     | "duplicate"
     | "event_inactive"
     | "not_all_verified"
+    | "incorrect_answer"
     | "error";
   message?: string;
   teamName?: string;
@@ -201,6 +202,7 @@ export default function XenithTechHuntExperience({ route }: XenithTechHuntExperi
   const [response, setResponse] = useState<VerifyResponse | null>(null);
   const [challengeAnswer, setChallengeAnswer] = useState("");
   const [answerLoading, setAnswerLoading] = useState(false);
+  const [answerError, setAnswerError] = useState<string | null>(null);
   const [cooldownSeconds, setCooldownSeconds] = useState(0);
   const syncProgress = useCallback(
     async (syncEmail: string) => {
@@ -214,6 +216,9 @@ export default function XenithTechHuntExperience({ route }: XenithTechHuntExperi
         const data = (await res.json()) as VerifyResponse;
         if (res.ok) {
           setResponse(data);
+          if (!data.questionUnlocked) {
+            setAnswerError(null);
+          }
         }
       } catch {
         // ignore background sync failures; user can still verify manually
@@ -323,6 +328,7 @@ export default function XenithTechHuntExperience({ route }: XenithTechHuntExperi
 
     setLoading(true);
     setResponse(null);
+    setAnswerError(null);
 
     try {
       const res = await fetch("/api/tech-hunt/verify", {
@@ -364,6 +370,7 @@ export default function XenithTechHuntExperience({ route }: XenithTechHuntExperi
     if (!answerEmail) return;
 
     setAnswerLoading(true);
+    setAnswerError(null);
 
     try {
       const res = await fetch("/api/tech-hunt/submit-answer", {
@@ -378,18 +385,22 @@ export default function XenithTechHuntExperience({ route }: XenithTechHuntExperi
       });
 
       const data = (await res.json()) as VerifyResponse;
-      setResponse(data);
 
       if (res.ok && data.success) {
+        setResponse(data);
         setChallengeAnswer("");
+        setAnswerError(null);
         void syncProgress(answerEmail);
+      } else if (data.status === "incorrect_answer") {
+        setAnswerError(data.message || "Incorrect answer. Try again.");
+      } else {
+        setResponse({
+          ...data,
+          status: data.status || "error",
+        });
       }
     } catch {
-      setResponse({
-        success: false,
-        status: "error",
-        message: "Unable to submit answer. Try again in a moment.",
-      });
+      setAnswerError("Unable to submit answer. Try again in a moment.");
     } finally {
       setAnswerLoading(false);
     }
@@ -813,13 +824,20 @@ export default function XenithTechHuntExperience({ route }: XenithTechHuntExperi
                       <Input
                         id="xenith-tech-hunt-answer"
                         value={challengeAnswer}
-                        onChange={(event) =>
-                          setChallengeAnswer(event.target.value)
-                        }
+                        onChange={(event) => {
+                          setChallengeAnswer(event.target.value);
+                          if (answerError) setAnswerError(null);
+                        }}
                         placeholder="Enter answer"
                         autoComplete="off"
                         className="h-12 border-white/10 bg-slate-900/80 text-base text-slate-100 placeholder:text-slate-500"
                       />
+                      {answerError ? (
+                        <p className="flex items-center gap-2 rounded-lg border border-red-500/40 bg-red-950/50 px-3 py-2 text-sm text-red-200">
+                          <ShieldAlert className="h-4 w-4 shrink-0 text-red-400" />
+                          {answerError}
+                        </p>
+                      ) : null}
                       <Button
                         type="submit"
                         disabled={answerLoading || !challengeAnswer.trim()}

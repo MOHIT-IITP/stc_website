@@ -1,19 +1,18 @@
 "use server";
 
 import connectDB from "@/lib/connectdb";
-import Team from "@/schema/Team";
-import EventSettings from "@/schema/EventSettings";
-import Route from "@/schema/TechHuntRoute";
-import Verification from "@/schema/Verification";
+import XenithTeam from "@/schema/XenithTeam";
+import XenithEventSettings from "@/schema/XenithEventSettings";
+import XenithRoute from "@/schema/XenithRoute";
+import XenithVerification from "@/schema/XenithVerification";
 import { revalidatePath } from "next/cache";
 
 export async function getDashboardData() {
   await connectDB();
 
-  // Ensure EventSettings exists for xenith
-  let settings = await EventSettings.findOne({ event: "xenith" });
+  let settings = await XenithEventSettings.findOne();
   if (!settings) {
-    settings = await EventSettings.create({
+    settings = await XenithEventSettings.create({
       event: "xenith",
       techHuntActive: false,
       cooldownDuration: 60,
@@ -21,40 +20,57 @@ export async function getDashboardData() {
     });
   }
 
-  // Check routes count for sanity
-  const routes = await Route.find({ event: "xenith" }).lean();
+  const routes = await XenithRoute.find().lean();
 
-  // Fetch all teams
-  const teams = await Team.find({ event: "xenith" })
-    .populate({ path: "routeId", model: Route })
+  const teams = await XenithTeam.find()
+    .populate({ path: "routeId", model: XenithRoute })
     .sort({ currentLevel: -1, completedAt: 1 })
     .lean();
 
-  // Fetch all verifications
-  const verifications = await Verification.find({ event: "xenith" }).lean();
+  const verifications = await XenithVerification.find().lean();
 
-  // process the response to deal with ObjectIds & Dates (since we pass to Client Component)
   return JSON.parse(JSON.stringify({ settings, teams, verifications, routes }));
 }
 
 export async function toggleEventStatus(currentStatus: boolean) {
   await connectDB();
-  const settings = await EventSettings.findOne({ event: "xenith" });
-  if (settings) {
-    settings.techHuntActive = !currentStatus;
-    if (!currentStatus && !settings.eventStartedAt) {
-      settings.eventStartedAt = new Date();
-    }
-    await settings.save();
-    revalidatePath("/admin/xenith-tech-hunt");
+  const existing = await XenithEventSettings.findOne();
+  const nextActive = !currentStatus;
+  const update: Record<string, unknown> = {
+    techHuntActive: nextActive,
+  };
+  if (nextActive && !existing?.eventStartedAt) {
+    update.eventStartedAt = new Date();
   }
+
+  const settings = await XenithEventSettings.findOneAndUpdate(
+    {},
+    {
+      $set: update,
+      $setOnInsert: {
+        event: "xenith",
+        cooldownDuration: 60,
+        maxAttemptsPerMinute: 10,
+      },
+    },
+    {
+      upsert: true,
+      new: true,
+      setDefaultsOnInsert: true,
+    },
+  ).lean();
+
+  revalidatePath("/admin/xenith-tech-hunt");
+  revalidatePath("/tech-hunt");
+  revalidatePath("/xenith/tech-hunt");
+  return JSON.parse(JSON.stringify(settings));
 }
 
 export async function updateTeamStatus(teamId: string, status: string) {
   await connectDB();
-  const team = await Team.findOne({ _id: teamId, event: "xenith" }).populate({
+  const team = await XenithTeam.findById(teamId).populate({
     path: "routeId",
-    model: Route,
+    model: XenithRoute,
   });
 
   if (!team) {
@@ -78,20 +94,20 @@ export async function updateTeamStatus(teamId: string, status: string) {
     update.currentLevel = totalLevels ?? team.currentLevel;
   }
 
-  await Team.findByIdAndUpdate(teamId, update);
+  await XenithTeam.findByIdAndUpdate(teamId, update);
   revalidatePath("/admin/xenith-tech-hunt");
 }
 
 export async function adjustTeamLevel(teamId: string, levelDelta: number) {
   await connectDB();
-  const team = await Team.findOne({ _id: teamId, event: "xenith" }).populate({
+  const team = await XenithTeam.findById(teamId).populate({
     path: "routeId",
-    model: Route,
+    model: XenithRoute,
   });
 
   if (team) {
     const routeDoc = team.routeId as unknown as { totalLevels?: number } | null;
-    const maxLevel = routeDoc?.totalLevels ?? 7;
+    const maxLevel = routeDoc?.totalLevels ?? 8;
     const nextLevel = Math.min(
       maxLevel,
       Math.max(1, team.currentLevel + levelDelta),
@@ -118,7 +134,7 @@ export async function adjustTeamLevel(teamId: string, levelDelta: number) {
 
 export async function clearTeamCooldown(teamId: string) {
   await connectDB();
-  await Team.findOneAndUpdate({ _id: teamId, event: "xenith" }, {
+  await XenithTeam.findByIdAndUpdate(teamId, {
     cooldownUntil: null,
   });
   revalidatePath("/admin/xenith-tech-hunt");

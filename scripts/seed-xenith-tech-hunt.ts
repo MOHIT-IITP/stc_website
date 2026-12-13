@@ -4,18 +4,22 @@ import { fileURLToPath } from "url";
 import mongoose from "mongoose";
 
 const __dirname = path.dirname(fileURLToPath(import.meta.url));
+config({ path: path.join(__dirname, "../.env.local") });
 config({ path: path.join(__dirname, "../.env") });
 
 import connectDB from "../lib/connectdb";
 import {
-  XENITH_TECH_HUNT_SEED_DATA,
-  XENITH_TECH_HUNT_QUESTIONS,
-} from "../config/xenithTechHuntSeedData";
-import EventSettings from "../schema/EventSettings";
-import Team from "../schema/Team";
-import Route from "../schema/TechHuntRoute";
+  TECH_HUNT_SEED_DATA,
+  TECH_HUNT_QUESTIONS,
+} from "../config/xenith.techdata";
+import { getUniqueTeamMembers } from "../lib/techHunt";
+import XenithEventSettings from "../schema/XenithEventSettings";
+import XenithTeam from "../schema/XenithTeam";
+import XenithRoute from "../schema/XenithRoute";
+import XenithVerification from "../schema/XenithVerification";
 
 type SeedQuestion = {
+  id: number;
   question: string;
   answer: string | string[];
   imageUrl: string | null;
@@ -25,70 +29,112 @@ async function seedXenithTechHunt() {
   try {
     await connectDB();
 
-    await Team.deleteMany({});
-    await Route.deleteMany({});
+    const questionById = new Map<number, SeedQuestion>(
+      (TECH_HUNT_QUESTIONS as SeedQuestion[]).map((q) => [q.id, q]),
+    );
 
-    const routeDocs = await Route.create(
-      XENITH_TECH_HUNT_SEED_DATA.map((entry) => ({
+    const routePayloads = TECH_HUNT_SEED_DATA.map((entry) => {
+      const levels = entry.route.levels.map((level) => {
+        const q =
+          questionById.get(level.questionIndex) ??
+          (TECH_HUNT_QUESTIONS[level.questionIndex - 1] as SeedQuestion | undefined);
+
+        if (!q || !q.question || !level.clue) {
+          throw new Error(
+            `Invalid level payload for route ${entry.route.routeCode} level ${level.level} (questionIndex=${level.questionIndex})`,
+          );
+        }
+
+        const answers = Array.isArray(q.answer) ? q.answer : [q.answer];
+        if (!answers.length || answers.some((a) => !String(a).trim())) {
+          throw new Error(
+            `Missing answer for questionIndex=${level.questionIndex} in ${entry.route.routeCode}`,
+          );
+        }
+
+        return {
+          level: level.level,
+          route: level.route,
+          clue: level.clue,
+          question: q.question,
+          answer: answers,
+          imageUrl: q.imageUrl ?? null,
+        };
+      });
+
+      return {
         routeCode: entry.route.routeCode,
-        levels: entry.route.levels.map((level) => ({
-          ...level,
-          question:
-            (XENITH_TECH_HUNT_QUESTIONS[level.questionIndex] as SeedQuestion)
-              ?.question || "",
-          answer:
-            (XENITH_TECH_HUNT_QUESTIONS[level.questionIndex] as SeedQuestion)
-              ?.answer || "",
-          imageUrl:
-            (XENITH_TECH_HUNT_QUESTIONS[level.questionIndex] as SeedQuestion)
-              ?.imageUrl ?? null,
-        })),
-        totalLevels: entry.route.levels.length,
-        event: "xenith",
-      }))
-    );
+        levels,
+        totalLevels: levels.length,
+        event: "xenith" as const,
+      };
+    });
 
+    // Clear only the dedicated Xenith collections; old collections remain untouched.
+    await XenithVerification.deleteMany({});
+    await XenithTeam.deleteMany({});
+    await XenithRoute.deleteMany({});
+
+    const routeDocs = await XenithRoute.create(routePayloads);
     const routeByCode = new Map(
-      routeDocs.map((route) => [route.routeCode, route])
+      routeDocs.map((route) => [route.routeCode, route]),
     );
 
-    await Team.create(
-      XENITH_TECH_HUNT_SEED_DATA.map((entry) => ({
+    const teamPayloads = TECH_HUNT_SEED_DATA.map((entry) => {
+      const routeDoc = routeByCode.get(entry.route.routeCode.toUpperCase());
+      if (!routeDoc) {
+        throw new Error(`Missing created route for ${entry.route.routeCode}`);
+      }
+
+      const uniqueMembers = getUniqueTeamMembers(entry.members);
+      if (uniqueMembers.length < 1) {
+        throw new Error(`Team ${entry.teamName} has no valid members`);
+      }
+
+      return {
         teamName: entry.teamName,
         leaderName: entry.leaderName,
         leaderEmail: entry.leaderEmail,
-        members: entry.members,
-        routeId: routeByCode.get(entry.route.routeCode)?._id,
-        routeCode: entry.route.routeCode,
+        members: uniqueMembers,
+        routeId: routeDoc._id,
+        routeCode: routeDoc.routeCode,
+        event: "xenith" as const,
         currentLevel: 1,
-        event: "xenith",
         status: "pending" as const,
         completed: false,
-      }))
-    );
+      };
+    });
 
-    await EventSettings.findOneAndUpdate(
-      { event: "xenith" },
+    await XenithTeam.create(teamPayloads);
+
+    await XenithEventSettings.findOneAndUpdate(
+      {},
       {
         $set: {
           event: "xenith",
-          techHuntActive: true,
+          techHuntActive: false,
           cooldownDuration: 60,
           maxAttemptsPerMinute: 10,
         },
         $setOnInsert: {
-          eventStartedAt: new Date(),
+          eventStartedAt: null,
         },
       },
       {
         upsert: true,
         new: true,
         setDefaultsOnInsert: true,
-      }
+      },
     );
 
+    const [routeCount, teamCount, settingsCount] = await Promise.all([
+      XenithRoute.countDocuments(),
+      XenithTeam.countDocuments(),
+      XenithEventSettings.countDocuments(),
+    ]);
+
     console.log(
-      `Seeded ${XENITH_TECH_HUNT_SEED_DATA.length} Xenith Treasure Hunt teams and routes.`
+      `Seeded ${teamCount} Xenith teams, ${routeCount} Xenith routes, and ${settingsCount} Xenith settings doc(s) into dedicated collections.`,
     );
   } catch (error) {
     console.error("Xenith Treasure Hunt seed failed:", error);

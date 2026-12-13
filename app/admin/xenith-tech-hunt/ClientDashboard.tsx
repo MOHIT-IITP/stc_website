@@ -83,7 +83,10 @@ export default function ClientDashboard({ initialData }: { initialData: any }) {
     const totalLevels = Number(
       team.routeId?.totalLevels || team.routeId?.levels?.length || 0,
     );
-    const isCompleted = totalLevels > 0 && latestVerifiedLevel >= totalLevels;
+    const isCompleted =
+      totalLevels > 0 &&
+      latestVerifiedLevel >= totalLevels &&
+      (Boolean(team.completed) || team.currentLevel > totalLevels);
 
     return {
       validVerifications,
@@ -106,11 +109,18 @@ export default function ClientDashboard({ initialData }: { initialData: any }) {
       if (aInfo.isCompleted !== bInfo.isCompleted)
         return aInfo.isCompleted ? -1 : 1;
       if (aInfo.isCompleted) {
-        return (
-          new Date(a.completedAt).getTime() - new Date(b.completedAt).getTime()
-        );
+        const aTime = a.completedAt
+          ? new Date(a.completedAt).getTime()
+          : Number.MAX_SAFE_INTEGER;
+        const bTime = b.completedAt
+          ? new Date(b.completedAt).getTime()
+          : Number.MAX_SAFE_INTEGER;
+        return aTime - bTime;
       }
-      return getVerificationDerivedLevel(b) - getVerificationDerivedLevel(a);
+      const aDerived = getVerificationDerivedLevel(a);
+      const bDerived = getVerificationDerivedLevel(b);
+      if (bDerived !== aDerived) return bDerived - aDerived;
+      return (b.currentLevel || 0) - (a.currentLevel || 0);
     })
     .map((team: any, index: number) => ({
       ...team,
@@ -120,25 +130,22 @@ export default function ClientDashboard({ initialData }: { initialData: any }) {
   const handleToggleEvent = async () => {
     setLoading(true);
     try {
-      await toggleEventStatus(settings.techHuntActive);
+      const updatedSettings = await toggleEventStatus(settings.techHuntActive);
       toast.success(
-        `Event ${settings.techHuntActive ? "Stopped" : "Started"}!`,
-        {
-          description: "Refresh to see fully updated data.",
-        },
+        `Event ${updatedSettings.techHuntActive ? "Started" : "Stopped"}!`,
       );
-      // Simple optimistic update
-      setData({
-        ...data,
-        settings: {
-          ...settings,
-          techHuntActive: !settings.techHuntActive,
-        },
+      setData((prev: any) => ({
+        ...prev,
+        settings: updatedSettings,
+      }));
+      startTransition(() => {
+        router.refresh();
       });
     } catch (err) {
       toast.error("Action failed.");
+    } finally {
+      setLoading(false);
     }
-    setLoading(false);
   };
 
   const handleStatusChange = async (teamId: string, status: string) => {

@@ -1,7 +1,9 @@
 import type { Metadata } from "next";
 import connectDB from "@/lib/connectdb";
-import Route from "@/schema/TechHuntRoute";
+import XenithRoute from "@/schema/XenithRoute";
 import XenithTechHuntExperience from "@/app/xenith/tech-hunt/XenithTechHuntExperience";
+
+export const dynamic = "force-dynamic";
 
 export const metadata: Metadata = {
   title: "Xenith Treasure Hunt | STC IIT Patna",
@@ -45,7 +47,7 @@ export default async function XenithTechHuntPage({ searchParams }: PageProps) {
   // If route is provided, validate it exists in database
   if (route) {
     await connectDB();
-    const routeExists = await Route.findOne({
+    const routeExists = await XenithRoute.findOne({
       "levels.route": route.toLowerCase().trim(),
     });
 
