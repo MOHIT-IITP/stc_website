@@ -8,8 +8,11 @@ import AdminNav from "./adminNav";
 
 export function LayoutWrapper({ children }: { children: React.ReactNode }) {
   const pathname = usePathname();
-  const isTechHuntPage = pathname === "/tech-hunt";
-  const isStandalonePage = pathname === "/phoenix" || pathname === "/apex";
+  // Immersive event pages render fully standalone (no site chrome or loader).
+  const isStandalonePage =
+    pathname === "/phoenix" ||
+    pathname === "/apex" ||
+    pathname === "/tech-hunt";
 
   if (isStandalonePage) {
     return <>{children}</>;
@@ -17,10 +20,10 @@ export function LayoutWrapper({ children }: { children: React.ReactNode }) {
 
   return (
     <VideoTransition>
-      {!isTechHuntPage ? <Navigation /> : null}
-      {!isTechHuntPage ? <AdminNav /> : null}
+      <Navigation />
+      <AdminNav />
       <main className="min-h-screen">{children}</main>
-      {!isTechHuntPage ? <FooterWrapper /> : null}
+      <FooterWrapper />
     </VideoTransition>
   );
 }

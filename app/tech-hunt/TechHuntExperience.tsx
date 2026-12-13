@@ -11,28 +11,20 @@ import {
   Fingerprint,
   MapPin,
   ShieldAlert,
-  Bolt,
-  AlertCircle,
-  Lock,
   Sparkles,
   Terminal,
   Trophy,
   Users,
+  Gem,
+  Boxes,
+  Compass,
+  Flame,
 } from "lucide-react";
 import { Button } from "@/components/ui/button";
 import { Card, CardContent, CardHeader, CardTitle } from "@/components/ui/card";
 import { Badge } from "@/components/ui/badge";
 import { Input } from "@/components/ui/input";
 import Image from "next/image";
-
-// Add Sora font import for this page only
-if (typeof document !== "undefined") {
-  const link = document.createElement("link");
-  link.href =
-    "https://fonts.googleapis.com/css2?family=Sora:wght@700;800&display=swap";
-  link.rel = "stylesheet";
-  document.head.appendChild(link);
-}
 
 type TechHuntExperienceProps = {
   route?: string;
@@ -41,16 +33,16 @@ type TechHuntExperienceProps = {
 type VerifyResponse = {
   success: boolean;
   status?:
-    | "waiting"
-    | "question_unlocked"
-    | "level_completed"
-    | "completed"
-    | "cooldown"
-    | "wrong_route"
-    | "duplicate"
-    | "event_inactive"
-    | "not_all_verified"
-    | "error";
+  | "waiting"
+  | "question_unlocked"
+  | "level_completed"
+  | "completed"
+  | "cooldown"
+  | "wrong_route"
+  | "duplicate"
+  | "event_inactive"
+  | "not_all_verified"
+  | "error";
   message?: string;
   teamName?: string;
   currentLevel?: number;
@@ -91,7 +83,60 @@ const EVENT_FLOW = [
   "Correct answer unlocks next clue",
 ];
 
-const SECRET_COPY = "Access signal hidden. Tap the emblem.";
+const SECRET_COPY =
+  "The portal is sealed. Strike the emblem block to reveal the hidden entry.";
+
+// ---- Xenith / Minecraft theme tokens -------------------------------------
+const PIXEL = "var(--font-xenith-pixel), ui-monospace, monospace";
+const UI = "var(--font-xenith-ui), ui-monospace, monospace";
+
+const PANEL =
+  "relative rounded-[2px] border-2 border-[#22385f] bg-[#081123]/95 shadow-[inset_0_1px_0_rgba(185,244,255,0.10),inset_0_-3px_0_rgba(0,0,0,0.5),0_20px_50px_rgba(1,6,18,0.6)]";
+
+const MC_BTN =
+  "rounded-[2px] border-2 border-[#1b3459] shadow-[inset_0_2px_0_rgba(255,255,255,0.22),inset_0_-3px_0_rgba(0,0,0,0.35)] transition-colors duration-150 ease-in-out active:translate-y-[1px]";
+
+const PANEL_BG =
+  "bg-[radial-gradient(circle_at_50%_-20%,rgba(127,227,255,0.22),transparent_45%),radial-gradient(circle_at_85%_10%,rgba(94,242,196,0.10),transparent_38%),radial-gradient(circle_at_10%_70%,rgba(79,140,230,0.14),transparent_45%),linear-gradient(180deg,#050a1c_0%,#071129_55%,#03060f_100%)]";
+
+const PIXEL_GRID =
+  "bg-[linear-gradient(rgba(127,227,255,0.045)_1px,transparent_1px),linear-gradient(90deg,rgba(127,227,255,0.045)_1px,transparent_1px)] [background-size:52px_52px]";
+
+function AuroraBackdrop() {
+  return (
+    <>
+      <div
+        className={`pointer-events-none absolute inset-0 ${PANEL_BG}`}
+        aria-hidden
+      />
+      <div
+        className={`pointer-events-none absolute inset-0 opacity-70 ${PIXEL_GRID}`}
+        aria-hidden
+      />
+      <div
+        className="pointer-events-none absolute inset-x-0 top-0 h-64 bg-[radial-gradient(ellipse_at_top,rgba(94,242,196,0.18),transparent_60%)]"
+        aria-hidden
+      />
+      {/* floating voxel shards */}
+      <div
+        className="pointer-events-none absolute left-[6%] top-[22%] h-14 w-14 rotate-12 border border-[#7fe3ff]/20 bg-[#7fe3ff]/5 shadow-[inset_0_0_18px_rgba(127,227,255,0.12)]"
+        aria-hidden
+      />
+      <div
+        className="pointer-events-none absolute right-[9%] top-[16%] h-10 w-10 -rotate-6 border border-[#b9f4ff]/15 bg-[#b9f4ff]/5"
+        aria-hidden
+      />
+      <div
+        className="pointer-events-none absolute right-[20%] top-[52%] h-16 w-16 rotate-6 border border-[#7fe3ff]/10 bg-[#7fe3ff]/[0.03]"
+        aria-hidden
+      />
+      <div
+        className="pointer-events-none absolute bottom-[18%] left-[16%] h-8 w-8 rotate-12 border border-[#b9f4ff]/10 bg-[#b9f4ff]/[0.04]"
+        aria-hidden
+      />
+    </>
+  );
+}
 
 function TechHuntNavbar({
   isCheckpointMode,
@@ -103,31 +148,44 @@ function TechHuntNavbar({
   isSyncing?: boolean;
 }) {
   return (
-    <header className="sticky top-0 z-40 border-b border-emerald-300/15 bg-[#03110d]/80 backdrop-blur">
+    <header className="sticky top-0 z-40 border-b-2 border-[#16294a] bg-[#040918]/90 backdrop-blur">
       <div className="mx-auto flex h-14 w-full max-w-6xl items-center justify-between gap-2 px-3 sm:h-16 sm:px-6 lg:px-8">
         <div className="flex min-w-0 items-center gap-2 sm:gap-3">
-          <Image
-            src="/phoenix/logo.png"
-            alt="Phoenix Treasure Hunt"
-            width={44}
-            height={44}
-            className="h-9 w-9 shrink-0 sm:h-12 sm:w-12"
-          />
-          <p className="truncate text-[11px] font-semibold uppercase tracking-[0.18em] text-emerald-100/90 sm:text-sm sm:tracking-[0.28em]">
-            Phoenix Treasure Hunt
-          </p>
+          <span className="grid h-9 w-9 shrink-0 place-items-center sm:h-10 sm:w-10">
+            <Image
+              src="/xenith-2.0/xenith-logo.webp"
+              alt="xenith logo"
+              height={50}
+              width={50}
+            />
+          </span>
+          <div className="min-w-0">
+            <p
+              className="truncate text-[11px] uppercase leading-none tracking-[0.2em] text-[#eaf9ff] [text-shadow:0_0_10px_rgba(127,227,255,0.45)] sm:text-[13px]"
+              style={{ fontFamily: PIXEL }}
+            >
+              Xenith
+            </p>
+            <p
+              className="mt-1 truncate text-[8px] uppercase tracking-[0.32em] text-[#6583b0] sm:text-[9px]"
+              style={{ fontFamily: UI }}
+            >
+              Treasure Hunt
+            </p>
+          </div>
         </div>
 
-        <nav className="flex shrink-0 items-center gap-1.5 sm:gap-3">
+        <nav className="flex shrink-0 items-center gap-1.5 sm:gap-2.5">
           {isCheckpointMode ? (
-            <Badge className="hidden border-emerald-300/20 bg-emerald-300/10 text-emerald-100 sm:inline-flex">
+            <Badge className="hidden border-2 border-[#2c4d7d] bg-[#0a1428] text-[9px] tracking-[0.16em] text-[#9fe8ff] hover:bg-[#0a1428] sm:inline-flex" style={{ fontFamily: UI }}>
               {checkpointLabel}
             </Badge>
           ) : (
             <Button
               asChild
               variant="outline"
-              className="h-8 min-w-[68px] border-emerald-300/25 bg-transparent px-2.5 text-[11px] text-emerald-100 transition-colors duration-150 ease-in-out sm:h-9 sm:px-3 sm:text-xs"
+              className={`${MC_BTN} h-8 min-w-[68px] border-[#2c4d7d] bg-[#0a1428]/70 px-2.5 text-[9px] uppercase tracking-[0.14em] text-[#b9e8ff] hover:bg-[#122444] sm:h-9 sm:px-3`}
+              style={{ fontFamily: UI }}
             >
               <Link href="#rules">Rules</Link>
             </Button>
@@ -135,20 +193,19 @@ function TechHuntNavbar({
 
           <Button
             asChild
-            className="h-8 min-w-[78px] bg-[#B8FFE1] px-2.5 text-[11px] text-[#052015] hover:bg-[#D2FFE9] transition-colors duration-150 ease-in-out sm:h-9 sm:px-3 sm:text-xs"
+            className={`${MC_BTN} h-8 min-w-[78px] bg-[#3fa9d6] px-2.5 text-[9px] uppercase tracking-[0.12em] text-[#03131f] hover:bg-[#63c8ef] sm:h-9 sm:px-3`}
+            style={{ fontFamily: UI }}
           >
             <Link
-              href={
-                isCheckpointMode ? "/tech-hunt" : "/registration/404-not-found"
-              }
+              href={isCheckpointMode ? "/tech-hunt" : "#portal"}
             >
-              {isCheckpointMode ? "Landing" : "Register"}
+              {isCheckpointMode ? "Landing" : "Enter Portal"}
             </Link>
           </Button>
 
           {isSyncing && (
-            <Badge className="ml-2 hidden border-emerald-500/30 bg-emerald-500/10 text-[10px] tracking-widest text-emerald-400 md:inline-flex">
-              SYNC: ACTIVE
+            <Badge className="ml-2 hidden border-2 border-[#1e6f57] bg-[#0c2a23] text-[8px] tracking-[0.2em] text-[#5ef2c4] hover:bg-[#0c2a23] md:inline-flex" style={{ fontFamily: UI }}>
+              SYNC
             </Badge>
           )}
         </nav>
@@ -174,7 +231,7 @@ function linkify(text?: string): React.ReactNode {
         href={url}
         target="_blank"
         rel="noopener noreferrer"
-        className="text-emerald-200 underline"
+        className="text-[#7fe3ff] underline decoration-[#7fe3ff]/40 underline-offset-4"
       >
         {url}
       </a>,
@@ -288,7 +345,7 @@ export default function TechHuntExperience({ route }: TechHuntExperienceProps) {
         0,
         Math.ceil(
           (new Date(response.cooldownUntil as string).getTime() - Date.now()) /
-            1000,
+          1000,
         ),
       );
       setCooldownSeconds(remaining);
@@ -398,47 +455,51 @@ export default function TechHuntExperience({ route }: TechHuntExperienceProps) {
 
   if (!isCheckpointMode) {
     return (
-      <main className="min-h-screen overflow-hidden bg-[#0e0e0e] text-[#e5e2e1]">
+      <main className="relative min-h-screen overflow-hidden bg-[#050a1c] text-[#e6f6ff]">
+        <AuroraBackdrop />
+
         <TechHuntNavbar
           isCheckpointMode={isCheckpointMode}
           checkpointLabel={checkpointLabel}
           isSyncing={false}
         />
 
-        <div className="mx-auto max-w-7xl px-6 pb-24 pt-40 md:px-16">
-          <section className="grid items-center gap-16 lg:grid-cols-[1.1fr_0.9fr]">
+        <div className="relative mx-auto max-w-7xl px-5 pb-24 pt-20 sm:px-6 md:px-16 md:pt-28">
+          <section className="grid items-center gap-14 lg:grid-cols-[1.05fr_0.95fr]">
             <div>
-              <div className="mb-6 flex items-center gap-3">
-                <span className="text-[10px] uppercase tracking-[0.25em] text-[#879487]">
-                  Operation ID:
-                </span>
 
-                <span className="text-[11px] font-bold tracking-[0.15em]">
-                  PHOENIX-HUNT-2026
-                </span>
-              </div>
 
-              <h1
-                className="text-6xl font-black uppercase leading-[0.9] tracking-tight md:text-8xl"
-                style={{ fontFamily: "Sora, sans-serif" }}
-              >
-                PHOENIX
-                <br />
-                TECH
-                <br />
-                <span className="text-[#50c878]">HUNT</span>
+              <h1 className="mt-1">
+                <span className="sr-only">Xenith — The Frozen Treasure Hunt</span>
+                <Image
+                  src="/xenith-2.0/xenith-2.0.webp"
+                  alt="Xenith"
+                  width={1805}
+                  height={979}
+                  priority
+                  className="h-auto w-full max-w-[320px] drop-shadow-[0_0_34px_rgba(127,227,255,0.35)] sm:max-w-[440px] md:max-w-[500px]"
+                />
               </h1>
 
-              <p className="mt-8 max-w-xl text-lg leading-relaxed text-[#879487]">
-                A live QR treasure hunt built for teams moving across campus
-                under pressure. Decode riddles, find checkpoints, verify
-                together, and stay ahead of every other squad.
+              <p
+                className="mt-5 text-[9px] uppercase tracking-[0.42em] text-[#7fe3ff] sm:text-[11px]"
+                style={{ fontFamily: PIXEL }}
+              >
+                The Frozen Treasure Hunt
               </p>
 
-              <div className="mt-10 flex flex-wrap gap-4">
+              <p className="mt-6 max-w-xl text-base leading-relaxed text-[#93aacb] sm:text-lg">
+                A Minecraft-inspired QR treasure hunt for teams carving their
+                way across a frozen campus. Decode riddles, mine for hidden
+                checkpoints, verify together, and reach the portal before every
+                other squad.
+              </p>
+
+              <div className="mt-9 flex flex-wrap gap-3">
                 <Button
                   asChild
-                  className="h-14 rounded-lg border border-[#2a2a2a] bg-[#131313] px-10 uppercase tracking-[0.25em] hover:bg-[#50c878] hover:text-[#03110d] transition-colors duration-150 ease-in-out"
+                  className={`${MC_BTN} h-13 rounded-[2px] bg-[#3fa9d6] px-8 text-[14px] uppercase tracking-[0.24em] text-[#03131f] hover:bg-[#63c8ef]`}
+                  style={{ fontFamily: UI }}
                 >
                   <Link href="#how-it-works">
                     Enter The Hunt
@@ -449,51 +510,79 @@ export default function TechHuntExperience({ route }: TechHuntExperienceProps) {
                 <Button
                   asChild
                   variant="outline"
-                  className="h-14  border border-[#2a2a2a] bg-transparent rounded-lg px-10 uppercase tracking-[0.25em] text-white"
+                  className={`${MC_BTN} h-13 rounded-[2px] border-[#2c4d7d] bg-[#0a1428]/70 px-8 text-[10px] uppercase tracking-[0.24em] text-[#b9e8ff] hover:opacity-90`}
+                  style={{ fontFamily: UI }}
                 >
                   <Link href="#rules">Read Rules</Link>
                 </Button>
               </div>
+
             </div>
 
-            <div className="border rounded-2xl border-[#2a2a2a] bg-[#131313] p-10">
-              <div className="mb-6 flex items-center gap-2 text-[#50c878]">
-                <Terminal className="h-4 w-4" />
+            <div id="portal" className={`${PANEL} scroll-mt-24 p-6 md:p-8`}>
+              {/* Minecraft-style corner studs */}
+              <span className="absolute -left-[3px] -top-[3px] h-2 w-2 bg-[#7fe3ff]/70" aria-hidden />
+              <span className="absolute -right-[3px] -top-[3px] h-2 w-2 bg-[#7fe3ff]/70" aria-hidden />
+              <span className="absolute -bottom-[3px] -left-[3px] h-2 w-2 bg-[#7fe3ff]/40" aria-hidden />
+              <span className="absolute -bottom-[3px] -right-[3px] h-2 w-2 bg-[#7fe3ff]/40" aria-hidden />
 
-                <span className="text-[10px] uppercase tracking-[0.25em] text-[#879487]">
-                  Hidden Entry Console
+              <div className="mb-5 flex items-center gap-2 text-[#7fe3ff]">
+                <Terminal className="h-4 w-4" />
+                <span
+                  className="text-[8px] uppercase tracking-[0.26em] text-[#6f8cba]"
+                  style={{ fontFamily: UI }}
+                >
+                  Hidden entry console
                 </span>
               </div>
 
               <h2
-                className="text-3xl font-black uppercase"
-                style={{ fontFamily: "Sora, sans-serif" }}
+                className="text-2xl uppercase text-[#eaf9ff] sm:text-3xl"
+                style={{ fontFamily: PIXEL }}
               >
                 Access Node
               </h2>
 
-              <div className="mt-8 border border-[#2a2a2a] bg-black/30 p-6">
-                <div className="flex items-center gap-2 text-[#50c878]">
+              <div className="mt-7 border-2 border-[#1b2f52] bg-[#040a18] p-5 shadow-[inset_0_0_30px_rgba(127,227,255,0.06)]">
+                <div className="flex items-center gap-2 text-[#7fe3ff]">
                   <ChevronRight className="h-4 w-4" />
-                  <span className="text-xs uppercase tracking-[0.2em]">
+                  <span
+                    className="text-[9px] uppercase tracking-[0.22em]"
+                    style={{ fontFamily: UI }}
+                  >
                     signal.log
                   </span>
                 </div>
 
-                <p className="mt-6 leading-7 text-[#879487]">{SECRET_COPY}</p>
+                <p className="mt-5 leading-7 text-[#8fa6c9]">{SECRET_COPY}</p>
 
-                <button
-                  type="button"
-                  onClick={() => setSecretClicks((value) => value + 1)}
-                  className="mt-8 flex items-center gap-3 text-xs uppercase tracking-[0.25em] text-[#50c878]"
-                >
-                  <Fingerprint className="h-4 w-4" />
-                  Tap Emblem {secretClicks}/3
-                </button>
+                <div className="mt-6 flex items-center gap-3">
+                  <button
+                    type="button"
+                    onClick={() => setSecretClicks((value) => value + 1)}
+                    className={`${MC_BTN} inline-flex items-center gap-3 border-[#2c4d7d] bg-[#0a1428] px-4 py-2.5 text-[9px] uppercase tracking-[0.2em] text-[#9fe8ff] hover:bg-[#122444]`}
+                    style={{ fontFamily: UI }}
+                  >
+                    <Fingerprint className="h-4 w-4" />
+                    Tap Emblem {secretClicks}/3
+                  </button>
+
+                  <div className="flex gap-1" aria-hidden>
+                    {[0, 1, 2].map((slot) => (
+                      <span
+                        key={slot}
+                        className={`h-2.5 w-2.5 border border-[#2c4d7d] ${secretClicks > slot
+                          ? "bg-[#5ef2c4] shadow-[0_0_8px_#5ef2c4]"
+                          : "bg-[#0a1428]"
+                          }`}
+                      />
+                    ))}
+                  </div>
+                </div>
               </div>
 
-              <div className="mt-8 border border-dashed border-[#2a2a2a] p-6">
-                <p className="text-sm leading-relaxed text-[#879487]">
+              <div className="mt-6 border-2 border-dashed border-[#22385f] bg-[#061024]/60 p-5">
+                <p className="text-sm leading-relaxed text-[#7f96b9]">
                   The hidden portal should not be obvious. Discover it, then
                   continue.
                 </p>
@@ -501,14 +590,18 @@ export default function TechHuntExperience({ route }: TechHuntExperienceProps) {
                 {revealRegistration ? (
                   <Button
                     asChild
-                    className="mt-6 w-full rounded-none bg-[#50c878] text-[#03110d] hover:bg-[#72d993] transition-colors duration-150 ease-in-out"
+                    className={`${MC_BTN} mt-5 h-12 w-full rounded-[2px] bg-[#5ef2c4] text-[10px] uppercase tracking-[0.16em] text-[#04231b] hover:bg-[#86ffd8]`}
+                    style={{ fontFamily: UI }}
                   >
                     <Link href="/registration">
                       Open Hidden Registration Portal
                     </Link>
                   </Button>
                 ) : (
-                  <p className="mt-6 text-xs uppercase tracking-[0.2em] text-[#879487]">
+                  <p
+                    className="mt-5 text-[9px] uppercase tracking-[0.2em] text-[#5d7aa8]"
+                    style={{ fontFamily: UI }}
+                  >
                     Awaiting signal pattern...
                   </p>
                 )}
@@ -516,32 +609,44 @@ export default function TechHuntExperience({ route }: TechHuntExperienceProps) {
             </div>
           </section>
 
-          <section id="rules" className="mt-32">
-            <div className="mb-16 flex items-end justify-between gap-6">
+          <section id="rules" className="mt-28 md:mt-32">
+            <div className="mb-12 flex items-end justify-between gap-6">
               <div>
-                <span className="text-[10px] uppercase tracking-[0.25em] text-[#879487]">
+                <span
+                  className="text-[9px] uppercase tracking-[0.28em] text-[#5d7aa8]"
+                  style={{ fontFamily: UI }}
+                >
                   Section_01
                 </span>
 
                 <h2
-                  className="mt-3 text-4xl font-black uppercase tracking-tight"
-                  style={{ fontFamily: "Sora, sans-serif" }}
+                  className="mt-3 break-words text-lg uppercase leading-tight tracking-tight text-[#eaf9ff] sm:text-2xl md:text-4xl"
+                  style={{ fontFamily: PIXEL }}
                 >
                   Rules Of Engagement
                 </h2>
               </div>
 
-              <div className="hidden h-px flex-1 bg-[#2a2a2a] md:block" />
+              <div className="hidden h-px flex-1 bg-linear-to-r from-[#22385f] to-transparent md:block" />
             </div>
 
-            <div className="grid gap-px bg-[#2a2a2a] md:grid-cols-2 xl:grid-cols-3">
+            <div className="grid gap-3 md:grid-cols-2 xl:grid-cols-3">
               {LANDING_RULES.map((rule, index) => (
-                <div key={rule} className="bg-[#131313] p-8">
-                  <span className="text-[10px] uppercase tracking-[0.25em] text-[#879487]">
-                    Protocol_{String(index + 1).padStart(2, "0")}
-                  </span>
+                <div
+                  key={rule}
+                  className="group relative border-2 border-[#1b2f52] bg-[#081123]/80 p-6 shadow-[inset_0_1px_0_rgba(185,244,255,0.08)] transition-colors duration-150 hover:border-[#3d6ea8] hover:bg-[#0b1730]/90"
+                >
+                  <div className="flex items-center justify-between">
+                    <span
+                      className="text-[9px] uppercase tracking-[0.22em] text-[#5d7aa8]"
+                      style={{ fontFamily: UI }}
+                    >
+                      Protocol_{String(index + 1).padStart(2, "0")}
+                    </span>
+                    <span className="h-2 w-2 bg-[#7fe3ff]/40 transition-colors group-hover:bg-[#7fe3ff]" />
+                  </div>
 
-                  <p className="mt-4 text-sm font-bold uppercase leading-relaxed">
+                  <p className="mt-4 text-sm font-bold uppercase leading-relaxed text-[#c9ddf5]">
                     {rule}
                   </p>
                 </div>
@@ -549,36 +654,42 @@ export default function TechHuntExperience({ route }: TechHuntExperienceProps) {
             </div>
           </section>
 
-          <section id="how-it-works" className="mt-32">
-            <div className="mb-16">
-              <span className="text-[10px] uppercase tracking-[0.25em] text-[#879487]">
+          <section id="how-it-works" className="mt-28 md:mt-32">
+            <div className="mb-12">
+              <span
+                className="text-[9px] uppercase tracking-[0.28em] text-[#5d7aa8]"
+                style={{ fontFamily: UI }}
+              >
                 Section_02
               </span>
 
               <h2
-                className="mt-3 text-4xl font-black uppercase tracking-tight"
-                style={{ fontFamily: "Sora, sans-serif" }}
+                className="mt-3 break-words text-lg uppercase leading-tight tracking-tight text-[#eaf9ff] sm:text-2xl md:text-4xl"
+                style={{ fontFamily: PIXEL }}
               >
                 Gameplay Flow
               </h2>
             </div>
 
-            <div className="grid gap-4 md:grid-cols-2 xl:grid-cols-3">
+            <div className="grid gap-3 md:grid-cols-2 xl:grid-cols-3">
               {EVENT_FLOW.map((step, index) => (
                 <div
                   key={step}
-                  className="border border-[#2a2a2a] bg-[#131313] p-8"
+                  className="group border-2 border-[#1b2f52] bg-[#081123]/80 p-6 shadow-[inset_0_1px_0_rgba(185,244,255,0.08)] transition-colors duration-150 hover:border-[#3d6ea8] hover:bg-[#0b1730]/90"
                 >
-                  <span className="text-[10px] uppercase tracking-[0.25em] text-[#879487]">
+                  <span
+                    className="text-[9px] uppercase tracking-[0.22em] text-[#5d7aa8]"
+                    style={{ fontFamily: UI }}
+                  >
                     Step_{String(index + 1).padStart(2, "0")}
                   </span>
 
                   <div className="mt-5 flex items-center gap-4">
-                    <div className="flex h-10 w-10 items-center justify-center border border-[#2a2a2a] text-[#50c878]">
-                      {index + 1}
+                    <div className="grid h-10 w-10 shrink-0 place-items-center border-2 border-[#2c4d7d] bg-[#0a1428] text-[#7fe3ff] shadow-[inset_0_2px_0_rgba(185,244,255,0.15),inset_0_-3px_0_rgba(0,0,0,0.4)]">
+                      <span style={{ fontFamily: PIXEL }}>{index + 1}</span>
                     </div>
 
-                    <p className="text-lg font-bold uppercase tracking-wide">
+                    <p className="text-base font-bold uppercase tracking-wide text-[#d9ecff]">
                       {step}
                     </p>
                   </div>
@@ -587,26 +698,35 @@ export default function TechHuntExperience({ route }: TechHuntExperienceProps) {
             </div>
           </section>
 
-          <footer className="mt-32 border-t border-[#2a2a2a] pt-10">
+          <footer className="mt-28 border-t-2 border-[#16294a] pt-8 md:mt-32">
             <div className="flex flex-col gap-6 md:flex-row md:items-center md:justify-between">
               <div>
-                <p className="text-sm uppercase tracking-[0.2em] text-[#879487]">
+                <p
+                  className="text-[10px] uppercase tracking-[0.2em] text-[#7f96b9]"
+                  style={{ fontFamily: UI }}
+                >
                   Student Technical Council IIT Patna
                 </p>
 
-                <p className="mt-2 text-xs uppercase tracking-[0.25em] text-[#50c878]">
+                <p
+                  className="mt-2 text-[9px] uppercase tracking-[0.22em] text-[#7fe3ff]"
+                  style={{ fontFamily: UI }}
+                >
                   Support: stchybridiitp@gmail.com
                 </p>
               </div>
 
-              <div className="flex items-center gap-3 text-xs uppercase tracking-[0.25em] text-[#879487]">
-                <div className="h-2 w-2 animate-pulse bg-[#50c878]" />
+              <div
+                className="flex items-center gap-3 text-[9px] uppercase tracking-[0.22em] text-[#5d7aa8]"
+                style={{ fontFamily: UI }}
+              >
+                <div className="h-2 w-2 animate-pulse bg-[#5ef2c4] shadow-[0_0_8px_#5ef2c4]" />
                 Secure_Connection_Established
               </div>
             </div>
           </footer>
-        </div>
-      </main>
+        </div >
+      </main >
     );
   }
 
@@ -616,41 +736,56 @@ export default function TechHuntExperience({ route }: TechHuntExperienceProps) {
     totalMembers > 0 ? (verifiedCount / totalMembers) * 100 : 0;
 
   return (
-    <main className="min-h-screen bg-[radial-gradient(circle_at_top,rgba(184,255,225,0.12),transparent_42%),linear-gradient(180deg,#020b09_0%,#04120d_55%,#020805_100%)] text-slate-100">
+    <main className="relative min-h-screen overflow-hidden bg-[#050a1c] text-[#e6f6ff]">
+      <AuroraBackdrop />
+
       <TechHuntNavbar
         isCheckpointMode={isCheckpointMode}
         checkpointLabel={checkpointLabel}
         isSyncing={!!rememberedEmail}
       />
-      <div className="mx-auto flex min-h-[calc(100vh-3.5rem)] max-w-2xl flex-col justify-center px-4 py-4 sm:min-h-[calc(100vh-4rem)] sm:px-6 lg:px-8">
-        <div className="mb-4 flex items-center justify-between gap-2 text-[10px] uppercase tracking-[0.22em] text-emerald-200/90 sm:text-xs sm:tracking-[0.35em]">
-          <span className="truncate pr-2">Phoenix Treasure Hunt</span>
-          <span className="shrink-0">{checkpointLabel}</span>
+
+      <div className="relative mx-auto flex min-h-[calc(100vh-3.5rem)] max-w-2xl flex-col justify-center px-4 py-6 sm:min-h-[calc(100vh-4rem)] sm:px-6 lg:px-8">
+        <div
+          className="mb-4 flex items-center justify-between gap-2 text-[8px] uppercase tracking-[0.22em] text-[#7fe3ff]/90 sm:text-[9px] sm:tracking-[0.32em]"
+          style={{ fontFamily: UI }}
+        >
+          <span className="inline-flex min-w-0 items-center gap-2 truncate pr-2">
+            <Gem className="h-3.5 w-3.5 shrink-0 text-[#7fe3ff]" /> Xenith
+            Treasure Hunt
+          </span>
+          <span className="shrink-0 text-[#5d7aa8]">{checkpointLabel}</span>
         </div>
 
-        <Card className="relative overflow-hidden border-emerald-300/20 bg-[#061711]/85 shadow-2xl shadow-emerald-950/20 backdrop-blur">
-          <div className="absolute inset-x-0 top-0 h-px bg-linear-to-r from-transparent via-emerald-300 to-transparent" />
+        <Card className={`${PANEL} overflow-hidden`}>
+          <div className="absolute inset-x-0 top-0 h-0.5 bg-linear-to-r from-transparent via-[#7fe3ff] to-transparent" />
           <CardHeader className="space-y-4 pb-3">
-            <div className="flex items-center gap-2 text-emerald-200">
+            <div className="flex items-center gap-2 text-[#7fe3ff]">
               <MapPin className="h-4 w-4" />
-              <span className="text-xs uppercase tracking-[0.25em]">
+              <span
+                className="text-[9px] uppercase tracking-[0.26em]"
+                style={{ fontFamily: UI }}
+              >
                 Checkpoint detected
               </span>
             </div>
-            <CardTitle className="text-3xl text-white uppercase tracking-tight sm:text-4xl">
-              PHOENIX TREASURE HUNT
+            <CardTitle
+              className="break-words text-base uppercase leading-tight tracking-tight text-[#eaf9ff] sm:text-2xl md:text-3xl"
+              style={{ fontFamily: PIXEL }}
+            >
+              Xenith Checkpoint
             </CardTitle>
-            <p className="max-w-lg text-sm leading-6 text-slate-400 sm:text-base">
+            <p className="max-w-lg text-sm leading-6 text-[#93aacb] sm:text-base">
               Enter your registered email to verify at this checkpoint. The
               system will confirm your team, track progress, and unlock the next
-              clue when everyone is in sync.
+              frozen clue when everyone is in sync.
             </p>
           </CardHeader>
 
           <CardContent className="space-y-5 pb-6">
             <form onSubmit={handleVerify} className="space-y-3">
               <label
-                className="block text-sm font-medium text-slate-300"
+                className="block text-sm font-medium text-[#b9e8ff]"
                 htmlFor="tech-hunt-email"
               >
                 Registered email
@@ -663,7 +798,7 @@ export default function TechHuntExperience({ route }: TechHuntExperienceProps) {
                   onChange={(event) => setEmail(event.target.value)}
                   disabled={locked}
                   placeholder="Enter your College email ID"
-                  className="h-14 w-full rounded-full border border-white/10 bg-black/60 px-5 text-base text-slate-100 placeholder:text-slate-500"
+                  className="h-13 w-full rounded-[2px] border-2 border-[#22385f] bg-[#040a18] px-4 text-base text-[#e6f6ff] placeholder:text-[#4f678a] focus-visible:border-[#3d6ea8] focus-visible:ring-[#3d6ea8]/40"
                   autoComplete="email"
                 />
                 <Button
@@ -673,7 +808,8 @@ export default function TechHuntExperience({ route }: TechHuntExperienceProps) {
                     !email.trim() ||
                     (locked && email.trim().toLowerCase() !== rememberedEmail)
                   }
-                  className="h-14 rounded-full bg-[#0b7b4d] px-8 text-white hover:bg-[#0f9a61] transition-colors duration-150 ease-in-out"
+                  className={`${MC_BTN} h-13 shrink-0 rounded-[2px] bg-[#3fa9d6] px-7 text-[10px] uppercase tracking-[0.14em] text-[#03131f] hover:bg-[#63c8ef] disabled:opacity-50`}
+                  style={{ fontFamily: UI }}
                 >
                   {loading ? "Verifying..." : "Verify Identity"}
                 </Button>
@@ -681,48 +817,57 @@ export default function TechHuntExperience({ route }: TechHuntExperienceProps) {
             </form>
 
             {response?.teamName ? (
-              <div className="flex flex-wrap items-center gap-2 text-xs text-emerald-100/90">
-                <span className="uppercase tracking-[0.3em] text-slate-500">
+              <div className="flex flex-wrap items-center gap-2 text-xs text-[#b9e8ff]">
+                <span
+                  className="uppercase tracking-[0.24em] text-[#5d7aa8]"
+                  style={{ fontFamily: UI }}
+                >
                   Matched team
                 </span>
-                <Badge className="border-emerald-300/20 bg-emerald-300/10 text-emerald-100">
+                <Badge className="rounded-[2px] border-2 border-[#2c4d7d] bg-[#0a1428] text-[10px] text-[#9fe8ff] hover:bg-[#0a1428]">
                   {response.teamName}
                 </Badge>
               </div>
             ) : null}
 
             {rememberedEmail ? (
-              <div className="flex flex-wrap items-center gap-2 text-xs text-slate-400">
-                <span className="uppercase tracking-[0.3em] text-slate-500">
+              <div className="flex flex-wrap items-center gap-2 text-xs text-[#7f96b9]">
+                <span
+                  className="uppercase tracking-[0.24em] text-[#5d7aa8]"
+                  style={{ fontFamily: UI }}
+                >
                   Last email
                 </span>
                 <Badge
                   variant="secondary"
-                  className="bg-white/10 text-slate-100"
+                  className="rounded-[2px] bg-[#0a1428] text-[#b9e8ff]"
                 >
                   {rememberedEmail}
                 </Badge>
               </div>
             ) : null}
 
-            <div className="rounded-xl border border-white/10 bg-white/5 p-4">
-              <div className="flex items-center justify-between text-sm text-slate-300">
+            <div className="border-2 border-[#1b2f52] bg-[#040a18] p-4">
+              <div className="flex items-center justify-between text-sm text-[#b9e8ff]">
                 <span>Verification status</span>
                 <span>
                   {verifiedCount}/{totalMembers || "?"} verified
                 </span>
               </div>
-              <div className="mt-3 h-2 overflow-hidden rounded-full bg-slate-800">
+              <div className="mt-3 h-2 overflow-hidden border border-[#22385f] bg-[#0a1428]">
                 <div
-                  className="h-full rounded-full bg-linear-to-r from-emerald-300 via-emerald-200 to-[#B8FFE1] transition-all"
+                  className="h-full bg-linear-to-r from-[#2f6f9e] via-[#5ec8f5] to-[#b9f4ff] transition-all"
                   style={{ width: `${Math.min(100, progressValue)}%` }}
                 />
               </div>
             </div>
 
             {response?.members && response.members.length > 0 ? (
-              <div className="space-y-3 rounded-xl border border-white/10 bg-white/5 p-4">
-                <div className="flex items-center gap-2 text-xs uppercase tracking-[0.2em] text-slate-400">
+              <div className="space-y-3 border-2 border-[#1b2f52] bg-[#040a18] p-4">
+                <div
+                  className="flex items-center gap-2 text-[9px] uppercase tracking-[0.2em] text-[#6f8cba]"
+                  style={{ fontFamily: UI }}
+                >
                   <Users className="h-3.5 w-3.5" />
                   <span>Team Members Status</span>
                 </div>
@@ -730,21 +875,22 @@ export default function TechHuntExperience({ route }: TechHuntExperienceProps) {
                   {response.members.map((m) => (
                     <div
                       key={m.email}
-                      className="flex items-center justify-between rounded-lg bg-black/20 p-2.5 text-sm"
+                      className="flex items-center justify-between border border-[#16294a] bg-[#081123] p-2.5 text-sm"
                     >
                       <div className="flex flex-col">
-                        <span className="font-medium text-slate-200">
+                        <span className="font-medium text-[#c9ddf5]">
                           {m.name}
                         </span>
                       </div>
                       {m.verified ? (
-                        <Badge className="bg-emerald-500/20 text-[10px] text-emerald-400 hover:bg-emerald-500/20 transition-colors duration-150 ease-in-out">
+                        <Badge className="rounded-[2px] bg-[#0c2a23] text-[9px] text-[#5ef2c4] hover:bg-[#0c2a23]" style={{ fontFamily: UI }}>
                           Verified
                         </Badge>
                       ) : (
                         <Badge
                           variant="outline"
-                          className="border-slate-700 text-[10px] text-slate-500"
+                          className="rounded-[2px] border-[#22385f] text-[9px] text-[#5d7aa8]"
+                          style={{ fontFamily: UI }}
                         >
                           Pending
                         </Badge>
@@ -756,25 +902,34 @@ export default function TechHuntExperience({ route }: TechHuntExperienceProps) {
             ) : null}
 
             {response?.questionUnlocked ? (
-              <div className="relative overflow-hidden rounded-2xl border border-emerald-300/20 bg-linear-to-br from-slate-950 via-emerald-950/30 to-slate-900 p-5 text-emerald-50 shadow-[0_0_40px_rgba(16,185,129,0.16)]">
-                <div className="absolute inset-0 bg-[radial-gradient(circle_at_top_right,rgba(184,255,225,0.24),transparent_34%)]" />
+              <div className="relative overflow-hidden rounded-[2px] border-2 border-[#2d5c8c] bg-[radial-gradient(circle_at_50%_-10%,rgba(127,227,255,0.22),transparent_55%),linear-gradient(180deg,#071331_0%,#050b1c_100%)] p-4 shadow-[0_0_50px_rgba(127,227,255,0.16),inset_0_1px_0_rgba(185,244,255,0.14)] sm:p-5">
+                <div className="absolute inset-0 bg-[radial-gradient(circle_at_top_right,rgba(185,244,255,0.16),transparent_40%)]" />
                 <div className="relative space-y-4">
-                  <div className="flex items-center gap-2 text-xs uppercase tracking-[0.35em] text-emerald-200">
+                  <div
+                    className="flex items-center gap-2 text-[9px] uppercase tracking-[0.26em] text-[#7fe3ff]"
+                    style={{ fontFamily: UI }}
+                  >
                     <Sparkles className="h-4 w-4" />
                     Mission challenge unlocked
                   </div>
                   <div>
-                    <p className="text-2xl font-semibold text-white">
+                    <p
+                      className="text-lg uppercase text-[#eaf9ff] sm:text-xl"
+                      style={{ fontFamily: PIXEL }}
+                    >
                       Solve to claim the next clue
                     </p>
-                    <p className="mt-2 text-sm text-emerald-50/80">
+                    <p className="mt-2 text-sm text-[#93aacb]">
                       The answer stays server-side. Only the final verifier can
                       move this checkpoint forward.
                     </p>
                   </div>
 
-                  <div className="rounded-xl border border-emerald-300/15 bg-black/25 p-4">
-                    <p className="text-xs uppercase tracking-[0.3em] text-emerald-200/70">
+                  <div className="border-2 border-[#22385f] bg-[#040a18]/80 p-4">
+                    <p
+                      className="text-[9px] uppercase tracking-[0.26em] text-[#6f8cba]"
+                      style={{ fontFamily: UI }}
+                    >
                       Challenge prompt
                     </p>
                     {/* normalize image path (strip leading public/ if present) */}
@@ -795,12 +950,12 @@ export default function TechHuntExperience({ route }: TechHuntExperienceProps) {
                                 height={200}
                                 width={200}
                                 alt="challenge"
-                                className="max-h-64 w-auto rounded-md"
+                                className="max-h-64 w-auto rounded-[2px] border border-[#2d5c8c] [image-rendering:pixelated]"
                               />
                             </div>
                           ) : null}
 
-                          <p className="mt-3 text-lg leading-8 text-emerald-50">
+                          <p className="mt-3 text-base leading-8 text-[#d9ecff] sm:text-lg">
                             {linkify(response?.question || "")}
                           </p>
                         </>
@@ -819,12 +974,13 @@ export default function TechHuntExperience({ route }: TechHuntExperienceProps) {
                         }
                         placeholder="Enter answer"
                         autoComplete="off"
-                        className="h-12 border-white/10 bg-slate-900/80 text-base text-slate-100 placeholder:text-slate-500"
+                        className="h-12 rounded-[2px] border-2 border-[#22385f] bg-[#040a18] text-base text-[#e6f6ff] placeholder:text-[#4f678a] focus-visible:border-[#3d6ea8] focus-visible:ring-[#3d6ea8]/40"
                       />
                       <Button
                         type="submit"
                         disabled={answerLoading || !challengeAnswer.trim()}
-                        className="h-12 w-full bg-[#B8FFE1] px-6 text-[#052015] hover:bg-[#D2FFE9] transition-colors duration-150 ease-in-out"
+                        className={`${MC_BTN} h-12 w-full rounded-[2px] bg-[#5ef2c4] text-[10px] uppercase tracking-[0.16em] text-[#04231b] hover:bg-[#86ffd8] disabled:opacity-50`}
+                        style={{ fontFamily: UI }}
                       >
                         {answerLoading ? "Submitting..." : "Submit answer"}
                         <ArrowRight className="ml-3 h-4 w-4" />
@@ -836,12 +992,12 @@ export default function TechHuntExperience({ route }: TechHuntExperienceProps) {
             ) : null}
 
             {response?.status === "waiting" ? (
-              <div className="rounded-xl border border-emerald-300/20 bg-emerald-300/10 p-4 text-emerald-50">
+              <div className="rounded-[2px] border-2 border-[#2d5c8c] bg-[#0a1b33]/80 p-4 text-[#d9ecff]">
                 <p className="flex items-center gap-2 font-medium">
-                  <Clock3 className="h-4 w-4" /> Waiting for remaining
-                  teammates...
+                  <Clock3 className="h-4 w-4 text-[#7fe3ff]" /> Waiting for
+                  remaining teammates...
                 </p>
-                <p className="mt-2 text-sm text-emerald-50/80">
+                <p className="mt-2 text-sm text-[#93aacb]">
                   Keep the team together. Once all members verify, the next clue
                   will unlock automatically. Current progress:{" "}
                   {response.verifiedCount}/{response.totalMembers}.
@@ -850,36 +1006,39 @@ export default function TechHuntExperience({ route }: TechHuntExperienceProps) {
             ) : null}
 
             {response?.status === "cooldown" ? (
-              <div className="rounded-xl border border-amber-400/20 bg-amber-400/10 p-4 text-amber-50">
+              <div className="rounded-[2px] border-2 border-[#7a5a22] bg-[#2a1f0b]/80 p-4 text-[#ffe1b0]">
                 <p className="flex items-center gap-2 font-medium">
-                  <ShieldAlert className="h-4 w-4" /> Wrong path detected.
+                  <ShieldAlert className="h-4 w-4 text-[#ffb65c]" /> Wrong path
+                  detected.
                 </p>
-                <p className="mt-2 text-sm text-amber-50/80">
+                <p className="mt-2 text-sm text-[#e8c99a]">
                   Return and decode carefully.
                 </p>
-                <div className="mt-3 text-lg font-semibold">
+                <div className="mt-3 text-lg font-semibold" style={{ fontFamily: UI }}>
                   Retry in 00:{String(cooldownSeconds).padStart(2, "0")}
                 </div>
               </div>
             ) : null}
 
             {response?.status === "wrong_route" ? (
-              <div className="rounded-xl border border-rose-400/20 bg-rose-400/10 p-4 text-rose-50">
+              <div className="rounded-[2px] border-2 border-[#7a2a3a] bg-[#2a0d15]/80 p-4 text-[#ffd4dc]">
                 <p className="flex items-center gap-2 font-medium">
-                  <ShieldAlert className="h-4 w-4" /> Wrong path detected.
+                  <ShieldAlert className="h-4 w-4 text-[#ff7d96]" /> Wrong path
+                  detected.
                 </p>
-                <p className="mt-2 text-sm text-rose-50/80">
+                <p className="mt-2 text-sm text-[#e8a9b7]">
                   Return and decode carefully.
                 </p>
               </div>
             ) : null}
 
             {response?.status === "not_all_verified" ? (
-              <div className="rounded-xl border border-amber-400/20 bg-amber-400/10 p-4 text-amber-50">
+              <div className="rounded-[2px] border-2 border-[#7a5a22] bg-[#2a1f0b]/80 p-4 text-[#ffe1b0]">
                 <p className="flex items-center gap-2 font-medium">
-                  <Users className="h-4 w-4" /> Team checkpoint not ready.
+                  <Users className="h-4 w-4 text-[#ffb65c]" /> Team checkpoint
+                  not ready.
                 </p>
-                <p className="mt-2 text-sm text-amber-50/80">
+                <p className="mt-2 text-sm text-[#e8c99a]">
                   {response.message ||
                     "Not all team members have verified on the current checkpoint. All members must verify before progression."}
                 </p>
@@ -891,56 +1050,59 @@ export default function TechHuntExperience({ route }: TechHuntExperienceProps) {
             ) : null}
 
             {response?.status === "duplicate" ? (
-              <div className="rounded-xl border border-white/10 bg-white/5 p-4 text-slate-200">
+              <div className="rounded-[2px] border-2 border-[#1b2f52] bg-[#081123] p-4 text-[#b9e8ff]">
                 <p className="flex items-center gap-2 font-medium">
-                  <Fingerprint className="h-4 w-4" /> This member has already
-                  verified this checkpoint.
+                  <Fingerprint className="h-4 w-4 text-[#7fe3ff]" /> This member
+                  has already verified this checkpoint.
                 </p>
               </div>
             ) : null}
 
             {response?.status === "event_inactive" ? (
-              <div className="rounded-xl border border-white/10 bg-white/5 p-4 text-slate-200">
+              <div className="rounded-[2px] border-2 border-[#1b2f52] bg-[#081123] p-4 text-[#b9e8ff]">
                 <p className="flex items-center gap-2 font-medium">
-                  <Terminal className="h-4 w-4" /> The hunt is not active right
-                  now.
+                  <Terminal className="h-4 w-4 text-[#7fe3ff]" /> The hunt is not
+                  active right now.
                 </p>
               </div>
             ) : null}
 
             {response?.status === "level_completed" ||
-            response?.status === "completed" ? (
-              <div className="space-y-3 rounded-xl border border-emerald-400/20 bg-emerald-400/10 p-4 text-emerald-50">
+              response?.status === "completed" ? (
+              <div className="space-y-3 rounded-[2px] border-2 border-[#1e6f57] bg-[#0c2a23]/70 p-4 text-[#d4fff2]">
                 <p className="flex items-center gap-2 text-lg font-semibold">
-                  <CheckCircle2 className="h-5 w-5" />
+                  <CheckCircle2 className="h-5 w-5 text-[#5ef2c4]" />
                   {response.status === "completed"
                     ? "Treasure Hunt Completed"
                     : "Level Completed"}
                 </p>
                 {response.teamName ? (
-                  <p className="text-sm text-emerald-50/80">
+                  <p className="text-sm text-[#a9e8d6]">
                     Team {response.teamName} is moving forward.
                   </p>
                 ) : null}
                 {response.verifiedCount !== undefined &&
-                response.totalMembers !== undefined ? (
-                  <p className="text-sm text-emerald-50/80">
+                  response.totalMembers !== undefined ? (
+                  <p className="text-sm text-[#a9e8d6]">
                     Verified {response.verifiedCount}/{response.totalMembers}{" "}
                     members at this level.
                   </p>
                 ) : null}
                 {response.clue || response.nextClue ? (
-                  <div className="rounded-xl border border-emerald-300/20 bg-slate-950/50 p-4">
-                    <p className="text-xs uppercase tracking-[0.3em] text-emerald-200/70">
+                  <div className="border-2 border-[#1e6f57] bg-[#040a18]/70 p-4">
+                    <p
+                      className="text-[9px] uppercase tracking-[0.26em] text-[#5ef2c4]/80"
+                      style={{ fontFamily: UI }}
+                    >
                       Next clue
                     </p>
-                    <p className="mt-2 text-lg leading-8 text-emerald-50">
+                    <p className="mt-2 text-base leading-8 text-[#d4fff2] sm:text-lg">
                       {response.clue || response.nextClue}
                     </p>
                   </div>
                 ) : null}
                 {response.completedAt ? (
-                  <p className="text-xs text-emerald-100/70">
+                  <p className="text-xs text-[#8fd8c4]">
                     Completed at{" "}
                     {new Date(response.completedAt).toLocaleString()}
                   </p>
@@ -949,20 +1111,23 @@ export default function TechHuntExperience({ route }: TechHuntExperienceProps) {
             ) : null}
 
             {response?.message && response.status === "error" ? (
-              <div className="rounded-xl border border-white/10 bg-white/5 p-4 text-slate-200">
+              <div className="rounded-[2px] border-2 border-[#1b2f52] bg-[#081123] p-4 text-[#b9e8ff]">
                 {response.message}
               </div>
             ) : null}
 
             <div className="grid gap-3 sm:grid-cols-2">
-              <Card className="border-white/10 bg-white/5">
+              <Card className="rounded-[2px] border-2 border-[#1b2f52] bg-[#081123]">
                 <CardContent className="flex items-center gap-3 p-4">
-                  <Trophy className="h-5 w-5 text-emerald-200" />
+                  <Trophy className="h-5 w-5 text-[#7fe3ff]" />
                   <div>
-                    <p className="text-xs uppercase tracking-[0.3em] text-slate-500">
+                    <p
+                      className="text-[8px] uppercase tracking-[0.26em] text-[#5d7aa8]"
+                      style={{ fontFamily: UI }}
+                    >
                       Status
                     </p>
-                    <p className="text-sm text-slate-200">
+                    <p className="text-sm text-[#c9ddf5]">
                       {response?.status === "completed"
                         ? "Finished"
                         : response?.status === "question_unlocked"
@@ -977,35 +1142,46 @@ export default function TechHuntExperience({ route }: TechHuntExperienceProps) {
                 </CardContent>
               </Card>
 
-              <Card className="border-white/10 bg-white/5">
+              <Card className="rounded-[2px] border-2 border-[#1b2f52] bg-[#081123]">
                 <CardContent className="flex items-center gap-3 p-4">
-                  <Copy className="h-5 w-5 text-emerald-200" />
+                  <Copy className="h-5 w-5 text-[#7fe3ff]" />
                   <div>
-                    <p className="text-xs uppercase tracking-[0.3em] text-slate-500">
+                    <p
+                      className="text-[8px] uppercase tracking-[0.26em] text-[#5d7aa8]"
+                      style={{ fontFamily: UI }}
+                    >
                       Checkpoint
                     </p>
-                    <p className="text-sm text-slate-200">{checkpointLabel}</p>
+                    <p className="text-sm text-[#c9ddf5]">{checkpointLabel}</p>
                   </div>
                 </CardContent>
               </Card>
             </div>
 
-            <div className="flex items-center justify-between text-xs text-slate-500">
+            <div
+              className="flex flex-col gap-1.5 text-[8px] uppercase tracking-[0.16em] text-[#5d7aa8] sm:flex-row sm:items-center sm:justify-between sm:gap-3"
+              style={{ fontFamily: UI }}
+            >
               <span>Backend remains the single source of truth.</span>
-              <span>Do not leave the page unless the clue tells you to.</span>
+              <span className="sm:text-right">
+                Do not leave the page unless the clue tells you to.
+              </span>
             </div>
           </CardContent>
         </Card>
 
-        <div className="mt-4 flex items-center justify-between text-xs uppercase tracking-[0.3em] text-slate-500">
+        <div
+          className="mt-4 flex items-center justify-between text-[8px] uppercase tracking-[0.22em] text-[#5d7aa8]"
+          style={{ fontFamily: UI }}
+        >
           <Link
             href="/tech-hunt"
-            className="inline-flex items-center gap-2 hover:text-emerald-200 transition-colors duration-150 ease-in-out"
+            className="inline-flex items-center gap-2 transition-colors duration-150 hover:text-[#7fe3ff]"
           >
             <ChevronRight className="h-3.5 w-3.5 rotate-180" /> Landing page
           </Link>
           <span className="inline-flex items-center gap-2">
-            <Sparkles className="h-3.5 w-3.5 text-emerald-200" /> Immersive but
+            <Sparkles className="h-3.5 w-3.5 text-[#7fe3ff]" /> Immersive but
             fast
           </span>
         </div>
