@@ -12,12 +12,13 @@ export type TechHuntRouteDoc = {
 };
 
 export function normalizeTechHuntAnswer(value: string) {
-  return value
+  const trimmed = String(value ?? "")
     .trim()
-    .toLowerCase()
-    .replace(/[^a-z0-9]+/g, " ")
-    .replace(/\s+/g, " ")
-    .trim();
+    .toLowerCase();
+  if (!trimmed) return "";
+
+  const collapsed = trimmed.replace(/[^a-z0-9]+/g, "");
+  return collapsed || trimmed;
 }
 
 export function normalizeTechHuntAnswers(value?: string | string[] | null) {
@@ -50,8 +51,8 @@ export function isQuestionUnlockedForMember(
     String(team.questionUnlockedFor || "")
       .toLowerCase()
       .trim() ===
-      String(email || "")
-        .toLowerCase()
-        .trim()
+    String(email || "")
+      .toLowerCase()
+      .trim()
   );
 }
