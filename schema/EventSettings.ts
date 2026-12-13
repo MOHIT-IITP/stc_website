@@ -4,6 +4,7 @@ export interface IEventSettings extends Document {
   techHuntActive: boolean;
   cooldownDuration: number;
   maxAttemptsPerMinute: number;
+  event?: "phoenix" | "xenith";
   eventStartedAt?: Date;
 }
 
@@ -22,6 +23,11 @@ const EventSettingsSchema = new Schema<IEventSettings>(
     maxAttemptsPerMinute: {
       type: Number,
       default: 10,
+    },
+
+    event: {
+      type: String,
+      enum: ["phoenix", "xenith"],
     },
 
     eventStartedAt: {

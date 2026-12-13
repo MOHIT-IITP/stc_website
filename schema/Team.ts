@@ -13,6 +13,7 @@ export interface ITeam extends Document {
   members: IMember[];
   routeId: Types.ObjectId;
   routeCode: string;
+  event?: "phoenix" | "xenith";
   currentLevel: number;
   status: "pending" | "active" | "completed" | "disqualified";
   questionLevel?: number | null;
@@ -98,6 +99,11 @@ const TeamSchema = new Schema<ITeam>(
       trim: true,
       uppercase: true,
       index: true,
+    },
+
+    event: {
+      type: String,
+      enum: ["phoenix", "xenith"],
     },
 
     currentLevel: {

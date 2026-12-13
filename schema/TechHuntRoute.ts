@@ -15,6 +15,8 @@ export interface IRoute extends Document {
   levels: ILevel[];
 
   totalLevels: number;
+
+  event?: "phoenix" | "xenith";
 }
 
 const LevelSchema = new Schema<ILevel>(
@@ -83,6 +85,11 @@ const RouteSchema = new Schema<IRoute>(
       type: Number,
       required: true,
       default: 0,
+    },
+
+    event: {
+      type: String,
+      enum: ["phoenix", "xenith"],
     },
   },
   {

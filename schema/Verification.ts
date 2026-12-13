@@ -6,6 +6,7 @@ export interface IVerification extends Document {
   memberEmail: string;
   scannedRoute: string;
   level: number;
+  event?: "phoenix" | "xenith";
   isValid: boolean;
   verifiedAt: Date;
 }
@@ -44,6 +45,11 @@ const VerificationSchema = new Schema<IVerification>(
       required: true,
       min: 1,
       index: true,
+    },
+
+    event: {
+      type: String,
+      enum: ["phoenix", "xenith"],
     },
 
     isValid: {
